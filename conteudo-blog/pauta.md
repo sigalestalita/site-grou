@@ -10,7 +10,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma
-- Reunião one on one: roteiro e perguntas que funcionam
 - Feedback 360: como aplicar sem virar caça às bruxas
 - PDA ou DISC: diferenças práticas para o RH
 - Como reduzir turnover nos primeiros 90 dias
@@ -26,3 +25,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Assessment de liderança: quando vale a pena
 - Team building que gera mudança de comportamento
 - Como dar feedback negativo sem destruir a relação
+- Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
+- Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento

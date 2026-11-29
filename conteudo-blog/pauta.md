@@ -20,10 +20,11 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Perfil comportamental em vendas: o que realmente prevê desempenho
 - Liderança situacional na prática
 - Resiliência no trabalho: como medir e desenvolver
-- eNPS: o que fazer depois do número (concorrentes só explicam a conta)
 - Queda de confiança e de feedback na liderança (Pluxee 2026): o que o RH pode fazer pelo gestor
 - Assessment de liderança: quando vale a pena
 - Team building que gera mudança de comportamento
 - Como dar feedback negativo sem destruir a relação
 - Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
 - Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento
+- Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
+- Pesquisa de pulso x pesquisa de clima completa: quando usar cada uma · pilar Clima e engajamento

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T47W6QD');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como interpretar o eNPS: leitura por equipe e próximos passos | Grou</title>
+<meta name="description" content="Como interpretar o eNPS sem cair em armadilhas: distribuição das notas, equipes pequenas, tendência, comentários e o que o RH e o gestor fazem depois.">
+<link rel="canonical" href="https://www.grougp.com/blog/como-interpretar-o-enps/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grou">
+<meta property="og:title" content="Como interpretar o eNPS: leitura por equipe e próximos passos | Grou">
+<meta property="og:description" content="Como interpretar o eNPS sem cair em armadilhas: distribuição das notas, equipes pequenas, tendência, comentários e o que o RH e o gestor fazem depois.">
+<meta property="og:url" content="https://www.grougp.com/blog/como-interpretar-o-enps/">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#07033a">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icone-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/grou.css?v=99539974">
+<style id="hero-capa">
+/* hero no estilo das capas da Apresentação Comercial: foto à direita, degradê claro, chips e cartão de vidro */
+.hero-capa{position:relative;overflow:hidden;background:#fff;min-height:clamp(600px,48vw,760px);display:flex;align-items:center}
+.hero-capa .hero-grade{display:none}
+.hero-capa>.hero-interno{position:relative;z-index:1;width:100%}
+.capa-foto{position:absolute;inset:0;background:var(--foto) 70% center/cover no-repeat}
+.capa-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 30%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.08) 70%,rgba(255,255,255,0) 100%)}
+.hero-capa h1{font-weight:300}
+.hero-capa h1 b{font-weight:600}
+.capa-chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px;max-width:560px}
+.capa-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.92);border:1px solid var(--linha);font-size:13px;line-height:1.3;color:var(--tinta);box-shadow:0 8px 20px -14px rgba(7,3,58,.35)}
+.capa-chip svg{width:15px;height:15px;flex:none;color:var(--ciano-forte,#12a594)}
+.hero-capa .hero-visual{align-self:flex-start;margin-top:clamp(0px,4vw,60px)}
+.capa-card{width:min(300px,100%);margin-left:auto;padding:16px 18px 14px;border-radius:16px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);box-shadow:0 24px 50px -26px rgba(7,3,58,.45)}
+.capa-card small{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ciano-texto,#0f8778);margin-bottom:10px}
+.capa-linha{display:grid;grid-template-columns:1fr 34px;gap:2px 10px;align-items:center;font-size:12px;color:var(--tinta);padding:5px 0}
+.capa-linha span{grid-column:1/-1;display:flex;justify-content:space-between}
+.capa-linha span b{font-weight:600;font-variant-numeric:tabular-nums}
+.capa-linha i{grid-column:1/-1;display:block;height:5px;border-radius:5px;background:rgba(7,3,58,.08);overflow:hidden}
+.capa-linha i::before{content:"";display:block;height:100%;width:var(--w);border-radius:5px;background:linear-gradient(90deg,#1b3fd6,#6cd8cf)}
+.capa-linha.baixo i::before{background:linear-gradient(90deg,#7c6cf0,#a99df6)}
+.hero-capa .hero-visual.capa-baixo{align-self:flex-end;margin-top:0;margin-bottom:-8px}
+@media (max-width:900px){
+  .hero-capa{display:block;min-height:0;padding-top:0}
+  .capa-foto{bottom:auto;height:330px;background-position:72% 30%}
+  .capa-foto::after{background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,rgba(255,255,255,0) 45%,rgba(255,255,255,.85) 85%,#fff 100%)}
+  .hero-capa>.hero-interno{padding-top:250px}
+  .hero-capa .hero-visual{display:none}
+  .capa-chips{justify-content:center;margin-left:auto;margin-right:auto}
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '570597033128492');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=570597033128492&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link rel="stylesheet" href="/blog/blog.css?v=2">
+<link rel="alternate" type="application/rss+xml" title="Blog da Grou" href="https://www.grougp.com/blog/feed.xml">
+<meta property="og:image" content="https://www.grougp.com/blog/como-interpretar-o-enps/capa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.grougp.com/blog/como-interpretar-o-enps/capa.jpg">
+<meta property="article:published_time" content="2026-11-29"><meta property="article:modified_time" content="2026-11-29"><meta property="article:section" content="Clima e engajamento">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Como interpretar o eNPS: leitura por equipe e próximos passos","description":"Como interpretar o eNPS sem cair em armadilhas: distribuição das notas, equipes pequenas, tendência, comentários e o que o RH e o gestor fazem depois.","datePublished":"2026-11-29","dateModified":"2026-11-29","inLanguage":"pt-BR","mainEntityOfPage":"https://www.grougp.com/blog/como-interpretar-o-enps/","image":"https://www.grougp.com/blog/como-interpretar-o-enps/capa.jpg","keywords":"como interpretar o eNPS, eNPS, engajamento, pesquisa de clima, indicadores de RH, gestão de equipes","articleSection":"Clima e engajamento","wordCount":1803,"author":{"@type":"Organization","name":"Equipe Grou","url":"https://www.grougp.com/"},"publisher":{"@type":"Organization","name":"Grou","logo":{"@type":"ImageObject","url":"https://www.grougp.com/assets/img/icone-180.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.grougp.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.grougp.com/blog/"},{"@type":"ListItem","position":3,"name":"Clima e engajamento","item":"https://www.grougp.com/blog/categoria/clima-e-engajamento/"},{"@type":"ListItem","position":4,"name":"Como interpretar o eNPS: o que o número esconde e o que fazer","item":"https://www.grougp.com/blog/como-interpretar-o-enps/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qual é um eNPS bom?","acceptedAnswer":{"@type":"Answer","text":"Depende da sua base de comparação. Pela tabela mais usada, acima de 50 já é considerado zona de qualidade, mas as faixas variam entre fontes. O sinal mais confiável é a tendência da sua própria série histórica e a diferença entre equipes comparáveis."}},{"@type":"Question","name":"Com que frequência medir o eNPS?","acceptedAnswer":{"@type":"Answer","text":"Meça com frequência suficiente para ver tendência e com intervalo suficiente para agir entre uma medição e outra. Trimestral ou semestral é comum. Medir sem dar retorno ao time só aumenta a descrença na pesquisa."}},{"@type":"Question","name":"Posso calcular o eNPS de uma equipe pequena?","acceptedAnswer":{"@type":"Answer","text":"Pode, mas leia como sinal, não como nota. Em equipes pequenas uma resposta muda o índice em dezenas de pontos. Defina um mínimo de respostas para abrir o recorte e, abaixo disso, mostre o resultado agregado na área."}},{"@type":"Question","name":"Devo conversar com os detratores?","acceptedAnswer":{"@type":"Answer","text":"Não individualmente, se a pesquisa é confidencial. Tentar descobrir quem deu nota baixa quebra a confiança. Leve os temas dos comentários para uma conversa aberta com o time e trate os pontos que dependem do gestor e os que dependem da empresa."}},{"@type":"Question","name":"eNPS substitui a pesquisa de clima?","acceptedAnswer":{"@type":"Answer","text":"Não. O eNPS indica a temperatura; a pesquisa de clima mostra quais dimensões (liderança, carga, reconhecimento, carreira) explicam essa temperatura. O mais útil é usar os dois juntos, com o eNPS como acompanhamento entre pesquisas completas."}}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T47W6QD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="veu" aria-hidden="true"></div>
+<a class="sr" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<div class="progresso" aria-hidden="true"></div>
+<header class="topo">
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="/" aria-label="Grou · página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"><title>Grou</title> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg></a>
+    <ul class="menu">
+      <li class="menu-item"><a class="menu-link" href="/">Início</a></li>
+      <li class="menu-item">
+        <button class="menu-link" type="button" aria-expanded="false" aria-haspopup="true">Consulting <i class="seta" aria-hidden="true"></i></button>
+        <div class="submenu submenu-cons" data-cons>
+          <ul class="sc-cats"><li><button class="sc-cat ativo" type="button" data-cat="0" aria-controls="sc-p0" aria-expanded="true"><span class="sc-rot">Programas e formações</span><i class="sc-chev" aria-hidden="true"></i></button></li><li><button class="sc-cat" type="button" data-cat="1" aria-controls="sc-p1" aria-expanded="false"><span class="sc-rot">Aplicações em grupo</span><i class="sc-chev" aria-hidden="true"></i></button></li><li><button class="sc-cat" type="button" data-cat="2" aria-controls="sc-p2" aria-expanded="false"><span class="sc-rot">Aplicações individuais</span><i class="sc-chev" aria-hidden="true"></i></button></li>
+            <li class="divisor" aria-hidden="true"></li>
+            <li><a class="sc-todos" href="/consulting/">Ver os 17 serviços</a></li>
+          </ul>
+          <div class="sc-paineis"><ul class="sc-painel ativo" id="sc-p0" data-cat="0"><li><a href="/consulting/master-lider/">Master Líder<small>8 meses · 16 módulos</small></a></li><li><a href="/consulting/lider-360/">Líder 360°<small>8 semanas · 5 módulos</small></a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças<small>6h · 3 encontros</small></a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA<small>9h aberta · 12h in company</small></a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes<small>8h</small></a></li><li><a href="/consulting/sensibilizacao-pda/">Sensibilização de Lideranças com Foco no PDA<small>1h45</small></a></li></ul><ul class="sc-painel" id="sc-p1" data-cat="1"><li><a href="/consulting/team-building/">Team Building com o PDA<small>3h a 6h</small></a></li><li><a href="/consulting/entrevista-competencias/">Entrevista por Competências com o PDA<small>3h</small></a></li><li><a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas<small>5h</small></a></li><li><a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA<small>4h</small></a></li><li><a href="/consulting/devolutiva-pda/">Devolutiva em Grupo com o PDA<small>2h</small></a></li><li><a href="/consulting/comunicacao-comportamento/">Comunicação e Comportamento<small>3h</small></a></li></ul><ul class="sc-painel" id="sc-p2" data-cat="2"><li><a href="/consulting/assessment-40/">Assessment 5.0<small>PDA, Dilemas e Resiliência</small></a></li><li><a href="/consulting/mentoria-comportamental/">Mentoria Comportamental<small>Com o gestor</small></a></li><li><a href="/consulting/devolutiva-individual/">Devolutiva Individual<small>1h</small></a></li><li><a href="/consulting/pdi-individual/">PDI para Desenvolvimento Individual<small>4 sessões online</small></a></li><li><a href="/coaching/">Self Guru<small>Coaching</small></a></li></ul></div>
+        </div>
+      </li>
+      <li class="menu-item">
+        <button class="menu-link" type="button" aria-expanded="false" aria-haspopup="true">Tecnologias <i class="seta" aria-hidden="true"></i></button>
+        <ul class="submenu"><li><a href="/tecnologias/pda-assessment/">PDA Assessment<small>Perfil comportamental em 10 minutos</small></a></li><li><a href="/tecnologias/questionario-de-resiliencia/">Questionário de Resiliência<small>Oito componentes da alta performance</small></a></li><li><a href="/tecnologias/dilemas-de-gestao/">Dilemas de Gestão<small>Julgamento e decisão de liderança</small></a></li><li><a href="/tecnologias/pesquisa-de-clima/">Pesquisa de Clima Organizacional<small>Score de clima e eNPS</small></a></li>
+          <li class="divisor" aria-hidden="true"></li>
+          <li><a href="/tecnologias/">Ver todas as tecnologias<small>O hub de análise comportamental</small></a></li>
+        </ul>
+      </li>
+      <li class="menu-item"><a class="menu-link" href="/coaching/">Coaching</a></li>
+      <li class="menu-item"><a class="menu-link" href="/academy/">Academy</a></li>
+      <li class="menu-item"><a class="menu-link" href="/recrutamento-e-selecao/">R&amp;S</a></li><li class="menu-item"><a class="menu-link" href="/blog/" aria-current="page">Conteúdo</a></li>
+    </ul>
+    <div class="nav-acoes">
+      <a class="btn btn-solido" href="/contato/">Falar com a Grou</a>
+      <button class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="gaveta" id="gaveta">
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/">Início</a></div>
+  <div class="gaveta-grupo">
+    <button class="gaveta-titulo" type="button" aria-expanded="false">Consulting <span class="pm" aria-hidden="true">+</span></button>
+    <ul class="gaveta-sub"><li class="gav-fam">Programas e formações</li><li><a href="/consulting/master-lider/">Master Líder</a></li><li><a href="/consulting/lider-360/">Líder 360°</a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças</a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA</a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes</a></li><li><a href="/consulting/sensibilizacao-pda/">Sensibilização de Lideranças com Foco no PDA</a></li><li class="gav-fam">Aplicações em grupo</li><li><a href="/consulting/team-building/">Team Building com o PDA</a></li><li><a href="/consulting/entrevista-competencias/">Entrevista por Competências com o PDA</a></li><li><a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas</a></li><li><a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA</a></li><li><a href="/consulting/devolutiva-pda/">Devolutiva em Grupo com o PDA</a></li><li><a href="/consulting/comunicacao-comportamento/">Comunicação e Comportamento</a></li><li class="gav-fam">Aplicações individuais</li><li><a href="/consulting/assessment-40/">Assessment 5.0</a></li><li><a href="/consulting/mentoria-comportamental/">Mentoria Comportamental</a></li><li><a href="/consulting/devolutiva-individual/">Devolutiva Individual</a></li><li><a href="/consulting/pdi-individual/">PDI para Desenvolvimento Individual</a></li><li><a href="/coaching/">Self Guru</a></li><li><a href="/consulting/">Ver todos</a></li></ul>
+  </div>
+  <div class="gaveta-grupo">
+    <button class="gaveta-titulo" type="button" aria-expanded="false">Tecnologias <span class="pm" aria-hidden="true">+</span></button>
+    <ul class="gaveta-sub"><li><a href="/tecnologias/pda-assessment/">PDA Assessment</a></li><li><a href="/tecnologias/questionario-de-resiliencia/">Questionário de Resiliência</a></li><li><a href="/tecnologias/dilemas-de-gestao/">Dilemas de Gestão</a></li><li><a href="/tecnologias/pesquisa-de-clima/">Pesquisa de Clima Organizacional</a></li><li><a href="/tecnologias/">Ver todas</a></li></ul>
+  </div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/coaching/">Coaching</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/academy/">Grou Academy</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/recrutamento-e-selecao/">Recrutamento e Seleção</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/blog/">Conteúdo</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/contato/">Contato</a></div>
+  <div class="gaveta-ctas">
+    <a class="btn btn-primario" href="/contato/">Falar com a Grou <svg class="seta-btn" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11"/><path d="M9 3.5 13.5 8 9 12.5"/></svg></a>
+    <a class="btn btn-contorno" href="https://wa.me/5551991892049" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+  <div class="gaveta-contato">
+    <a href="tel:+555130623373">(51) 3062-3373</a><br>
+    <a href="mailto:atendimento@grougp.com.br">atendimento@grougp.com.br</a>
+  </div>
+</div>
+
+<main id="conteudo-principal" class="blog">
+
+<article class="bp">
+  <header class="bp-topo"><div class="bp-wrap">
+    <nav class="bp-migalhas" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/categoria/clima-e-engajamento/">Clima e engajamento</a></nav>
+    <a class="bp-cat" href="/blog/categoria/clima-e-engajamento/">Clima e engajamento</a>
+    <h1>Como interpretar o eNPS: o que o número esconde e o que fazer</h1>
+    <p class="bp-lead">Como interpretar o eNPS sem cair em armadilhas: distribuição das notas, equipes pequenas, tendência, comentários e o que o RH e o gestor fazem depois.</p>
+    <p class="bp-meta">Por Equipe Grou · <time datetime="2026-11-29">29 de novembro de 2026</time> · 9 min de leitura</p>
+  </div></header>
+  <div class="bp-wrap"><img class="bp-capa" src="/blog/como-interpretar-o-enps/capa.jpg" alt="Como interpretar o eNPS: o que o número esconde e o que fazer" width="1200" height="630"></div>
+  <div class="bp-wrap bp-grade">
+    <aside class="bp-sumario"><strong>Neste artigo</strong><ol><li><a href="#o-que-o-enps-mede-e-o-que-ele-nao-mede">O que o eNPS mede (e o que ele não mede)</a></li><li><a href="#as-zonas-do-enps-e-por-que-elas-enganam">As zonas do eNPS e por que elas enganam</a></li><li><a href="#como-interpretar-o-enps-em-5-passos">Como interpretar o eNPS em 5 passos</a></li><li><a href="#padroes-comuns-no-resultado-e-o-que-fazer">Padrões comuns no resultado e o que fazer</a></li><li><a href="#depois-da-leitura-o-que-o-rh-e-o-gestor-fazem">Depois da leitura: o que o RH e o gestor fazem</a></li><li><a href="#o-enps-no-contexto-brasileiro">O eNPS no contexto brasileiro</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li></ol></aside>
+    <div class="bp-corpo">
+<p>Para saber <strong>como interpretar o eNPS</strong>, olhe primeiro para a distribuição das notas (quantos promotores, neutros e detratores), depois para a tendência em relação à última medição e só então para a zona em que o número caiu. O eNPS diz se a relação das pessoas com a empresa está melhorando ou piorando, mas não diz por quê: a explicação está nos comentários abertos, nos recortes por equipe e na conversa que vem depois.</p>
+<p>A maioria dos guias ensina a conta e a tabela de zonas. Este texto vai para a parte que costuma dar errado: as armadilhas de leitura, uma tabela de padrões com causa provável e o que o RH e o gestor fazem em cada caso.</p>
+<h2 id="o-que-o-enps-mede-e-o-que-ele-nao-mede">O que o eNPS mede (e o que ele não mede)</h2>
+<p>O eNPS pergunta, numa escala de 0 a 10, o quanto a pessoa recomendaria a empresa como lugar para trabalhar. Quem dá 9 ou 10 é promotor, quem dá 7 ou 8 é neutro e quem dá de 0 a 6 é detrator. O índice é a porcentagem de promotores menos a de detratores, e vai de -100 a +100.</p>
+<p>A ideia vem do Net Promoter Score de clientes. A Bain &amp; Company, que criou o NPS, registra que foi a Apple quem cunhou o termo &quot;Net Promoter for People&quot; ao levar o método para as equipes das lojas. O mesmo texto da Bain faz um alerta que vale ouro para o RH: o eNPS é uma medida simples e popular de engajamento, mas sozinho não traz um mecanismo para aprender e gerar mudança duradoura. Na proposta da Bain, o número só funciona dentro de um ciclo: a equipe recebe o retorno, discute em reuniões curtas e resolve o que está ao seu alcance, enquanto a liderança sênior trata o que é da empresa toda.</p>
+<p>Ou seja, o eNPS é um termômetro. Ele não substitui uma <a href="/tecnologias/pesquisa-de-clima/">pesquisa de clima organizacional</a> com várias dimensões (liderança, carga de trabalho, reconhecimento, desenvolvimento), que é o que mostra onde está a febre.</p>
+<h2 id="as-zonas-do-enps-e-por-que-elas-enganam">As zonas do eNPS e por que elas enganam</h2>
+<p>A tabela de zonas mais usada no Brasil, reproduzida por exemplo pela Gupy, é esta:</p>
+<div class="tabela-rolagem"><table><thead><tr><th>Zona</th><th>Faixa do eNPS</th></tr></thead><tbody><tr><td>Excelência</td><td>75 a 100</td></tr><tr><td>Qualidade</td><td>50 a 74</td></tr><tr><td>Aperfeiçoamento</td><td>0 a 49</td></tr><tr><td>Crítica</td><td>-100 a -1</td></tr></tbody></table></div>
+<p>Ela ajuda a comunicar, mas tem três problemas. Primeiro, foi herdada do NPS de clientes, e a relação de alguém com o próprio empregador é bem mais complexa do que a de um cliente com uma marca, ponto que o Qualtrics XM Institute levanta ao listar as limitações do eNPS. Segundo, as faixas variam de fonte para fonte, então &quot;estar na zona de qualidade&quot; depende de quem desenhou a tabela. Terceiro, a zona apaga a distribuição, que é onde está a informação útil.</p>
+<p>Por isso, a régua mais confiável é a sua própria série histórica: o mesmo público, a mesma pergunta, no mesmo intervalo de tempo.</p>
+<h2 id="como-interpretar-o-enps-em-5-passos">Como interpretar o eNPS em 5 passos</h2>
+<h3 id="1-abra-a-distribuicao-antes-do-indice">1. Abra a distribuição antes do índice</h3>
+<p>Duas equipes de 10 pessoas podem ter o mesmo eNPS de +30 e viver realidades opostas:</p>
+<div class="tabela-rolagem"><table><thead><tr><th>Equipe</th><th>Promotores</th><th>Neutros</th><th>Detratores</th><th>eNPS</th></tr></thead><tbody><tr><td>A</td><td>3</td><td>7</td><td>0</td><td>+30</td></tr><tr><td>B</td><td>6</td><td>1</td><td>3</td><td>+30</td></tr></tbody></table></div>
+<p>A equipe A é morna: ninguém está insatisfeito, mas quase ninguém está entusiasmado. O trabalho ali é dar razão para as pessoas se envolverem mais (desafio, reconhecimento, perspectiva de crescimento). A equipe B está dividida: tem um grupo muito engajado e outro claramente insatisfeito. O trabalho ali é descobrir o que separa os dois grupos, que costuma ser tratamento desigual, carga mal distribuída ou um conflito não resolvido. O Qualtrics XM Institute cita exatamente esse efeito: o agrupamento em três faixas esconde diferenças relevantes entre equipes.</p>
+<h3 id="2-desconfie-de-equipes-pequenas">2. Desconfie de equipes pequenas</h3>
+<p>Como o índice é uma subtração de duas porcentagens, a margem de erro cresce, e em grupos pequenos uma única resposta mexe muito no número. Faça a conta numa equipe de 8 pessoas: se uma pessoa passa de 9 para 6, ela deixa de ser promotora (-12,5 pontos) e vira detratora (-12,5 pontos). O eNPS cai 25 pontos por causa de uma única resposta.</p>
+<p>Em equipes pequenas, trate o eNPS como sinal para conversar, nunca como nota de desempenho do gestor. E defina com antecedência um número mínimo de respostas para abrir um recorte: abaixo dele, o resultado fica agregado na área. Isso protege a confidencialidade e evita conclusões tiradas de duas ou três respostas.</p>
+<h3 id="3-compare-com-voce-mesmo-nao-com-o-mercado">3. Compare com você mesmo, não com o mercado</h3>
+<p>Pergunte &quot;subiu ou caiu desde a última medição, e em quais grupos?&quot; antes de perguntar &quot;estamos bem?&quot;. Uma variação pequena entre duas medições pode ser só ruído. Três medições seguidas na mesma direção já contam uma história.</p>
+<h3 id="4-leia-os-comentarios-por-tema">4. Leia os comentários por tema</h3>
+<p>A nota diz quanto; o comentário diz por quê. Sempre acompanhe o eNPS de uma pergunta aberta curta, como &quot;O que mais pesou na sua nota?&quot;. Depois, agrupe os comentários em poucos temas (liderança direta, carga de trabalho, remuneração, carreira, ferramentas e processos) e conte quantas vezes cada tema aparece entre detratores, neutros e promotores. O tema que domina entre detratores e quase não aparece entre promotores é o candidato a prioridade.</p>
+<h3 id="5-recorte-por-nivel-hierarquico">5. Recorte por nível hierárquico</h3>
+<p>O engajamento costuma ser diferente em cada andar da empresa, e a média esconde isso. Na pesquisa Engaja S/A 2026, da Flash com a FGV EAESP (4.033 pessoas ouvidas), executivos (67%) e média gerência (57%) tiveram crescimento no envolvimento com o trabalho, enquanto o índice de satisfação dos colaboradores recuou para 28%, o menor da série histórica. Se o eNPS da sua empresa só é lido no total, a diretoria pode estar olhando para a própria satisfação e achando que é a do time.</p>
+<h2 id="padroes-comuns-no-resultado-e-o-que-fazer">Padrões comuns no resultado e o que fazer</h2>
+<div class="tabela-rolagem"><table><thead><tr><th>O que aparece</th><th>Causa provável</th><th>O que fazer</th></tr></thead><tbody><tr><td>Muitos neutros, poucos detratores</td><td>Relação morna: falta motivo para se envolver</td><td>Perguntar o que faria a nota subir; olhar reconhecimento, desafio e crescimento</td></tr><tr><td>Equipe polarizada (muitos promotores e muitos detratores)</td><td>Experiências diferentes dentro do mesmo time</td><td>Investigar tratamento, carga e acesso a oportunidades por subgrupo, sem tentar identificar pessoas</td></tr><tr><td>Uma equipe muito abaixo das outras</td><td>Problema local de liderança ou de processo</td><td>Devolutiva com o time e apoio ao gestor (feedback, mentoria, programa de liderança)</td></tr><tr><td>Queda em toda a empresa</td><td>Mudança ampla: reestruturação, demissões, política nova</td><td>Comunicação da liderança sênior e plano corporativo</td></tr><tr><td>Nota alta com poucos comentários e baixa adesão</td><td>Medo de falar ou descrença na pesquisa</td><td>Reforçar confidencialidade e mostrar ações concretas da última rodada</td></tr></tbody></table></div>
+<p>A última linha merece atenção. Um eNPS alto com pouca participação nem sempre é boa notícia: quando as pessoas aprenderam que expor problemas tem custo, elas respondem com cautela ou simplesmente não respondem.</p>
+<h2 id="depois-da-leitura-o-que-o-rh-e-o-gestor-fazem">Depois da leitura: o que o RH e o gestor fazem</h2>
+<p>O erro mais comum depois do eNPS é tentar &quot;recuperar os detratores&quot;. Numa pesquisa confidencial, procurar quem deu nota baixa quebra a confiança e contamina todas as medições seguintes. A conversa precisa acontecer com o time, sobre os temas, não com indivíduos, sobre as notas.</p>
+<p>Um roteiro simples para as duas primeiras semanas:</p>
+<ol><li><strong>RH prepara o pacote por gestor</strong>: distribuição (não só o índice), tendência, temas dos comentários e o comparativo com a área, respeitando o mínimo de respostas.</li><li><strong>Conversa de 30 minutos entre RH e gestor</strong>: o que surpreendeu, o que confirma o que ele já percebia e que perguntas ele vai levar ao time. Aqui o gestor costuma precisar de apoio, principalmente quando o tema dominante é a própria liderança.</li><li><strong>Devolutiva com o time</strong>: o gestor mostra o resultado, diz o que entendeu e pergunta. Três perguntas funcionam bem: &quot;Isso faz sentido para vocês?&quot;, &quot;O que estou deixando de ver?&quot; e &quot;O que faria diferença nos próximos 60 dias?&quot;.</li><li><strong>Uma ou duas ações por equipe</strong>, com responsável e data, seguindo o mesmo método do <a href="/blog/plano-de-acao-pesquisa-de-clima/">plano de ação da pesquisa de clima</a>.</li><li><strong>Retorno visível</strong>: na próxima medição, o time precisa saber o que mudou por causa da última. Sem isso, a adesão cai.</li></ol>
+<p>Quando o padrão aponta para a liderança direta, o eNPS sozinho não basta para orientar o desenvolvimento do gestor. Um <a href="/tecnologias/feedback-360/">Feedback 360</a> mostra quais comportamentos pesam, e a análise de perfil comportamental com o <a href="/tecnologias/pda-assessment/">PDA Assessment</a> ajuda a entender por que o mesmo gestor é bem avaliado por parte do time e mal avaliado por outra parte: estilos diferentes reagem de forma diferente à mesma forma de liderar. Na Grou, esse cruzamento costuma ser o ponto de partida de programas como o <a href="/consulting/master-lider/">Master Líder</a>.</p>
+<h2 id="o-enps-no-contexto-brasileiro">O eNPS no contexto brasileiro</h2>
+<p>Vale ter uma referência externa, desde que usada com cuidado. Segundo o State of the Global Workplace 2026, da Gallup, com dados coletados em 2025, 32% dos empregados no Brasil estão engajados, acima da média da América Latina e Caribe (30%) e da média global (20%), mas 2 pontos abaixo da média dos três anos anteriores. No mesmo levantamento, 45% relataram ter sentido estresse em boa parte do dia anterior. Engajamento e eNPS são medidas diferentes, então esses números não servem como meta para o seu índice. Servem para lembrar que um eNPS estável pode conviver com cansaço alto, e que a pesquisa de clima completa e a conversa com o time capturam o que um único número não captura.</p>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="qual-e-um-enps-bom">Qual é um eNPS bom?</h3>
+<p>Depende da sua base de comparação. Pela tabela mais usada, acima de 50 já é considerado zona de qualidade, mas as faixas variam entre fontes. O sinal mais confiável é a tendência da sua própria série histórica e a diferença entre equipes comparáveis.</p>
+<h3 id="com-que-frequencia-medir-o-enps">Com que frequência medir o eNPS?</h3>
+<p>Meça com frequência suficiente para ver tendência e com intervalo suficiente para agir entre uma medição e outra. Trimestral ou semestral é comum. Medir sem dar retorno ao time só aumenta a descrença na pesquisa.</p>
+<h3 id="posso-calcular-o-enps-de-uma-equipe-pequena">Posso calcular o eNPS de uma equipe pequena?</h3>
+<p>Pode, mas leia como sinal, não como nota. Em equipes pequenas uma resposta muda o índice em dezenas de pontos. Defina um mínimo de respostas para abrir o recorte e, abaixo disso, mostre o resultado agregado na área.</p>
+<h3 id="devo-conversar-com-os-detratores">Devo conversar com os detratores?</h3>
+<p>Não individualmente, se a pesquisa é confidencial. Tentar descobrir quem deu nota baixa quebra a confiança. Leve os temas dos comentários para uma conversa aberta com o time e trate os pontos que dependem do gestor e os que dependem da empresa.</p>
+<h3 id="enps-substitui-a-pesquisa-de-clima">eNPS substitui a pesquisa de clima?</h3>
+<p>Não. O eNPS indica a temperatura; a pesquisa de clima mostra quais dimensões (liderança, carga, reconhecimento, carreira) explicam essa temperatura. O mais útil é usar os dois juntos, com o eNPS como acompanhamento entre pesquisas completas.</p>
+      <section class="bp-fontes"><h2>Fontes e referências</h2><ol><li><a href="https://www.bain.com/insights/net-promoter-for-people/" target="_blank" rel="noopener">Bain &amp; Company, Net Promoter for People (2018)</a></li><li><a href="https://www.qualtrics.com/xm-institute/blog/enps-employee-experience-metric/" target="_blank" rel="noopener">Qualtrics XM Institute, Seven limitations of eNPS as an employee experience metric (2021)</a></li><li><a href="https://gallup.com/workplace/704714/state-global-workplace-brazil-country-level-data.aspx" target="_blank" rel="noopener">Gallup, State of the Global Workplace 2026, dados do Brasil</a></li><li><a href="https://flashapp.com.br/humanidades/reportagens/lancamento-engaja-sa-2026" target="_blank" rel="noopener">Flash e FGV EAESP, Engaja S/A 2026</a></li><li><a href="https://gupy.io/blog/pesquisa-enps-resultados" target="_blank" rel="noopener">Gupy, Como rodar pesquisa de eNPS e interpretar resultados (2026)</a></li></ol></section>
+      <aside class="bp-cta">
+        <strong>Quer aplicar isso no seu time?</strong>
+        <p>A Grou combina análise comportamental, programas de liderança e diagnóstico de clima para transformar dado em decisão sobre pessoas.</p>
+        <a class="bp-botao" href="/contato/">Falar com um especialista</a>
+      </aside>
+    </div>
+  </div>
+  <section class="bp-wrap bp-relacionados"><h2>Continue lendo</h2><div class="bp-lista"><a class="bp-cartao" href="/blog/plano-de-acao-pesquisa-de-clima/">
+  <img src="/blog/plano-de-acao-pesquisa-de-clima/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Clima e engajamento</span>
+  <h3>Plano de ação da pesquisa de clima: roteiro para o gestor levar ao time</h3>
+  <p>Como montar o plano de ação da pesquisa de clima por equipe: reunião de devolutiva com perguntas prontas, exemplo preenchido e um ritmo de 90 dias.</p>
+  <span class="bp-meta">26 de novembro de 2026 · 10 min de leitura</span>
+</a><a class="bp-cartao" href="/blog/reuniao-one-on-one/">
+  <img src="/blog/reuniao-one-on-one/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Liderança</span>
+  <h3>Reunião one on one: roteiro de 30 minutos e perguntas certas</h3>
+  <p>Como fazer uma reunião one on one que o liderado valoriza: roteiro de 30 minutos, perguntas por objetivo, modelo de registro e sinais de que está funcionando.</p>
+  <span class="bp-meta">29 de novembro de 2026 · 9 min de leitura</span>
+</a><a class="bp-cartao" href="/blog/papel-do-lider-na-nr-1/">
+  <img src="/blog/papel-do-lider-na-nr-1/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">NR-1 e liderança</span>
+  <h3>O papel do líder na NR-1: o que muda na rotina do gestor</h3>
+  <p>Entenda o papel do líder na NR-1: como reconhecer fatores de risco psicossocial na equipe, o que fazer toda semana e o que registrar, com tabela prática.</p>
+  <span class="bp-meta">28 de novembro de 2026 · 10 min de leitura</span>
+</a></div></section>
+</article>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-interno">
+    <div class="rodape-cta" data-reveal="up">
+      <h3>Toda grande decisão sobre pessoas <b>começa com o dado certo</b>.</h3>
+      <p class="lead" style="margin:0 auto 26px;color:rgba(255,255,255,.62)">Fale com um especialista da Grou e veja a gestão comportamental aplicada ao seu contexto.</p>
+      <div class="pilha centro">
+        <a class="btn btn-primario" href="/contato/">Solicitar demonstração <svg class="seta-btn" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11"/><path d="M9 3.5 13.5 8 9 12.5"/></svg></a>
+        <a class="btn btn-vidro" href="https://wa.me/5551991892049" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="rodape-topo">
+      <div class="rodape-sobre">
+        <a class="marca" href="/" aria-label="Grou · página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"><title>Grou</title> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg></a>
+        <p>Um ecossistema de soluções para gestão de pessoas. Representante exclusiva do PDA International no Brasil.</p>
+        <div class="rodape-sociais">
+          <a href="https://www.instagram.com/grou_gp/" target="_blank" rel="noopener" aria-label="Instagram da Grou"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.linkedin.com/company/grou-gp/" target="_blank" rel="noopener" aria-label="LinkedIn da Grou"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9.5 9h3.8v1.7h.05c.53-1 1.83-2.05 3.76-2.05 4.02 0 4.76 2.6 4.76 5.98V21h-4v-5.5c0-1.3-.02-3-1.85-3-1.86 0-2.14 1.44-2.14 2.9V21h-4z"/></svg></a>
+          <a href="https://www.facebook.com/grougp" target="_blank" rel="noopener" aria-label="Facebook da Grou"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.54-1.5h1.65V3.63c-.29-.04-1.27-.13-2.4-.13-2.38 0-4 1.45-4 4.11V9.9H7.5V13h2.79v8z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Consulting</h4>
+        <ul><li><a href="/consulting/master-lider/">Master Líder</a></li><li><a href="/consulting/lider-360/">Líder 360°</a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças</a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA</a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes</a></li><li><a href="/consulting/">Ver os 17 serviços</a></li></ul>
+      </div>
+      <div class="rodape-col">
+        <h4>Ecossistema</h4>
+        <ul><li><a href="/consulting/">Consulting</a></li><li><a href="/tecnologias/">Tecnologias de Assessment</a></li><li><a href="/coaching/">Coaching</a></li><li><a href="/academy/">Grou Academy</a></li><li><a href="/recrutamento-e-selecao/">Recrutamento e Seleção</a></li><li><a href="/blog/">Blog</a></li></ul>
+      </div>
+      <div class="rodape-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="tel:+555130623373">(51) 3062-3373</a></li>
+          <li><a href="https://wa.me/5551991892049" target="_blank" rel="noopener">(51) 99189-2049</a></li>
+          <li><a href="mailto:atendimento@grougp.com.br">atendimento@grougp.com.br</a></li>
+          <li style="color:rgba(255,255,255,.5);font-size:13px;line-height:1.7;margin-top:14px">Av. Sen. Tarso Dutra, 565 &middot; Sala 304<br>Petrópolis &middot; Porto Alegre/RS &middot; 90690-140</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <span>&copy; <span data-ano>2026</span> Grou Gestão de Pessoas. Todos os direitos reservados.</span>
+      <span style="display:flex;gap:22px;flex-wrap:wrap">
+        <a href="https://conteudo.grougp.com.br/politica-de-privacidade-grou" target="_blank" rel="noopener">Política de privacidade</a>
+        <a href="/academy/">Grou Academy</a>
+        <a href="https://selfguru.com.br/" target="_blank" rel="noopener">Self Guru</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5551991892049" target="_blank" rel="noopener" aria-label="Falar com a Grou no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2.4c-5.3 0-9.6 4.3-9.6 9.6 0 1.7.44 3.34 1.29 4.79L2.4 21.6l4.95-1.3a9.56 9.56 0 0 0 4.69 1.2c5.3 0 9.6-4.3 9.6-9.6s-4.3-9.5-9.6-9.5zm0 17.56c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.03.79.81-2.95-.2-.31a7.95 7.95 0 1 1 6.97 3.81z"/></svg>
+</a>
+
+<script src="/assets/js/grou.js?v=235d5524" defer></script>
+<script src="/assets/js/google-eventos.js?v=1"></script>
+<script src="/assets/js/meta-eventos.js?v=1"></script>
+</body>
+</html>

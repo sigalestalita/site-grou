@@ -51,6 +51,7 @@ Artigos práticos para RH e líderes sobre liderança, análise comportamental, 
 
 ### Clima e engajamento
 
+- [Como interpretar o eNPS: o que o número esconde e o que fazer](https://www.grougp.com/blog/como-interpretar-o-enps/): Como interpretar o eNPS sem cair em armadilhas: distribuição das notas, equipes pequenas, tendência, comentários e o que o RH e o gestor fazem depois.
 - [Plano de ação da pesquisa de clima: roteiro para o gestor levar ao time](https://www.grougp.com/blog/plano-de-acao-pesquisa-de-clima/): Como montar o plano de ação da pesquisa de clima por equipe: reunião de devolutiva com perguntas prontas, exemplo preenchido e um ritmo de 90 dias.
 
 ### Desenvolvimento

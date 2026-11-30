@@ -108,7 +108,7 @@ function desenhaAtalhos(){
 $('atalhos').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;periodo=atalho(b.dataset.k);carrega()});
 $('datas').addEventListener('submit',function(e){e.preventDefault();var a=$('de').value,b=$('ate').value;if(!a||!b)return;periodo=a<=b?{de:a,ate:b}:{de:b,ate:a};carrega()});
 $('atualizar').addEventListener('click',function(){carrega(true)});
-$('sair').addEventListener('click',function(){fetch('/api/gestao?recurso=blog',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({acao:'sair'})}).finally(sair)});
+$('sair').addEventListener('click',function(){fetch('/api/gestao/?recurso=blog',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({acao:'sair'})}).finally(sair)});
 
 function porDia(linhas,valor,formato,dica,rotulo){
   if(!linhas.length)return '<p class="muted">Sem dados no período.</p>';
@@ -164,7 +164,7 @@ function render(d){
 }
 function carrega(forcar){
   if(carregando)return;carregando=true;desenhaAtalhos();$('erro').hidden=true;$('atualizar').disabled=true;$('atualizar').textContent='Atualizando…';
-  fetch('/api/gestao?recurso=acessos&de='+periodo.de+'&ate='+periodo.ate+(forcar?'&atualizar=1':''),{credentials:'same-origin',cache:'no-store'})
+  fetch('/api/gestao/?recurso=acessos&de='+periodo.de+'&ate='+periodo.ate+(forcar?'&atualizar=1':''),{credentials:'same-origin',cache:'no-store'})
   .then(function(r){if(r.status===401){sair();throw new Error('')}return r.json().then(function(j){if(!r.ok)throw new Error(j.erro||'Erro ao carregar');return j})})
   .then(render)
   .catch(function(e){if(e.message){$('erro').textContent=e.message;$('erro').hidden=false}})

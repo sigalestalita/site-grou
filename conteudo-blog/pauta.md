@@ -16,7 +16,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Fit cultural na contratação sem virar "contratar iguais"
 - Sucessão de liderança em empresa média
 - Comunicação entre perfis comportamentais: conflitos comuns
-- Perfil comportamental em vendas: o que realmente prevê desempenho
 - Liderança situacional na prática
 - Resiliência no trabalho: como medir e desenvolver
 - Queda de confiança e de feedback na liderança (Pluxee 2026): o que o RH pode fazer pelo gestor
@@ -27,5 +26,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
 - Pesquisa de pulso x pesquisa de clima completa: quando usar cada uma · pilar Clima e engajamento
-- Perfil comportamental em vendas: o que observar ao montar o time comercial · pilar Times e vendas (ainda sem post)
 - Calibração de avaliação de desempenho: como conduzir a reunião (Korn Ferry 2026: 75% das empresas calibram) · pilar Desenvolvimento
+- Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
+- Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas

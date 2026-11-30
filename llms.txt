@@ -56,6 +56,7 @@ Artigos práticos para RH e líderes sobre liderança, análise comportamental, 
 
 ### Desenvolvimento
 
+- [Como aplicar feedback 360 sem virar caça às bruxas](https://www.grougp.com/blog/como-aplicar-feedback-360/): Como aplicar feedback 360 com segurança: seis decisões antes do questionário, regras de anonimato, roteiro de devolutiva e o que esperar de resultado.
 - [O que faz um analista comportamental (e como se tornar um)](https://www.grougp.com/blog/o-que-faz-um-analista-comportamental/): Entenda o que faz um analista comportamental, onde ele atua, como difere do psicólogo e do analista do comportamento e como se formar com certificação PDA.
 - [Matriz 9 box: como aplicar sem rotular talentos (com roteiro de calibração)](https://www.grougp.com/blog/matriz-9box/): Matriz 9 box na prática: como definir desempenho e potencial, conduzir a calibração, ler cada quadrante e evitar rótulos que travam a carreira das pessoas.
 - [Julgamento gerencial: como avaliar se seus líderes decidem bem](https://www.grougp.com/blog/dilemas-de-gestao-julgamento-gerencial/): Entenda o que é julgamento gerencial, como os testes de julgamento situacional avaliam decisões de liderança e como usar o resultado em seleção e sucessão.

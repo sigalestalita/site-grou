@@ -10,7 +10,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma
-- Feedback 360: como aplicar sem virar caça às bruxas
 - PDA ou DISC: diferenças práticas para o RH
 - Como reduzir turnover nos primeiros 90 dias
 - Mapeamento comportamental da equipe: para que serve e como usar
@@ -28,3 +27,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
 - Pesquisa de pulso x pesquisa de clima completa: quando usar cada uma · pilar Clima e engajamento
+- Perfil comportamental em vendas: o que observar ao montar o time comercial · pilar Times e vendas (ainda sem post)
+- Calibração de avaliação de desempenho: como conduzir a reunião (Korn Ferry 2026: 75% das empresas calibram) · pilar Desenvolvimento

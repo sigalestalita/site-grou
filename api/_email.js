@@ -1,7 +1,7 @@
 /* E-mail de confirmação de vaga (cupom de 100%), enviado pelo Resend.
    Variáveis: RESEND_API_KEY (obrigatória para enviar) e, opcional, EMAIL_REMETENTE
    (ex.: "Grou · NR-1 Estratégica <eventos@grougp.com.br>"; o domínio precisa estar verificado no Resend). */
-const SITE = 'https://www.grougp.com';
+const SITE = 'https://grougp.com.br';
 const EVENTO_URL = SITE + '/evento/nr1-estrategica/';
 const TOPO = SITE + '/assets/evento/nr1-estrategica/email/topo-confirmacao.jpg';
 const MAPA = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Instituto Caldeira, Tv. São José, 455 - Navegantes, Porto Alegre - RS');

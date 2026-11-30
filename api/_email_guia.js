@@ -1,7 +1,7 @@
 /* E-mail "Falta pouco" do NR-1 Estratégica, com o Guia do Inscrito em anexo (PDF publicado em /assets).
    Disparado em 09 e 10/11 para todos os inscritos; o painel de gestão usa este mesmo modelo para reenviar
    a quem não recebeu ou corrigiu o e-mail. Foco no conteúdo e na programação (não fala do lançamento do Lumi). */
-const SITE = 'https://www.grougp.com';
+const SITE = 'https://grougp.com.br';
 const EVENTO_URL = SITE + '/evento/nr1-estrategica/';
 const IMG = SITE + '/assets/evento/nr1-estrategica/email/';
 const ENDERECO = 'Instituto Caldeira, Tv. São José, 455 - Navegantes, Porto Alegre - RS';

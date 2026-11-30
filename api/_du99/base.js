@@ -4,7 +4,7 @@
 const crypto = require('crypto');
 const db = require('../_db');
 
-const SITE = 'https://www.grougp.com';
+const SITE = 'https://grougp.com.br';
 const BASE = SITE + '/du99';
 const SUPA = process.env.SUPABASE_URL || 'https://eycvxhstugodnjmblsdl.supabase.co';
 const BUCKET = 'du99';

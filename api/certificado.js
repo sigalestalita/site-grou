@@ -15,7 +15,7 @@ const VALIDAS = 'status=in.(confirmado,pago)';
 
 const SUPA = process.env.SUPABASE_URL || 'https://eycvxhstugodnjmblsdl.supabase.co';
 const BUCKET = 'certificados';
-const SITE = 'https://www.grougp.com';
+const SITE = 'https://grougp.com.br';
 const CERT = SITE + '/evento/nr1-estrategica/certificado/';
 const imagemUrl = (cod) => SUPA + '/storage/v1/object/public/' + BUCKET + '/' + cod + '.jpg';
 const chaveDb = () => String(process.env.SUPABASE_SERVICE_KEY || '').trim().replace(/^["']+|["']+$/g, '').trim();
@@ -97,7 +97,7 @@ module.exports = async (req, res) => {
   try {
     if (req.method === 'GET' && /[?&]pagina=/.test(req.url || '')) return pagina(req, res);
     if (req.method === 'GET') {
-      const url = new URL(req.url, 'https://www.grougp.com');
+      const url = new URL(req.url, 'https://grougp.com.br');
       const cod = String(url.searchParams.get('codigo') || '').trim().toUpperCase();
       if (!/^NR1-[0-9A-F]{4}-[0-9A-F]{4}$/.test(cod)) return c.responde(res, 400, { erro: 'Código inválido.' });
       const linhas = (await db.rest('inscricoes?select=id,nome&evento=eq.' + EVENTO + '&' + VALIDAS + '&limit=5000')) || [];

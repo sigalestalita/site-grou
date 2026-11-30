@@ -4,6 +4,7 @@ const sessao = require('./_sessao');
 const correio = require('./_email');
 const guia = require('./_email_guia');
 const entregas = require('./_entregas');
+const acessos = require('./_acessos');
 const blog = require('./_blog_core').criaBlog({ repoPadrao: 'sigalestalita/site-grou', saida: 'blog' });
 
 const EMAIL_OK = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -15,6 +16,8 @@ module.exports = async (req, res) => {
   const u = await sessao.usuario(req);
   if (!u) return c.responde(res, 401, { erro: 'Sessão expirada. Entre de novo.' });
   if (req.method === 'POST' && !c.origemPermitida(req)) return c.responde(res, 403, { erro: 'Origem não permitida.' });
+  /* painel de acessos (/gestao/acessos/): Google, site e anúncios, só leitura */
+  if (/[?&]recurso=acessos(&|$)/.test(req.url || '')) return acessos.trata(req, res, c.responde);
   /* painel do blog (/blog/admin/): mesmo login da gestão */
   if (/[?&]recurso=blog(&|$)/.test(req.url || '')) {
     const corpo = req.method === 'POST' ? c.corpoJson(req) : {};

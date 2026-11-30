@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acessos do site | Grou</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#07033a;--royal:#120573;--eletrico:#1b3fd6;--ciano:#6cd8cf;--ciano-f:#12a594;--tinta:#0c0a2e;--tinta-2:#4a4d63;--tinta-3:#8b8fa3;--linha:#e4e7f0;--nevoa:#f4f6fb;--laranja:#ff5700;--ft:'Poppins',system-ui,sans-serif;--fc:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--fc);color:var(--tinta);background:var(--nevoa);-webkit-font-smoothing:antialiased}
+.topo{background:linear-gradient(170deg,var(--royal),var(--noite) 70%);color:#fff;padding:18px max(16px,env(safe-area-inset-left)) 70px}
+.topo .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.marca{width:70px;color:#fff}
+.topo h1{margin:0;font-family:var(--ft);font-weight:600;font-size:22px;letter-spacing:-.01em}
+.topo p{margin:2px 0 0;color:#c9cdf0;font-size:13.5px}
+.topo .sp{flex:1}
+.topo a,.topo button.lk{color:#dfe3ff;font-size:13px;text-decoration:none;background:none;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;cursor:pointer;font-family:var(--ft)}
+.topo a:hover,.topo button.lk:hover{background:rgba(255,255,255,.1)}
+main{max-width:1180px;margin:-48px auto 40px;padding:0 max(16px,env(safe-area-inset-left));display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.cartao{background:#fff;border-radius:20px;padding:20px 22px;box-shadow:0 18px 40px -26px rgba(7,3,58,.35)}
+.periodo{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.atalhos,.datas{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.btn{font-family:var(--ft);font-size:13px;font-weight:500;border:1px solid var(--linha);background:#fff;color:var(--tinta);border-radius:999px;padding:8px 14px;cursor:pointer}
+.btn:hover{border-color:var(--eletrico)}
+.btn[aria-pressed="true"],.btn.primario{background:linear-gradient(120deg,var(--royal),var(--eletrico));color:#fff;border-color:transparent}
+.btn[disabled]{opacity:.5;cursor:default}
+.datas label{font-size:13px;color:var(--tinta-2);display:flex;gap:6px;align-items:center}
+.datas input{font:inherit;font-size:13px;border:1px solid var(--linha);border-radius:10px;padding:6px 8px;color:var(--tinta)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.kpis{grid-template-columns:1fr}}
+.kpi{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 18px 40px -28px rgba(7,3,58,.35);display:grid;gap:4px}
+.kpi .r{font-size:12px;font-weight:600;color:var(--tinta-2)}
+.kpi .v{font-family:var(--ft);font-size:28px;font-weight:600;color:var(--royal);font-variant-numeric:tabular-nums;line-height:1.15}
+.kpi .n{font-size:12px;color:var(--tinta-3)}
+.kpi.alerta{box-shadow:inset 0 0 0 2px var(--laranja),0 18px 40px -28px rgba(7,3,58,.35)}
+h2{margin:0 0 6px;font-family:var(--ft);font-weight:600;font-size:18px;color:var(--noite)}
+h3{margin:18px 0 8px;font-family:var(--ft);font-weight:600;font-size:14px;color:var(--noite)}
+.muted{color:var(--tinta-3);font-size:13px;margin:0 0 10px}
+.aviso{border-radius:12px;padding:12px 14px;background:#fff4ec;color:#8a3300;font-size:13.5px;line-height:1.5}
+.aviso.info{background:#eef2ff;color:#1b2a7a}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.g2{grid-template-columns:1fr}}
+.g2>div{min-width:0}
+.tab{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-3);padding:8px 8px;border-bottom:1px solid var(--linha)}
+td{padding:8px;border-bottom:1px solid var(--linha);vertical-align:top}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td:first-child{overflow-wrap:anywhere}
+.pordia{margin-top:6px}
+.pordia-topo{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--tinta-3);min-height:18px}
+.pordia-topo strong{color:var(--tinta);font-weight:600}
+.pordia svg{width:100%;height:150px;display:block}
+.pordia rect{fill:var(--eletrico);opacity:.85;cursor:pointer}
+.pordia rect.ativo,.pordia rect:hover{fill:var(--ciano-f);opacity:1}
+.pordia-eixo{display:flex;font-size:10.5px;color:var(--tinta-3)}
+.pordia-eixo span{text-align:center;overflow:hidden;white-space:nowrap}
+.rodape{font-size:12px;color:var(--tinta-3);margin:0}
+.carregando{padding:30px;text-align:center;color:var(--tinta-3)}
+#conteudo{display:grid;gap:16px;min-width:0}
+</style>
+</head>
+<body>
+<header class="topo"><div class="in">
+  <svg class="marca" aria-label="Grou" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg>
+  <div><h1>Acessos do site</h1><p>Quem encontra o grougp.com.br no Google, quem visita o site e o que os anúncios trazem.</p></div>
+  <span class="sp"></span>
+  <a href="/blog/admin/">Blog</a>
+  <button class="lk" type="button" id="atualizar">Atualizar</button>
+  <button class="lk" type="button" id="sair">Sair</button>
+</div></header>
+<main>
+  <section class="cartao periodo">
+    <div class="atalhos" id="atalhos"></div>
+    <form class="datas" id="datas">
+      <label>De <input type="date" id="de"></label>
+      <label>até <input type="date" id="ate"></label>
+      <button class="btn" type="submit" id="aplicar">Aplicar</button>
+    </form>
+  </section>
+  <div id="erro" class="aviso" hidden></div>
+  <div id="conteudo"><div class="cartao carregando">Carregando os dados…</div></div>
+</main>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var num=function(v){return Number(v||0).toLocaleString('pt-BR')};
+var brl=function(v){return Number(v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
+var dec1=function(v){return v==null?'—':Number(v).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})};
+var hoje=function(){return new Date(Date.now()-3*3600e3).toISOString().slice(0,10)};
+var soma=function(d,n){var t=new Date(d+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)};
+var curto=function(d){return d.slice(8,10)+'/'+d.slice(5,7)};
+var longo=function(d){return d.slice(8,10)+'/'+d.slice(5,7)+'/'+d.slice(0,4)};
+function atalho(k){var h=hoje();if(k==='mes')return{de:h.slice(0,7)+'-01',ate:h};if(k==='mes_passado'){var f=soma(h.slice(0,7)+'-01',-1);return{de:f.slice(0,7)+'-01',ate:f}}return{de:soma(h,-(Number(k)-1)),ate:h}}
+var ATALHOS=[['7','7 dias'],['28','28 dias'],['90','90 dias'],['mes','Este mês'],['mes_passado','Mês passado']];
+var periodo=atalho('28'),carregando=false;
+function sair(){location.href='/gestao/?volta=/gestao/acessos/'}
+function desenhaAtalhos(){
+  $('atalhos').innerHTML=ATALHOS.map(function(a){var p=atalho(a[0]);var on=p.de===periodo.de&&p.ate===periodo.ate;return '<button class="btn" type="button" data-k="'+a[0]+'" aria-pressed="'+on+'">'+a[1]+'</button>'}).join('');
+  $('de').value=periodo.de;$('ate').value=periodo.ate;$('ate').max=hoje();
+}
+$('atalhos').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;periodo=atalho(b.dataset.k);carrega()});
+$('datas').addEventListener('submit',function(e){e.preventDefault();var a=$('de').value,b=$('ate').value;if(!a||!b)return;periodo=a<=b?{de:a,ate:b}:{de:b,ate:a};carrega()});
+$('atualizar').addEventListener('click',function(){carrega(true)});
+$('sair').addEventListener('click',function(){fetch('/api/gestao?recurso=blog',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({acao:'sair'})}).finally(sair)});
+
+function porDia(linhas,valor,formato,dica,rotulo){
+  if(!linhas.length)return '<p class="muted">Sem dados no período.</p>';
+  var max=Math.max.apply(null,[1].concat(linhas.map(valor)));var w=100/linhas.length;var passo=Math.max(1,Math.ceil(linhas.length/8));
+  var id='pd'+Math.random().toString(36).slice(2);
+  var rects=linhas.map(function(l,i){var h=valor(l)/max*38;return '<rect data-i="'+i+'" x="'+(i*w+w*.12)+'" width="'+(w*.76)+'" y="'+(40-h)+'" height="'+Math.max(h,.3)+'" rx=".4"></rect>'}).join('');
+  var eixo=linhas.map(function(l,i){return '<span style="width:'+w+'%">'+(i%passo===0?curto(l.data):'')+'</span>'}).join('');
+  setTimeout(function(){var el=$(id);if(!el)return;var topo=el.querySelector('.pordia-topo strong');
+    el.addEventListener('mouseover',function(e){var r=e.target.closest('rect');if(!r)return;var l=linhas[r.dataset.i];el.querySelectorAll('rect.ativo').forEach(function(x){x.classList.remove('ativo')});r.classList.add('ativo');topo.textContent=longo(l.data)+' · '+dica(l).join(' · ')});
+    el.addEventListener('click',function(e){var r=e.target.closest('rect');if(r)r.dispatchEvent(new MouseEvent('mouseover',{bubbles:true}))});},0);
+  return '<div class="pordia" id="'+id+'" role="img" aria-label="'+esc(rotulo)+'"><div class="pordia-topo"><span>'+formato(max)+'</span><strong>passe o mouse numa barra</strong></div><svg viewBox="0 0 100 40" preserveAspectRatio="none">'+rects+'</svg><div class="pordia-eixo">'+eixo+'</div></div>';
+}
+function tabela(cab,linhas){
+  if(!linhas.length)return '<p class="muted">Nada no período.</p>';
+  return '<div class="tab"><table><thead><tr>'+cab.map(function(c,i){return '<th'+(i?' class="num"':'')+'>'+esc(c)+'</th>'}).join('')+'</tr></thead><tbody>'+linhas.map(function(l){return '<tr>'+l.map(function(v,i){return '<td'+(i?' class="num"':'')+'>'+esc(v)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>';
+}
+function falhou(f,nome){return '<div class="aviso'+(f.configurar?' info':'')+'">'+(f.configurar?esc(nome.charAt(0).toUpperCase()+nome.slice(1))+' ainda não está conectado. ':'Não foi possível carregar '+esc(nome)+'. ')+esc(f.erro)+'</div>'}
+function kpi(r,v,n,alerta){return '<div class="kpi'+(alerta?' alerta':'')+'"><span class="r">'+esc(r)+'</span><span class="v">'+esc(v)+'</span>'+(n?'<span class="n">'+esc(n)+'</span>':'')+'</div>'}
+var poucas=function(t){return t.cliques>100&&t.visitasSite/t.cliques<.05};
+
+function render(d){
+  var g=d.google,s=d.site,a=d.anuncios,h='';
+  h+='<div class="kpis">'+
+    kpi('Aparições no Google',g.ok?num(g.total.aparicoes):'—','vezes em que o site apareceu numa busca')+
+    kpi('Cliques vindos do Google',g.ok?num(g.total.cliques):'—',g.ok?'posição média '+dec1(g.total.posicao)+' (1 a 10 é a 1ª página)':'')+
+    kpi('Visitas ao site',s.ok?num(s.total.visitas):'—',s.ok?num(s.total.pessoas)+' pessoas · '+num(s.ia.visitas)+' vindas de IAs':'')+
+    kpi('Investimento em anúncios',a.ok?brl(a.total.investimento):'—','Meta Ads')+
+    kpi('Leads dos anúncios',a.ok?num(a.total.leads):'—',a.ok?num(a.total.cliques)+' cliques em links':'')+
+    kpi('Visitas ao site pelos anúncios',a.ok?num(a.total.visitasSite):'—','página carregada depois do clique',a.ok&&poucas(a.total))+
+  '</div>';
+  h+='<section class="cartao"><h2>Google</h2>';
+  if(!g.ok)h+=falhou(g,'o Search Console');else{
+    h+='<p class="muted">O Google mostra os dados com 2 ou 3 dias de atraso. O site novo está no domínio grougp.com.br desde 30/11/2026.</p>';
+    h+=porDia(g.porDia,function(l){return l.aparicoes},num,function(l){return[num(l.aparicoes)+' aparições',num(l.cliques)+' cliques','posição '+dec1(l.posicao)]},'Aparições no Google por dia');
+    h+='<div class="g2"><div><h3>Buscas em que a Grou apareceu</h3>'+tabela(['Busca','Aparições','Cliques','Posição'],g.buscas.slice(0,15).map(function(b){return[b.busca,num(b.aparicoes),num(b.cliques),dec1(b.posicao)]}))+'</div>'+
+      '<div><h3>Páginas que aparecem</h3>'+tabela(['Página','Aparições','Cliques','Posição'],g.paginas.slice(0,15).map(function(p){return[p.pagina.replace(/^https?:\/\//,''),num(p.aparicoes),num(p.cliques),dec1(p.posicao)]}))+'</div></div>';
+  }
+  h+='</section><section class="cartao"><h2>Site</h2>';
+  if(!s.ok)h+=falhou(s,'o Google Analytics');else{
+    h+=porDia(s.porDia,function(l){return l.visitas},num,function(l){return[num(l.visitas)+' visitas',num(l.pessoas)+' pessoas',num(l.paginas)+' páginas vistas']},'Visitas ao site por dia');
+    h+='<div class="g2"><div><h3>De onde vêm as visitas</h3>'+tabela(['Origem','Visitas'],s.canais.map(function(c){return[c.canal,num(c.visitas)]}))+'</div>'+
+      '<div><h3>Páginas mais vistas</h3>'+tabela(['Página','Visualizações'],s.paginas.slice(0,15).map(function(p){return[p.pagina,num(p.visualizacoes)]}))+'</div></div>';
+    h+='<h3>Visitas vindas de assistentes de IA</h3>'+(s.ia.fontes.length?tabela(['Origem','Visitas'],s.ia.fontes.map(function(f){return[f.fonte,num(f.visitas)]})):'<p class="muted">Nenhuma visita vinda de ChatGPT, Perplexity, Gemini, Copilot ou Claude no período.</p>');
+  }
+  h+='</section><section class="cartao"><h2>Anúncios da Meta</h2>';
+  if(!a.ok)h+=falhou(a,'a Meta');else{
+    if(poucas(a.total))h+='<div class="aviso">Os anúncios geraram '+num(a.total.cliques)+' cliques em links, mas a Meta registrou só '+num(a.total.visitasSite)+' visitas ao site. É o esperado quando os anúncios usam o formulário do Instagram em vez de levar ao site, ou quando falta o pixel da Meta no site.</div>';
+    h+=porDia(a.porDia,function(l){return l.investimento},brl,function(l){return[brl(l.investimento),num(l.impressoes)+' impressões',num(l.cliques)+' cliques']},'Investimento em anúncios por dia');
+    h+='<h3>Campanhas</h3>'+tabela(['Campanha','Investimento','Alcance','Cliques no link','Visitas ao site','Leads'],a.campanhas.map(function(c){return[c.campanha,brl(c.investimento),num(c.alcance),num(c.cliques),num(c.visitasSite),num(c.leads)]}));
+  }
+  h+='</section><p class="rodape">Dados de '+longo(d.periodo.de)+' a '+longo(d.periodo.ate)+' · buscados em '+new Date(d.atualizado).toLocaleString('pt-BR')+'. Ficam guardados por 10 minutos; "Atualizar" busca de novo.</p>';
+  $('conteudo').innerHTML=h;
+}
+function carrega(forcar){
+  if(carregando)return;carregando=true;desenhaAtalhos();$('erro').hidden=true;$('atualizar').disabled=true;$('atualizar').textContent='Atualizando…';
+  fetch('/api/gestao?recurso=acessos&de='+periodo.de+'&ate='+periodo.ate+(forcar?'&atualizar=1':''),{credentials:'same-origin',cache:'no-store'})
+  .then(function(r){if(r.status===401){sair();throw new Error('')}return r.json().then(function(j){if(!r.ok)throw new Error(j.erro||'Erro ao carregar');return j})})
+  .then(render)
+  .catch(function(e){if(e.message){$('erro').textContent=e.message;$('erro').hidden=false}})
+  .finally(function(){carregando=false;$('atualizar').disabled=false;$('atualizar').textContent='Atualizar'});
+}
+carrega();
+})();
+</script>
+</body>
+</html>

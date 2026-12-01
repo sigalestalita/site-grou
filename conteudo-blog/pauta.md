@@ -3,15 +3,13 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Como montar um PDI que sai do papel (modelo + exemplo preenchido) · pilar Desenvolvimento
-- Primeiros 90 dias como gestor (evitar "líder de primeira viagem": a busca mistura com viagem) · pilar Liderança
+- Como delegar tarefas: o que passar, para quem e como acompanhar · pilar Liderança
+- Mapeamento comportamental da equipe: para que serve e como usar · pilar Análise comportamental (sem post novo desde 25/11)
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma
-- PDA ou DISC: diferenças práticas para o RH
 - Como reduzir turnover nos primeiros 90 dias
-- Mapeamento comportamental da equipe: para que serve e como usar
 - Fit cultural na contratação sem virar "contratar iguais"
 - Sucessão de liderança em empresa média
 - Comunicação entre perfis comportamentais: conflitos comuns
@@ -30,3 +28,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
 - Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança
+- Como liderar ex-colegas: roteiros de conversa para o recém-promovido · pilar Liderança
+- Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento

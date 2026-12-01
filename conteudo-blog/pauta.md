@@ -5,7 +5,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 ## Prioridade
 - Como montar um PDI que sai do papel (modelo + exemplo preenchido) · pilar Desenvolvimento
 - Primeiros 90 dias como gestor (evitar "líder de primeira viagem": a busca mistura com viagem) · pilar Liderança
-- Treinamento NR-1 para líderes: o que um bom programa cobre e como medir se funcionou · pilar NR-1 e liderança
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -29,3 +28,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Calibração de avaliação de desempenho: como conduzir a reunião (Korn Ferry 2026: 75% das empresas calibram) · pilar Desenvolvimento
 - Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
+- Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
+- Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança

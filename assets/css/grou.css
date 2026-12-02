@@ -314,6 +314,19 @@ body.gaveta-aberta{overflow:hidden}
 [data-reveal="scale"]{transform:scale(.93)}
 [data-reveal="blur"]{filter:blur(12px);transform:translateY(18px)}
 [data-reveal].dentro{opacity:1;transform:none;filter:none}
+/* celular: os blocos entram de baixo, não pelos lados (entrar pela lateral esticava a página para os lados) */
+@media (max-width:900px){[data-reveal="left"],[data-reveal="right"]{transform:translateY(24px)}}
+/* nada decorativo empurra a página para os lados */
+html{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+/* celular: menu aberto esconde os botões flutuantes (WhatsApp do site e do RD) */
+body.gaveta-aberta .zap,body.gaveta-aberta [class*="rdstation-popup-position-bottom"]{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+/* celular: os três números do topo em três colunas iguais, número em cima e legenda embaixo */
+@media (max-width:560px){
+  .hero-selos{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+  .hero-selo{display:flex!important;flex-direction:column;align-items:center;gap:2px;line-height:1.3;font-size:12.5px}
+  .hero-selo b{font-size:17px}
+}
 
 /* Revelação palavra a palavra */
 .palavras .pw{display:inline-block;opacity:0;transform:translateY(.4em);transition:opacity .6s ease,transform .6s var(--suave);transition-delay:var(--d,0ms)}

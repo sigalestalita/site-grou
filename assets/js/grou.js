@@ -795,7 +795,9 @@
   (function () {
     var zap = $('.zap');
     if (!zap) return;
-    aoRolar(function () { zap.classList.toggle('visivel', window.scrollY > 520); });
+    /* se o botão de WhatsApp do RD Station estiver na página, ele fica sozinho: dois botões iguais se sobrepunham no canto */
+    var temRD = function () { return !!document.querySelector('[class*="rdstation-popup-position-bottom"]'); };
+    aoRolar(function () { zap.classList.toggle('visivel', window.scrollY > 520 && !temRD()); });
   })();
 
   /* ====================================================================== */

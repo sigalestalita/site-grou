@@ -4,7 +4,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 
 ## Prioridade
 - Como delegar tarefas: o que passar, para quem e como acompanhar · pilar Liderança
-- Mapeamento comportamental da equipe: para que serve e como usar · pilar Análise comportamental (sem post novo desde 25/11)
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -30,3 +29,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança
 - Como liderar ex-colegas: roteiros de conversa para o recém-promovido · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
+- Acordos de trabalho da equipe: como escrever, quantos ter e como revisar · pilar Times e vendas ou Liderança
+- Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental

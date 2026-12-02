@@ -9,7 +9,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma
 - Como reduzir turnover nos primeiros 90 dias
-- Fit cultural na contratação sem virar "contratar iguais"
 - Sucessão de liderança em empresa média
 - Comunicação entre perfis comportamentais: conflitos comuns
 - Liderança situacional na prática
@@ -31,3 +30,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
 - Acordos de trabalho da equipe: como escrever, quantos ter e como revisar · pilar Times e vendas ou Liderança
 - Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental
+- Valores da empresa em comportamentos observáveis: oficina com gestores para escrever o que se espera · pilar Clima e engajamento ou Recrutamento e seleção
+- Prévia realista da vaga: o que contar ao candidato antes da proposta · pilar Recrutamento e seleção

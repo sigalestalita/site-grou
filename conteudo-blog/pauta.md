@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Como delegar tarefas: o que passar, para quem e como acompanhar · pilar Liderança
+- Prévia realista da vaga: o que contar ao candidato antes da proposta · pilar Recrutamento e seleção
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -31,4 +31,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Acordos de trabalho da equipe: como escrever, quantos ter e como revisar · pilar Times e vendas ou Liderança
 - Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental
 - Valores da empresa em comportamentos observáveis: oficina com gestores para escrever o que se espera · pilar Clima e engajamento ou Recrutamento e seleção
-- Prévia realista da vaga: o que contar ao candidato antes da proposta · pilar Recrutamento e seleção
+- Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
+- Gestor sobrecarregado de operação: como o RH ajuda a redesenhar a agenda da média liderança (Crescimentum 2026: 76% com desvio de função) · pilar Liderança ou Desenvolvimento
+- IA e liderança: o que o gestor deixa de ensinar quando faz tudo sozinho com a ferramenta (Afferolab e Tera 2026) · pilar Liderança

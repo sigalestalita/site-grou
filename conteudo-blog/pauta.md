@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Prévia realista da vaga: o que contar ao candidato antes da proposta · pilar Recrutamento e seleção
+- Calibração de avaliação de desempenho: como conduzir a reunião (Korn Ferry 2026: 75% das empresas calibram) · pilar Desenvolvimento
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -20,7 +20,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
 - Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
-- Calibração de avaliação de desempenho: como conduzir a reunião (Korn Ferry 2026: 75% das empresas calibram) · pilar Desenvolvimento
 - Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
@@ -36,3 +35,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Taxa de participação na pesquisa de clima: o que derruba a adesão e como recuperar (Gallup 2024: só 8% concordam totalmente que a empresa age sobre as pesquisas) · pilar Clima e engajamento
 - Como comunicar o resultado da pesquisa de clima para a empresa toda: o que mostrar, o que não mostrar e em que ordem · pilar Clima e engajamento
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
+- Conversa de 30 dias com o recém-contratado: perguntas para descobrir o que ele encontrou de diferente do que ouviu na seleção (sequência do post de 04/12) · pilar Recrutamento e seleção ou Desenvolvimento
+- Entrevista de desligamento: como coletar e usar os motivos de saída para ajustar a seleção · pilar Recrutamento e seleção
+- Descrição de cargo por comportamentos: como escrever o que a função pede antes de abrir a vaga · pilar Análise comportamental

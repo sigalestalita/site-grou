@@ -1,3 +1,6 @@
+/* Vercel Web Analytics: visitas por página (ligar em Analytics no painel da Vercel) */
+(function () { try { if (window.va) return; window.va = function () { (window.vaq = window.vaq || []).push(arguments); }; var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s); } catch (e) {} })();
+
 /* ==========================================================================
    Grou — camada de movimento e interação
    Sem dependências. Tudo degrada bem sem JS e respeita prefers-reduced-motion.

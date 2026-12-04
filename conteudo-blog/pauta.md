@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Calibração de avaliação de desempenho: como conduzir a reunião (Korn Ferry 2026: 75% das empresas calibram) · pilar Desenvolvimento
+- Conversa de 30 dias com o recém-contratado: perguntas para descobrir o que ele encontrou de diferente do que ouviu na seleção (sequência do post de 04/12) · pilar Recrutamento e seleção ou Desenvolvimento
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -35,6 +35,8 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Taxa de participação na pesquisa de clima: o que derruba a adesão e como recuperar (Gallup 2024: só 8% concordam totalmente que a empresa age sobre as pesquisas) · pilar Clima e engajamento
 - Como comunicar o resultado da pesquisa de clima para a empresa toda: o que mostrar, o que não mostrar e em que ordem · pilar Clima e engajamento
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
-- Conversa de 30 dias com o recém-contratado: perguntas para descobrir o que ele encontrou de diferente do que ouviu na seleção (sequência do post de 04/12) · pilar Recrutamento e seleção ou Desenvolvimento
 - Entrevista de desligamento: como coletar e usar os motivos de saída para ajustar a seleção · pilar Recrutamento e seleção
 - Descrição de cargo por comportamentos: como escrever o que a função pede antes de abrir a vaga · pilar Análise comportamental
+- Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
+- Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
+- Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança

@@ -112,6 +112,28 @@
   },
   "redirects": [
     {
+      "source": "/:path((?!api/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.grougp.com"
+        }
+      ],
+      "destination": "https://grougp.com.br/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!api/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "grougp.com"
+        }
+      ],
+      "destination": "https://grougp.com.br/:path",
+      "permanent": true
+    },
+    {
       "source": "/conteudo/",
       "destination": "/blog/",
       "permanent": true

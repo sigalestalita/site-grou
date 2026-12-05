@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Conversa de 30 dias com o recém-contratado: perguntas para descobrir o que ele encontrou de diferente do que ouviu na seleção (sequência do post de 04/12) · pilar Recrutamento e seleção ou Desenvolvimento
+- Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança (pilar há mais tempo sem post, último em 01/12)
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -23,7 +23,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
-- Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança
 - Como liderar ex-colegas: roteiros de conversa para o recém-promovido · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
 - Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental
@@ -42,3 +41,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Manual de uso pessoal ("como eu trabalho melhor"): uma página por pessoa para acelerar a integração no time, com apoio do perfil comportamental · pilar Análise comportamental ou Times e vendas
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
 - Reuniões de equipe: auditoria das reuniões recorrentes e o que passar para comunicação assíncrona · pilar Liderança ou Times e vendas
+- Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
+- Colega de referência (buddy) na integração: como escolher, o que pedir e por quanto tempo (Bauer et al., 2025: peso da aceitação social) · pilar Desenvolvimento ou Times e vendas
+- Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento

@@ -41,12 +41,12 @@
 
   /* ---------- Aviso de cookies ---------- */
   var CSS =
-    '.ck{position:fixed;z-index:95;left:12px;right:12px;bottom:calc(12px + var(--ck-base,0px) + env(safe-area-inset-bottom,0px));' +
+    /* o aviso só se move com translate (sobe acima de barras ou vai para o topo): mover com top/bottom contaria como salto de layout */
+    '.ck{position:fixed;z-index:95;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));translate:0 calc(-1 * var(--ck-sobe,0px));' +
     'max-width:440px;padding:12px 14px;border-radius:14px;background:#fff;color:#0c0a2e;border:1px solid #e4e7f0;' +
     'box-shadow:0 16px 40px rgba(12,10,46,.16);font:300 12.5px/1.45 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;' +
-    'transform:translateY(12px);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s,top .3s,bottom .3s}' +
+    'transform:translateY(12px);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s,translate .3s}' +
     '.ck.ck-on{transform:none;opacity:1}' +
-    '.ck.ck-cima{top:var(--ck-topo,12px);bottom:auto}' +
     '.ck p{margin:0 0 10px}' +
     '.ck a{color:#120573;font-weight:500;text-decoration:underline;text-underline-offset:2px}' +
     '.ck-bts{display:flex;gap:8px;justify-content:flex-end}' +
@@ -55,10 +55,11 @@
     '.ck-aceitar{background:#120573;color:#fff}' +
     '.ck-bts button:focus-visible{outline:2px solid #12a594;outline-offset:2px}' +
     /* telas grandes: uma linha só (texto ao lado dos botões), baixa e no canto, sem cobrir o topo da página */
-    '@media (min-width:700px){.ck{left:24px;right:auto;bottom:calc(20px + var(--ck-base,0px));max-width:680px;display:flex;align-items:center;gap:20px;padding:12px 14px 12px 20px;font-size:13px}' +
+    '@media (min-width:700px){.ck{left:24px;right:auto;bottom:20px;max-width:680px;display:flex;align-items:center;gap:20px;padding:12px 14px 12px 20px;font-size:13px}' +
     '.ck p{margin:0}.ck-bts{flex:none}.ck-bts button{min-height:38px;padding:0 18px}}' +
     /* com o aviso aberto, o botão do WhatsApp sobe para não ficar escondido */
-    'html.ck-aberto .zap{bottom:calc(var(--ck-h,0px) + 24px + var(--ck-base,0px))!important}' +
+    '.zap{transition-property:transform,box-shadow,opacity,translate}' +
+    'html.ck-aberto .zap{translate:0 calc(-1 * var(--ck-zap,0px))}' +
     '@media (prefers-reduced-motion:reduce){.ck{transition:none}}';
 
   /* Posição do aviso: embaixo, acima das barras fixas da página (barra de inscrição, navegação do celular).
@@ -111,12 +112,15 @@
     var raiz = document.documentElement;
     var base = alturaVisivel(fixas.baixo, 'baixo');
     var topo = alturaVisivel(fixas.topo, 'topo');
-    var h = aviso.offsetHeight, H = window.innerHeight, folga = window.innerWidth < 700 ? 12 : 20;
-    var emCima = cobreBotao(H - base - folga - h, H - base - folga) && !cobreBotao(topo + 8, topo + 8 + h);
-    raiz.style.setProperty('--ck-base', base + 'px');
-    raiz.style.setProperty('--ck-topo', (topo + 8) + 'px');
+    var h = aviso.offsetHeight, H = window.innerHeight;
+    var fundo = parseFloat(getComputedStyle(aviso).bottom) || 12;   /* distância natural até a borda de baixo */
+    var natural = H - fundo - h;                                     /* topo do aviso sem deslocamento */
+    var emCima = cobreBotao(natural - base, natural - base + h) && !cobreBotao(topo + 8, topo + 8 + h);
+    raiz.style.setProperty('--ck-sobe', (emCima ? natural - (topo + 8) : base) + 'px');
     aviso.classList.toggle('ck-cima', emCima);
-    raiz.style.setProperty('--ck-h', (emCima ? 0 : h + folga - 12) + 'px');
+    var zap = document.querySelector('.zap'), sobeZap = 0;
+    if (zap && !emCima) sobeZap = Math.max(0, fundo + base + h + 10 - (parseFloat(getComputedStyle(zap).bottom) || 0));
+    raiz.style.setProperty('--ck-zap', sobeZap + 'px');
   }
   var espera = null, espera2 = null;
   /* mede logo que a rolagem para e de novo depois que as barras que entram deslizando terminam de aparecer */

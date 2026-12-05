@@ -740,6 +740,11 @@ body.gaveta-aberta .zap,body.gaveta-aberta [class*="rdstation-popup-position-bot
   padding-top:24px;padding-right:clamp(70px,7vw,88px); /* folga para o botão flutuante do WhatsApp */
   border-top:1px solid rgba(255,255,255,.12);font-size:12px;color:rgba(255,255,255,.44)}
 .rodape-base a:hover{color:var(--ciano)}
+/* identificação da empresa (razão social, CNPJ, endereço e contato), abaixo da linha de direitos */
+.rodape-empresa{margin:14px 0 0;padding-right:clamp(70px,7vw,88px);font-size:11.5px;line-height:1.7;color:rgba(255,255,255,.55)}
+.rodape-empresa a{color:inherit;text-decoration:none}
+.rodape-empresa a,.rodape-empresa span{white-space:nowrap}
+.rodape-empresa a:hover{color:var(--ciano)}
 
 /* Faixa de chamada no rodapé */
 .rodape-cta{text-align:center;padding-bottom:clamp(44px,6vw,64px);border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:clamp(40px,5vw,54px)}

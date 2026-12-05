@@ -1,5 +1,8 @@
-/* Vercel Web Analytics: visitas por página (ligar em Analytics no painel da Vercel) */
-(function () { try { if (window.va) return; window.va = function () { (window.vaq = window.vaq || []).push(arguments); }; var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s); } catch (e) {} })();
+/* Vercel Web Analytics: visitas por página.
+   Desligado até o Analytics ser ativado no projeto site-grou da Vercel: sem isso o arquivo dá 404 e erro no console.
+   Depois de ativar lá, trocar false por true. */
+var ANALYTICS_VERCEL = false;
+(function () { try { if (!ANALYTICS_VERCEL || window.va) return; window.va = function () { (window.vaq = window.vaq || []).push(arguments); }; var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s); } catch (e) {} })();
 
 /* ==========================================================================
    Grou — camada de movimento e interação

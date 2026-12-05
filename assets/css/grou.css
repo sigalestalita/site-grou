@@ -12,7 +12,7 @@
   /* Ciano — cor de apoio / destaque */
   --ciano:#6cd8cf; --ciano-rgb:108 216 207; --ciano-hover:#8ce3db;
   --ciano-forte:#12a594;
-  --ciano-texto:#0f8778;
+  --ciano-texto:#0e7d6f; /* um tom abaixo de #0f8778: contraste 4,6:1 sobre branco e sobre o fundo ciano claro */
   --ciano-fundo:#e8f9f6;
   /* Ação — azul royal sobre fundo claro, ciano sobre fundo escuro */
   --acao:#120573; --acao-rgb:18 5 115;
@@ -1801,7 +1801,7 @@ body.gaveta-aberta .zap,body.gaveta-aberta [class*="rdstation-popup-position-bot
   line-height:1;color:var(--azul-royal);
 }
 .eco-num span{
-  font-size:clamp(9px,1vw,11.5px);line-height:1.25;color:var(--tinta-tenue);max-width:15ch;
+  font-size:clamp(9px,1vw,11.5px);line-height:1.25;color:#6f748d;max-width:15ch; /* tom do --tinta-tenue escurecido para contraste 4,6:1 */
 }
 /* Nome da solução, revelado no destaque */
 .eco-nome{

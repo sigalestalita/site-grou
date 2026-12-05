@@ -314,6 +314,9 @@ body.gaveta-aberta{overflow:hidden}
 [data-reveal="scale"]{transform:scale(.93)}
 [data-reveal="blur"]{filter:blur(12px);transform:translateY(18px)}
 [data-reveal].dentro{opacity:1;transform:none;filter:none}
+/* primeira tela: o topo entra sozinho pelo CSS, com o mesmo movimento, sem esperar o JavaScript (o título aparecia só depois dos scripts) */
+.hero [data-reveal]{animation:entra-topo .9s var(--mola) var(--d,0ms) both}
+@keyframes entra-topo{from{opacity:.01}to{opacity:1;transform:none;filter:none}}
 /* celular: os blocos entram de baixo, não pelos lados (entrar pela lateral esticava a página para os lados) */
 @media (max-width:900px){[data-reveal="left"],[data-reveal="right"]{transform:translateY(24px)}}
 /* nada decorativo empurra a página para os lados */

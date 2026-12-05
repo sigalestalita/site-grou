@@ -26,7 +26,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança
 - Como liderar ex-colegas: roteiros de conversa para o recém-promovido · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
-- Acordos de trabalho da equipe: como escrever, quantos ter e como revisar · pilar Times e vendas ou Liderança
 - Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental
 - Valores da empresa em comportamentos observáveis: oficina com gestores para escrever o que se espera · pilar Clima e engajamento ou Recrutamento e seleção
 - Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
@@ -40,3 +39,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
+- Manual de uso pessoal ("como eu trabalho melhor"): uma página por pessoa para acelerar a integração no time, com apoio do perfil comportamental · pilar Análise comportamental ou Times e vendas
+- Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
+- Reuniões de equipe: auditoria das reuniões recorrentes e o que passar para comunicação assíncrona · pilar Liderança ou Times e vendas

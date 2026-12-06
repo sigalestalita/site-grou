@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Retorno de afastamento: como o gestor conduz o contato e a volta (Lancet Psychiatry 2017: contato do gestor muda com treino) · pilar NR-1 e liderança (pilar há mais tempo sem post, último em 01/12)
+- Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental (pilar há mais tempo sem post, último em 02/12)
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -25,7 +25,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
 - Como liderar ex-colegas: roteiros de conversa para o recém-promovido · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
-- Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental
 - Valores da empresa em comportamentos observáveis: oficina com gestores para escrever o que se espera · pilar Clima e engajamento ou Recrutamento e seleção
 - Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
 - Gestor sobrecarregado de operação: como o RH ajuda a redesenhar a agenda da média liderança (Crescimentum 2026: 76% com desvio de função) · pilar Liderança ou Desenvolvimento
@@ -44,3 +43,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
 - Colega de referência (buddy) na integração: como escolher, o que pedir e por quanto tempo (Bauer et al., 2025: peso da aceitação social) · pilar Desenvolvimento ou Times e vendas
 - Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento
+- Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança
+- Retorno de licença-maternidade e de licenças longas: conversa de volta e plano das primeiras semanas (sequência do post de 06/12; exige abrir as regras de estabilidade na fonte oficial) · pilar Liderança
+- Roteiro de ensaio de conversas difíceis para turmas de líderes: como montar casos, duplas e devolutiva do facilitador · pilar Desenvolvimento ou NR-1 e liderança

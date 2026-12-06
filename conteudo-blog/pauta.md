@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Perfil natural x perfil adaptado: como o gestor lê sinais de desgaste · pilar Análise comportamental (pilar há mais tempo sem post, último em 02/12)
+- Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento (pilar há mais tempo sem post, último em 03/12)
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -18,7 +18,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Team building que gera mudança de comportamento
 - Como dar feedback negativo sem destruir a relação
 - Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
-- Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
 - Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
@@ -46,3 +45,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança
 - Retorno de licença-maternidade e de licenças longas: conversa de volta e plano das primeiras semanas (sequência do post de 06/12; exige abrir as regras de estabilidade na fonte oficial) · pilar Liderança
 - Roteiro de ensaio de conversas difíceis para turmas de líderes: como montar casos, duplas e devolutiva do facilitador · pilar Desenvolvimento ou NR-1 e liderança
+- Subaproveitamento: como o gestor identifica e trata quem está com pouco desafio (sequência do post de 06/12 sobre natural e adaptado; exige fonte independente) · pilar Liderança ou Desenvolvimento
+- Pausas e recuperação na agenda do time: como o gestor organiza blocos de trabalho (Cambridge 2015; Leikas 2020; sem invadir saúde emocional, que é do Lumi) · pilar Liderança
+- Consentimento e sigilo no uso de relatórios comportamentais: quem vê o quê e como combinar antes da aplicação (exige abrir a LGPD na fonte oficial) · pilar Análise comportamental

@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /blog/admin/
 Disallow: /gestao/
+Disallow: /analise-sdr/
 
 Sitemap: https://grougp.com.br/sitemap.xml

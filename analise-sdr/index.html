@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Análise de atendimento | Grou</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#07033a;--royal:#120573;--profundo:#03104f;--eletrico:#1b3fd6;
+  --ciano:#6cd8cf;--ciano-f:#12a594;--ciano-t:#0f8778;--ciano-fundo:#e8f9f6;
+  --tinta:#0c0a2e;--tinta-2:#4a4d63;--tinta-3:#8b8fa3;--linha:#e4e7f0;--nevoa:#f4f6fb;--nevoa-2:#eef1f8;--branco:#fff;
+  --ruim:#c2410c;--ruim-fundo:#fff1e8;--ok:#12a594;--alerta:#b45309;
+  --ft:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;--fc:'Montserrat',system-ui,sans-serif;
+  --raio:18px;--raio-g:26px;--maxw:1180px;--gut:clamp(16px,4.5vw,56px);
+  --sombra-s:0 4px 16px rgba(12,10,46,.06);--sombra-m:0 16px 40px rgba(12,10,46,.10);--sombra-g:0 30px 70px rgba(12,10,46,.18);
+  --mola:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:var(--fc);font-size:15px;line-height:1.55;color:var(--tinta);background:var(--nevoa);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--ft);color:var(--noite);margin:0;letter-spacing:-.02em}
+button,input,select{font:inherit}
+a{color:var(--eletrico)}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--gut)}
+.marca{display:block;color:currentColor}
+
+/* ---------- login ---------- */
+#login{min-height:100vh;display:grid;place-items:center;padding:24px;
+  background:radial-gradient(900px 520px at 50% -8%,rgba(108,216,207,.28),transparent 62%),radial-gradient(700px 500px at 100% 100%,rgba(27,63,214,.5),transparent 65%),linear-gradient(170deg,var(--royal),var(--noite) 60%)}
+.cartao{width:min(420px,100%);padding:34px 30px 30px;border-radius:24px;background:#fff;box-shadow:0 40px 100px -24px rgba(0,0,0,.7);display:grid;gap:16px}
+.cartao .marca{width:84px;color:var(--noite)}
+.cartao h1{font-size:24px;font-weight:600}
+.sub{margin:-6px 0 0;font-size:13.5px;color:var(--tinta-2)}
+.campo{display:grid;gap:6px}.campo>span{font-family:var(--ft);font-size:12px;font-weight:600}
+.entrada{position:relative}
+.cartao input{width:100%;padding:14px;border:0;border-radius:12px;background:var(--nevoa);box-shadow:inset 0 0 0 1.5px var(--linha);font-size:15px;color:var(--tinta)}
+.cartao input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--ciano-f),0 0 0 4px rgba(108,216,207,.25)}
+.entrada input{padding-right:78px}
+.ver{position:absolute;right:8px;top:50%;transform:translateY(-50%);padding:6px 10px;border:0;border-radius:8px;background:none;cursor:pointer;font-family:var(--ft);font-size:12px;font-weight:600;color:var(--eletrico)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border:0;border-radius:999px;cursor:pointer;font-family:var(--ft);font-size:14.5px;font-weight:600;color:#fff;background:linear-gradient(120deg,var(--royal),var(--eletrico));transition:transform .2s,box-shadow .2s;text-decoration:none}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 30px -14px rgba(27,63,214,.8)}
+.btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.erro{margin:0;padding:10px 13px;border-radius:10px;background:#fdecee;color:#9b1c2c;font-size:13px}
+.nota-p{margin:0;text-align:center;font-size:12px;color:var(--tinta-3)}
+
+/* ---------- topo ---------- */
+.topo{position:sticky;top:0;z-index:30;background:rgba(7,3,58,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.topo .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.topo .marca{width:64px;color:#fff}
+.topo .titulo{font-family:var(--ft);font-weight:500;font-size:14px;opacity:.85;padding-left:16px;border-left:1px solid rgba(255,255,255,.2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topo .dir{margin-left:auto;display:flex;align-items:center;gap:12px;font-size:12.5px;min-width:0}
+.topo .quem{opacity:.7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topo select{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 12px}
+.sair{background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-family:var(--ft);font-weight:500;font-size:12.5px}
+.sair:hover{background:rgba(255,255,255,.1)}
+.abas{background:var(--noite);border-top:1px solid rgba(255,255,255,.06)}
+.abas .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:48px;align-items:center}
+.abas a{flex:none;color:rgba(255,255,255,.7);text-decoration:none;font-family:var(--ft);font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;transition:background .2s,color .2s}
+.abas a:hover,.abas a.on{color:var(--noite);background:var(--ciano)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;color:#fff;padding:56px 0 64px;overflow:hidden;
+  background:radial-gradient(900px 500px at 85% -10%,rgba(108,216,207,.22),transparent 60%),radial-gradient(800px 600px at 0% 120%,rgba(27,63,214,.45),transparent 60%),linear-gradient(165deg,var(--royal),var(--noite) 70%)}
+.hero .grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.eyebrow{font-family:var(--ft);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ciano)}
+.hero h1{color:#fff;font-size:clamp(32px,5vw,52px);font-weight:600;line-height:1.05;margin:10px 0 16px}
+.hero p{color:rgba(255,255,255,.78);max-width:640px;margin:0;font-size:15.5px}
+.anel{position:relative;width:200px;height:200px;flex:none}
+.anel svg{width:100%;height:100%;transform:rotate(-90deg)}
+.anel .num{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.anel b{font-family:var(--ft);font-size:54px;font-weight:600;line-height:1}
+.anel small{display:block;font-size:12px;color:rgba(255,255,255,.7);margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:40px}
+.kpi{padding:18px 18px 16px;border-radius:var(--raio);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px)}
+.kpi b{display:block;font-family:var(--ft);font-size:30px;font-weight:600;line-height:1.1;color:#fff}
+.kpi span{display:block;font-size:12.5px;color:rgba(255,255,255,.72);margin-top:4px}
+.kpi.destaque{background:rgba(108,216,207,.14);border-color:rgba(108,216,207,.45)}
+.kpi.destaque b{color:var(--ciano)}
+
+/* ---------- seções ---------- */
+.secao{padding:64px 0}
+.secao+.secao{padding-top:8px}
+.cab{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:24px;flex-wrap:wrap}
+.cab h2{font-size:clamp(24px,3vw,32px);font-weight:600}
+.cab p{margin:8px 0 0;color:var(--tinta-2);max-width:720px}
+.painel{background:#fff;border-radius:var(--raio-g);box-shadow:var(--sombra-s);border:1px solid var(--linha);padding:28px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.painel h3{font-size:17px;font-weight:600;margin-bottom:18px}
+.linha{display:grid;grid-template-columns:150px 1fr 54px;gap:14px;align-items:center;padding:9px 0}
+.linha>span:first-child{font-size:13.5px;color:var(--tinta-2)}
+.linha .v{font-family:var(--ft);font-weight:600;text-align:right;font-size:15px}
+.barra{height:10px;border-radius:999px;background:var(--nevoa-2);overflow:hidden}
+.barra i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--royal),var(--eletrico));transform-origin:left;animation:cresce 1s var(--mola) both}
+.barra.ruim i{background:linear-gradient(90deg,#f97316,var(--ruim))}
+.barra.cinza i{background:#c6cad8}
+.barra.ciano i{background:linear-gradient(90deg,var(--ciano-f),var(--ciano))}
+@keyframes cresce{from{transform:scaleX(0)}}
+.duas .barra{height:7px;margin:3px 0}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--tinta-2);margin-top:14px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+.achado{position:relative;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:20px;display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:transform .25s var(--mola),box-shadow .25s}
+.achado:hover{transform:translateY(-3px);box-shadow:var(--sombra-m)}
+.achado .n{font-family:var(--ft);font-size:34px;font-weight:600;color:var(--noite);line-height:1}
+.achado .n small{font-size:13px;font-weight:500;color:var(--tinta-3);margin-left:6px}
+.achado h4{font-size:14.5px;font-weight:600;line-height:1.35}
+.achado q{font-size:13px;color:var(--tinta-2);font-style:italic;quotes:"“" "”";border-left:3px solid var(--ciano);padding-left:10px}
+.achado .ir{margin-top:auto;font-family:var(--ft);font-size:12.5px;font-weight:600;color:var(--eletrico)}
+
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;font-family:var(--ft);background:var(--nevoa-2);color:var(--tinta-2);white-space:nowrap}
+.chip.ok{background:var(--ciano-fundo);color:var(--ciano-t)}
+.chip.ruim{background:var(--ruim-fundo);color:var(--ruim)}
+.chip.azul{background:#e9ecff;color:var(--royal)}
+.pill{display:inline-grid;place-items:center;min-width:46px;padding:6px 10px;border-radius:12px;font-family:var(--ft);font-weight:600;font-size:15px;color:#fff}
+
+/* migração */
+.motivos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.motivo{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:18px;cursor:pointer;transition:box-shadow .2s,border-color .2s}
+.motivo:hover,.motivo.on{border-color:var(--eletrico);box-shadow:0 0 0 3px rgba(27,63,214,.12)}
+.motivo b{font-family:var(--ft);font-size:30px;font-weight:600;display:block;color:var(--noite)}
+.motivo span{font-size:13px;color:var(--tinta-2)}
+.motivo.critico b{color:var(--ruim)}
+.tabela{background:#fff;border:1px solid var(--linha);border-radius:var(--raio-g);overflow:hidden}
+.tl{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 20px;border-top:1px solid var(--linha)}
+.tl:first-child{border-top:0}
+.tl.cab-t{background:var(--nevoa);font-family:var(--ft);font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--tinta-3)}
+.tl b{font-family:var(--ft);font-weight:600;font-size:14px;color:var(--noite)}
+.tl small{display:block;color:var(--tinta-3);font-size:12px}
+.acoes{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.bt{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--noite);font-family:var(--ft);font-size:12.5px;font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s}
+.bt:hover{border-color:var(--eletrico);color:var(--eletrico)}
+.bt.pri{background:var(--noite);color:#fff;border-color:var(--noite)}
+.bt.pri:hover{background:var(--eletrico);border-color:var(--eletrico);color:#fff}
+.mais{display:flex;justify-content:center;padding:16px;border-top:1px solid var(--linha)}
+
+/* casos */
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.filtros input,.filtros select{padding:11px 14px;border:1px solid var(--linha);border-radius:12px;background:#fff;color:var(--tinta);font-size:14px}
+.filtros input{flex:1 1 240px}
+.filtros select{max-width:100%;min-width:0;text-overflow:ellipsis}
+.filtros input:focus,.filtros select:focus{outline:none;border-color:var(--eletrico);box-shadow:0 0 0 3px rgba(27,63,214,.12)}
+.conta{font-size:13px;color:var(--tinta-3);margin-bottom:10px}
+.caso{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);margin-bottom:10px;overflow:hidden;transition:box-shadow .2s}
+.caso[open]{box-shadow:var(--sombra-m)}
+.caso summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:14px;align-items:center;padding:16px 20px;cursor:pointer}
+.caso summary::-webkit-details-marker{display:none}
+.caso summary .nome b{font-family:var(--ft);font-weight:600;color:var(--noite);display:block;font-size:14.5px}
+.caso summary .nome small{color:var(--tinta-3);font-size:12.5px}
+.seta{width:10px;height:10px;border-right:2px solid var(--tinta-3);border-bottom:2px solid var(--tinta-3);transform:rotate(45deg);transition:transform .2s;margin-right:4px}
+.caso[open] .seta{transform:rotate(-135deg)}
+.det{padding:4px 20px 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;border-top:1px solid var(--linha)}
+.det .full{grid-column:1/-1}
+.det h5{margin:14px 0 6px;font-family:var(--ft);font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tinta-3)}
+.det p{margin:0;font-size:14px}
+.det ul{margin:0;padding-left:18px;font-size:14px}
+.det li{margin:3px 0}
+.notas{display:flex;gap:8px;flex-wrap:wrap;padding-top:16px}
+.percurso p{background:var(--ruim-fundo);color:#7c2d12;border-radius:12px;padding:10px 14px;font-weight:500}
+.reescrita{background:var(--ciano-fundo);border-radius:14px;padding:14px 16px;white-space:pre-line;font-size:14px;color:var(--tinta)}
+.ia-box{background:var(--nevoa);border-radius:14px;padding:10px 14px}
+.repet li{margin:6px 0}
+
+/* janela */
+.jan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto auto;gap:16px;align-items:center;padding:14px 20px;border-top:1px solid var(--linha)}
+.jan:first-child{border-top:0}
+.jan q{font-size:13.5px;color:var(--tinta-2);font-style:italic}
+.jan .w{font-size:12.5px;font-weight:600;color:var(--ruim);white-space:nowrap}
+
+.metodo{font-size:13.5px;color:var(--tinta-2)}
+.rodape{padding:32px 0 48px;color:var(--tinta-3);font-size:12px;text-align:center}
+
+/* ---------- leitor de conversa ---------- */
+.fundo{position:fixed;inset:0;background:rgba(7,3,58,.45);backdrop-filter:blur(2px);z-index:60;opacity:0;transition:opacity .25s}
+.fundo.on{opacity:1}
+.leitor{position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:#efeae2;z-index:61;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s var(--mola);box-shadow:var(--sombra-g)}
+.leitor.on{transform:none}
+.leitor header{background:var(--noite);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.leitor header h3{color:#fff;font-size:16px;font-weight:600}
+.leitor header p{margin:2px 0 0;font-size:12.5px;color:rgba(255,255,255,.7)}
+.leitor header .fechar{margin-left:auto;background:rgba(255,255,255,.1);border:0;color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:18px;flex:none}
+.leitor .legenda{display:flex;gap:12px;flex-wrap:wrap;padding:8px 18px;background:#fff;border-bottom:1px solid var(--linha);font-size:11.5px;color:var(--tinta-2)}
+.leitor .legenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.chat{flex:1;overflow-y:auto;padding:16px 14px 28px;display:flex;flex-direction:column;gap:4px}
+.dia{align-self:center;margin:12px 0 6px;padding:4px 12px;border-radius:8px;background:rgba(255,255,255,.85);font-size:11.5px;color:var(--tinta-2);font-weight:600;box-shadow:0 1px 1px rgba(0,0,0,.05)}
+.canal{align-self:center;margin:14px 0 8px;padding:6px 14px;border-radius:999px;font-family:var(--ft);font-size:11.5px;font-weight:600;color:#fff;background:var(--eletrico)}
+.canal.pess{background:var(--ruim)}
+.msg{max-width:82%;padding:7px 10px 5px;border-radius:10px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word;box-shadow:0 1px 1px rgba(0,0,0,.08);position:relative}
+.msg .quem{display:block;font-family:var(--ft);font-size:11px;font-weight:600;margin-bottom:2px}
+.msg .hora{display:block;text-align:right;font-size:10.5px;color:var(--tinta-3);margin-top:2px}
+.msg.lead{align-self:flex-start;background:#fff;border-top-left-radius:2px}
+.msg.lead .quem{color:var(--ciano-t)}
+.msg.eu{align-self:flex-end;background:#d9fdd3;border-top-right-radius:2px}
+.msg.eu .quem{color:var(--royal)}
+.msg.auto{align-self:flex-end;background:#f2f2f6;border-top-right-radius:2px;color:var(--tinta-2);font-size:13px}
+.msg.auto .quem{color:var(--tinta-3)}
+.msg .tag{display:inline-block;font-size:10px;font-weight:600;padding:1px 6px;border-radius:999px;margin-left:6px;vertical-align:1px}
+.msg .tag.c{background:#e9ecff;color:var(--royal)}.msg .tag.p{background:var(--ruim-fundo);color:var(--ruim)}
+.msg.alvo{outline:3px solid #f59e0b;outline-offset:2px}
+.leitor footer{padding:10px 16px;background:#fff;border-top:1px solid var(--linha);display:flex;gap:8px;justify-content:space-between;align-items:center;font-size:12px;color:var(--tinta-3)}
+
+@media (max-width:900px){
+  .hero .grid{grid-template-columns:1fr}
+  .anel{width:160px;height:160px}
+  .g2,.g3{grid-template-columns:1fr}
+  .motivos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tl{grid-template-columns:1fr;gap:6px}.tl.cab-t{display:none}.acoes{justify-content:flex-start}
+  .jan{grid-template-columns:1fr;gap:6px}
+  .filtros>*{flex:1 1 100%}
+  .det{grid-template-columns:1fr}
+  .caso summary{grid-template-columns:minmax(0,1fr) auto auto}
+  .caso summary .chip{display:none}
+  .linha{grid-template-columns:110px 1fr 44px}
+  .topo .titulo,.topo .quem{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ LOGIN ============ -->
+<section id="login">
+<form class="cartao" id="form" novalidate>
+  <svg class="marca" aria-label="Grou" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img">
+        <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/>
+      </svg>
+  <h1>Análise de atendimento</h1>
+  <p class="sub">Área restrita da equipe Grou. Entre com o seu e-mail @grougp.com.br e a senha da análise.</p>
+  <label class="campo"><span>E-mail</span><input id="email" type="email" autocomplete="username" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="nome@grougp.com.br" required autofocus></label>
+  <label class="campo"><span>Senha</span><span class="entrada"><input id="senha" type="password" autocomplete="current-password" required><button type="button" class="ver" id="ver" aria-pressed="false">Mostrar</button></span></label>
+  <p class="erro" id="erro" role="alert" hidden></p>
+  <button class="btn" type="submit" id="entrar">Entrar</button>
+  <p class="nota-p">Conteúdo confidencial: conversas de leads e avaliação interna. Não compartilhe prints fora da gestão.</p>
+</form>
+</section>
+
+<!-- ============ APP ============ -->
+<div id="app" hidden>
+<header class="topo">
+  <div class="wrap">
+    <svg class="marca" aria-label="Grou" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img">
+        <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/>
+      </svg>
+    <span class="titulo">Análise de atendimento · WhatsApp</span>
+    <div class="dir">
+      <select id="qual" aria-label="Pessoa analisada" hidden></select>
+      <span class="quem" id="quem"></span>
+      <button class="sair" id="sair" type="button">Sair</button>
+    </div>
+  </div>
+  <nav class="abas" aria-label="Seções"><div class="wrap">
+    <a href="#geral">Visão geral</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
+  </div></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow" id="h-eyebrow"></div>
+        <h1 id="h-nome"></h1>
+        <p id="h-intro"></p>
+      </div>
+      <div class="anel" aria-label="Nota geral">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="10"/><circle id="anel-arco" cx="60" cy="60" r="52" fill="none" stroke="url(#gr)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" style="transition:stroke-dashoffset 1.2s cubic-bezier(.22,1,.36,1)"/><defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6cd8cf"/><stop offset="1" stop-color="#1b3fd6"/></linearGradient></defs></svg>
+        <div class="num"><b id="h-nota"></b><small>nota geral de 0 a 5</small></div>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</section>
+
+<main>
+<section class="secao" id="geral"><div class="wrap">
+  <div class="cab"><div><h2 id="t-crit"></h2><p>Quatro critérios, de 0 a 5, pela lente de um gestor sênior de inside sales B2B do mercado de RH. A nota geral é a média deles.</p></div></div>
+  <div class="g2">
+    <div class="painel"><h3>Critérios</h3><div id="crit"></div><div class="leg" id="crit-leg"></div></div>
+    <div class="painel"><h3>Como as conversas terminaram</h3><div id="des"></div></div>
+  </div>
+</div></section>
+
+<section class="secao" id="achados"><div class="wrap">
+  <div class="cab"><div><h2>O que mais pesa</h2><p>Quantas conversas tiveram cada problema. Clique em um cartão para ver só esses casos.</p></div></div>
+  <div class="g3" id="achados-lista"></div>
+</div></section>
+
+<section class="secao" id="migra" hidden><div class="wrap">
+  <div class="cab"><div><h2 id="m-h"></h2><p id="m-p"></p></div></div>
+  <div class="motivos" id="m-mot"></div>
+  <div class="tabela" id="m-lista"></div>
+</div></section>
+
+<section class="secao" id="janela"><div class="wrap">
+  <div class="cab"><div><h2 id="j-h">Lead esperando</h2><p>Mensagens do lead que ficaram mais de 24 horas sem resposta: a janela do WhatsApp fechou e só template volta a falar com ele. Resposta pelo número pessoal em até 24 h não entra aqui. A conversa também é tocada pela cadência e por colegas, então nem todo atraso é só dela.</p></div></div>
+  <div class="tabela" id="j-lista"></div>
+</div></section>
+
+<section class="secao" id="casos"><div class="wrap">
+  <div class="cab"><div><h2>Todos os casos</h2><p>Cada conversa avaliada, com o que aconteceu, o que ela escreveu, o que melhorar e como uma SDR sênior teria respondido. Use “Ver conversa” para ler a conversa inteira aqui mesmo.</p></div></div>
+  <div class="filtros">
+    <input id="busca" type="search" placeholder="Buscar lead ou empresa" aria-label="Buscar lead ou empresa">
+    <select id="fDes" aria-label="Desfecho"><option value="">Todos os desfechos</option></select>
+    <select id="fTag" aria-label="Problema"><option value="">Todos os problemas</option></select>
+    <select id="ord" aria-label="Ordem"><option value="asc">Menor nota primeiro</option><option value="desc">Maior nota primeiro</option></select>
+  </div>
+  <div class="conta" id="conta"></div>
+  <div id="lista"></div>
+  <div class="mais" id="lista-mais" hidden><button class="bt" id="btn-mais" type="button">Mostrar mais</button></div>
+</div></section>
+
+<section class="secao" id="metodo"><div class="wrap">
+  <div class="painel metodo"><h3>Como foi feita</h3><p id="metodo-txt"></p></div>
+</div></section>
+</main>
+<div class="rodape">Grou · uso interno · <span id="rod"></span></div>
+</div>
+
+<!-- ============ LEITOR ============ -->
+<div class="fundo" id="fundo" hidden></div>
+<aside class="leitor" id="leitor" aria-hidden="true" aria-labelledby="l-titulo" role="dialog">
+  <header><div><h3 id="l-titulo"></h3><p id="l-sub"></p></div><button class="fechar" id="l-fechar" type="button" aria-label="Fechar">×</button></header>
+  <div class="legenda" id="l-leg"></div>
+  <div class="chat" id="l-chat"></div>
+  <footer><span id="l-rod"></span><a class="bt" id="l-compass" href="#" target="_blank" rel="noopener">Abrir no Compass</a></footer>
+</aside>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var br = function (n) { return n == null ? '–' : (Math.round(n * 10) / 10).toFixed(1).replace('.', ','); };
+  var cap = function (s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
+  var NOME = { aderencia: 'Aderência ao motivo', escrita: 'Escrita e gramática', premium: 'Postura premium', conducao: 'Condução', nota: 'Nota geral' };
+  var COR = { 'agenda marcada': 'var(--ciano-f)', 'qualificado sem agenda': '#5b8def', 'em andamento': '#8b8fa3', 'sem resposta do lead': '#c6cad8', 'lead desistiu': '#f59e0b', 'lead desqualificado': '#a3a3a3', 'outro': '#d6d9e4' };
+  var DADOS = null, A = null, email = '';
+
+  /* ---------- login ---------- */
+  $('ver').addEventListener('click', function () {
+    var s = $('senha'), m = s.type === 'password';
+    s.type = m ? 'text' : 'password'; this.textContent = m ? 'Ocultar' : 'Mostrar'; this.setAttribute('aria-pressed', m);
+  });
+  $('form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var e = $('email').value.trim().toLowerCase(), s = $('senha').value;
+    $('erro').hidden = true;
+    if (!/@grougp\.com\.br$/.test(e)) return mostraErro('Use o seu e-mail @grougp.com.br.');
+    if (!s) return mostraErro('Informe a senha.');
+    $('entrar').disabled = true; $('entrar').textContent = 'Abrindo a análise…';
+    fetch('/api/analise-sdr/', { method: 'POST', credentials: 'same-origin', cache: 'no-store', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: e, senha: s }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok) throw new Error(x.j && x.j.erro || 'Não foi possível entrar.');
+        email = e; $('senha').value = ''; abre(x.j);
+      })
+      .catch(function (err) { mostraErro(err.message || 'Não foi possível entrar agora.'); })
+      .then(function () { $('entrar').disabled = false; $('entrar').textContent = 'Entrar'; });
+  });
+  function mostraErro(t) { $('erro').textContent = t; $('erro').hidden = false; }
+  $('sair').addEventListener('click', function () { DADOS = A = null; location.replace(location.pathname); });
+
+  function abre(d) {
+    DADOS = d;
+    $('login').hidden = true; $('app').hidden = false; $('quem').textContent = email;
+    var q = $('qual');
+    if (d.analises.length > 1) { q.hidden = false; q.innerHTML = d.analises.map(function (a, i) { return '<option value="' + i + '">' + esc(a.nome) + '</option>'; }).join(''); q.onchange = function () { mostra(d.analises[+q.value]); }; }
+    mostra(d.analises[0]);
+  }
+
+  /* ---------- relatório ---------- */
+  var filtroLista = 60;
+  function mostra(a) {
+    A = a; var r = a.resumo, c = r.crit;
+    document.title = 'Análise de atendimento · ' + r.nome + ' | Grou';
+    $('h-eyebrow').textContent = 'Atendimento humano no WhatsApp · ' + r.periodo;
+    $('h-nome').textContent = r.nome;
+    $('h-intro').textContent = r.intro || '';
+    $('h-nota').textContent = br(c.nota);
+    requestAnimationFrame(function () { $('anel-arco').style.strokeDashoffset = 326.7 * (1 - c.nota / 5); });
+    var ag = (r.des.find(function (x) { return x[0] === 'agenda marcada'; }) || [0, 0])[1];
+    var cj = a.conciliacao, k = [
+      [r.n, 'conversas avaliadas'], [r.msgs.toLocaleString('pt-BR'), 'mensagens escritas por ' + r.primeiro_nome],
+      [ag, 'terminaram em agenda marcada'],
+      [r.repetidas ? r.repetidas.total : 0, 'perguntas que o lead já tinha respondido', true]
+    ];
+    if (cj && cj.migracoes.length) k.push([cj.resumo.migraram, 'leads levados do Compass para o número pessoal', true]);
+    $('kpis').innerHTML = k.map(function (x) { return '<div class="kpi' + (x[2] ? ' destaque' : '') + '"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('');
+
+    $('t-crit').textContent = r.titulo_crit || 'Critérios';
+    var minimo = Math.min(c.aderencia, c.escrita, c.premium, c.conducao);
+    $('crit').innerHTML = ['aderencia', 'escrita', 'premium', 'conducao', 'nota'].map(function (k2) {
+      var cmp = r.comparativo ? r.comparativo[k2] : null;
+      return '<div class="linha duas"><span>' + NOME[k2] + '</span><div><div class="barra ' + (c[k2] === minimo && k2 !== 'nota' ? 'ruim' : '') + '"><i style="width:' + c[k2] / 5 * 100 + '%"></i></div>' +
+        (cmp != null ? '<div class="barra cinza"><i style="width:' + cmp / 5 * 100 + '%"></i></div>' : '') + '</div><span class="v">' + br(c[k2]) + (cmp != null ? '<br><small style="color:var(--tinta-3);font-weight:500">' + br(cmp) + '</small>' : '') + '</span></div>';
+    }).join('');
+    $('crit-leg').innerHTML = r.comparativo ? '<span><i style="background:var(--eletrico)"></i>' + esc(r.primeiro_nome) + '</span><span><i style="background:#c6cad8"></i>' + esc(r.comparativo_nome) + ' (mesmos critérios)</span>' : '';
+    $('des').innerHTML = r.des.map(function (d) { return '<div class="linha"><span>' + esc(cap(d[0])) + '</span><div class="barra"><i style="width:' + d[1] / r.n * 100 + '%;background:' + (COR[d[0]] || '#c6cad8') + '"></i></div><span class="v">' + d[1] + '</span></div>'; }).join('');
+
+    var cats = r.cats.slice().sort(function (x, y) { return y[2] - x[2]; });
+    $('achados-lista').innerHTML = cats.map(function (x) {
+      var ex = a.casos.filter(function (cc) { return cc.tags.indexOf(x[0]) >= 0 && cc.trechos && cc.trechos.length; }).sort(function (p, q) { return p.nota - q.nota; })[0];
+      if (x[0] === 'repetida') { var e2 = a.casos.filter(function (cc) { return (cc.perguntas_repetidas || []).length; })[0]; ex = e2 ? { trechos: [e2.perguntas_repetidas[0].pergunta + ' (já tinha: ' + e2.perguntas_repetidas[0].ja_tinha + ')'], caso: e2.caso } : null; }
+      return '<div class="achado" data-tag="' + esc(x[0]) + '" tabindex="0" role="button"><div class="n">' + x[2] + '<small>' + Math.round(x[2] / r.n * 100) + '% das conversas</small></div><h4>' + esc(x[1]) + '</h4>' +
+        (ex ? '<q>' + esc(String(ex.trechos[0]).slice(0, 160)) + '</q>' : '') + '<span class="ir">Ver os casos →</span></div>';
+    }).join('');
+    [].forEach.call(document.querySelectorAll('.achado'), function (el) {
+      var f = function () { $('fTag').value = el.getAttribute('data-tag'); filtroLista = 60; lista(); location.hash = '#casos'; };
+      el.addEventListener('click', f); el.addEventListener('keydown', function (e) { if (e.key === 'Enter') f(); });
+    });
+
+    migra(a); janela(a);
+    $('fDes').innerHTML = '<option value="">Todos os desfechos</option>' + r.des.map(function (d) { return '<option value="' + esc(d[0]) + '">' + esc(cap(d[0])) + '</option>'; }).join('');
+    $('fTag').innerHTML = '<option value="">Todos os problemas</option>' + cats.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[1]) + '</option>'; }).join('');
+    lista();
+    $('metodo-txt').textContent = (r.metodo || '') + ' Erros da IA, dos disparos e da cadência de outras contas aparecem em cada caso, mas não contam na nota. Conversas internas e pessoais que passaram pelo número dela ficaram de fora (' + (r.fora_internas || 0) + ').';
+    $('rod').textContent = r.nome + ' · ' + r.periodo;
+  }
+
+  function corNota(n) { return n < 2 ? 'var(--ruim)' : n < 3 ? 'var(--royal)' : 'var(--ciano-f)'; }
+
+  /* ---------- Compass → pessoal ---------- */
+  var filtroMig = null, verMig = 25;
+  function migra(a) {
+    var cj = a.conciliacao;
+    if (!cj || !cj.migracoes.length) { $('migra').hidden = true; $('aba-migra').hidden = true; return; }
+    $('migra').hidden = false; $('aba-migra').hidden = false;
+    var R = cj.resumo;
+    $('m-h').textContent = R.migraram + ' leads saíram do Compass para o número pessoal';
+    $('m-p').textContent = 'Cruzando pelo telefone, ' + R.leads_com_os_dois + ' leads têm conversa no Compass e no número pessoal de ' + a.resumo.primeiro_nome + '. Em ' + R.migraram + ' a conversa começou no Compass e ela passou a falar pelo pessoal; em ' + R.sem_responder_no_compass + ' deles ela não tinha escrito nada no Compass antes. Clique em um motivo para filtrar e em “Ver conversa” para ler os dois números numa linha do tempo só.';
+    $('m-mot').innerHTML = R.motivos.map(function (m) {
+      return '<div class="motivo' + (/aberta/.test(m[0]) ? ' critico' : '') + (filtroMig === m[0] ? ' on' : '') + '" data-m="' + esc(m[0]) + '" role="button" tabindex="0"><b>' + m[1] + '</b><span>' + esc(cap(m[0])) + '</span></div>';
+    }).join('');
+    [].forEach.call(document.querySelectorAll('.motivo'), function (el) {
+      el.addEventListener('click', function () { var m = el.getAttribute('data-m'); filtroMig = filtroMig === m ? null : m; verMig = 25; migra(A); });
+    });
+    var L = cj.migracoes.filter(function (m) { return !filtroMig || m.motivo === filtroMig; });
+    $('m-lista').innerHTML = '<div class="tl cab-t"><span>Lead</span><span>No Compass</span><span>No pessoal</span><span></span></div>' + L.slice(0, verMig).map(function (m, i) {
+      return '<div class="tl"><div><b>' + esc(m.lead) + '</b><small>' + esc(m.motivo) + '</small></div><div><small>' + esc(m.conta_compass) + '</small>Última em ' + esc(m.ultima_compass) + ', por ' + esc(m.quem_ultima_compass) + (m.ultimo_lead_compass ? '<small>lead escreveu lá em ' + esc(m.ultimo_lead_compass) + '</small>' : '') + '</div><div>' + esc(m.primeira_pessoal) + (m.horas_desde_lead != null ? '<small>' + br(m.horas_desde_lead) + ' h depois do lead</small>' : '') + '</div><div class="acoes"><button class="bt pri" data-mig="' + cj.migracoes.indexOf(m) + '">Ver conversa</button></div></div>';
+    }).join('') + (L.length > verMig ? '<div class="mais"><button class="bt" id="mig-mais">Mostrar mais (' + (L.length - verMig) + ')</button></div>' : '');
+    if ($('mig-mais')) $('mig-mais').onclick = function () { verMig += 50; migra(A); };
+    [].forEach.call(document.querySelectorAll('[data-mig]'), function (b) { b.onclick = function () { abreMig(cj.migracoes[+b.getAttribute('data-mig')]); }; });
+  }
+
+  /* ---------- janela ---------- */
+  var verJan = 20;
+  function janela(a) {
+    var js = a.janela || [], jan = js.filter(function (x) { return x.tipo === 'janela'; }), con = js.filter(function (x) { return x.tipo === 'contornar'; });
+    $('j-h').textContent = jan.length ? jan.length + ' vezes o lead ficou mais de 24 h esperando' : 'A janela de 24 h não venceu em nenhuma conversa';
+    var todos = jan.concat(con);
+    var linha = function (x, i) {
+      return '<div class="jan"><div><b style="font-family:var(--ft);font-size:14px;color:var(--noite)">' + esc(x.caso) + '</b>' + (x.quando ? '<small style="display:block;color:var(--tinta-3);font-size:12px">' + esc(x.quando) + '</small>' : '') + '</div><div>' + (x.lead ? '<q>' + esc(x.lead.length > 200 ? x.lead.slice(0, 200) + '…' : x.lead) + '</q>' : '') + (x.comentario ? '<small style="display:block;color:var(--tinta-2);font-size:12.5px;margin-top:4px">' + esc(x.comentario) + '</small>' : '') + '</div><div class="w">' + esc(x.resposta) + '</div><div class="acoes"><button class="bt pri" data-jan="' + i + '">Ver conversa</button></div></div>';
+    };
+    $('j-lista').innerHTML = (todos.length ? todos.slice(0, verJan).map(linha).join('') : '<div class="jan">Nada a mostrar.</div>') + (todos.length > verJan ? '<div class="mais"><button class="bt" id="jan-mais">Mostrar mais (' + (todos.length - verJan) + ')</button></div>' : '');
+    if ($('jan-mais')) $('jan-mais').onclick = function () { verJan += 50; janela(A); };
+    [].forEach.call(document.querySelectorAll('[data-jan]'), function (b) { b.onclick = function () { var x = todos[+b.getAttribute('data-jan')]; abreConversa(x.id, x.caso, x.quando ? 'Mensagem do lead em ' + x.quando + ' · ' + x.resposta : x.resposta, x.link, x.quando); }; });
+  }
+
+  /* ---------- casos ---------- */
+  var li = function (arr) { return arr && arr.length ? '<ul>' + arr.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '<p style="color:var(--tinta-3)">—</p>'; };
+  function lista() {
+    var q = $('busca').value.trim().toLowerCase(), d = $('fDes').value, t = $('fTag').value, o = $('ord').value;
+    var fil = A.casos.filter(function (c) { return (!q || c.caso.toLowerCase().indexOf(q) >= 0) && (!d || c.desfecho_g === d) && (!t || c.tags.indexOf(t) >= 0); })
+      .sort(function (x, y) { return o === 'asc' ? x.nota - y.nota : y.nota - x.nota; });
+    $('conta').textContent = fil.length + ' caso' + (fil.length === 1 ? '' : 's');
+    $('lista').innerHTML = fil.slice(0, filtroLista).map(function (c) {
+      var i = A.casos.indexOf(c);
+      return '<details class="caso" data-i="' + i + '"><summary><span class="nome"><b>' + esc(c.caso) + '</b><small>' + esc([c.tipo_lead, c.porte].filter(Boolean).join(' · ')) + (c.percurso ? ' · <span style="color:var(--ruim);font-weight:600">Compass + pessoal</span>' : '') + '</small></span><span class="chip ' + (c.desfecho_g === 'agenda marcada' ? 'ok' : '') + '">' + esc(cap(c.desfecho_g)) + '</span><span class="pill" style="background:' + corNota(c.nota) + '">' + br(c.nota) + '</span><span class="seta"></span></summary><div class="det-alvo"></div></details>';
+    }).join('');
+    $('lista-mais').hidden = fil.length <= filtroLista;
+    [].forEach.call(document.querySelectorAll('.caso'), function (el) {
+      el.addEventListener('toggle', function () { if (el.open && !el.dataset.ok) { el.dataset.ok = 1; el.querySelector('.det-alvo').outerHTML = detalhe(A.casos[+el.getAttribute('data-i')]); ligaBotoes(el); } });
+    });
+  }
+  function detalhe(c) {
+    var rep = c.perguntas_repetidas || [];
+    return '<div class="det">' +
+      '<div class="full notas"><span class="chip azul">Aderência ' + br(c.aderencia) + '</span><span class="chip azul">Escrita ' + br(c.escrita) + '</span><span class="chip azul">Premium ' + br(c.premium) + '</span><span class="chip azul">Condução ' + br(c.conducao) + '</span><span class="chip">' + esc(c.desfecho) + '</span></div>' +
+      (c.percurso ? '<div class="full percurso"><h5>Linha do tempo nos dois números</h5><p>' + esc(c.percurso) + '</p></div>' : '') +
+      '<div><h5>Motivo de conversão</h5><p>' + esc(c.motivo_conversao) + '</p></div><div><h5>O que aconteceu</h5><p>' + esc(c.o_que_aconteceu) + '</p></div>' +
+      '<div class="full"><h5>O que ela escreveu</h5>' + li((c.trechos || []).map(function (x) { return '“' + x + '”'; })) + '</div>' +
+      '<div><h5>A melhorar</h5>' + li(c.pontos_a_melhorar) + '</div><div><h5>Pontos fortes</h5>' + li(c.pontos_fortes) + '</div>' +
+      '<div><h5>Erros de escrita</h5>' + li(c.erros_escrita) + '</div><div><h5>Alertas</h5>' + li(c.alertas) + '</div>' +
+      (rep.length ? '<div class="full repet"><h5>Perguntou o que o lead já tinha dito</h5><ul>' + rep.map(function (x) { return '<li><b>“' + esc(x.pergunta) + '”</b> — já tinha: ' + esc(x.ja_tinha) + (x.trecho_original ? ' <span style="color:var(--tinta-3)">(' + esc(x.trecho_original) + ')</span>' : '') + '</li>'; }).join('') + '</ul></div>' : '') +
+      ((c.erros_ia || []).length ? '<div class="full"><h5>Erros da IA ou da cadência (não contam na nota)</h5><div class="ia-box">' + li(c.erros_ia) + '</div></div>' : '') +
+      (c.como_reescrever ? '<div class="full"><h5>Como uma SDR sênior responderia</h5><div class="reescrita">' + esc(c.como_reescrever) + '</div></div>' : '') +
+      '<div class="full acoes" style="justify-content:flex-start"><button class="bt pri" data-ver="1">' + (c.percurso ? 'Ver linha do tempo (Compass + pessoal)' : 'Ver conversa') + '</button><a class="bt" href="' + esc(c.link) + '" target="_blank" rel="noopener">Abrir no Compass</a></div></div>';
+  }
+  function ligaBotoes(el) { var c = A.casos[+el.getAttribute('data-i')]; var b = el.querySelector('[data-ver]'); if (b) b.onclick = function () { abreLinha(c); }; }
+  ['busca', 'fDes', 'fTag', 'ord'].forEach(function (id) { $(id).addEventListener(id === 'busca' ? 'input' : 'change', function () { filtroLista = 60; lista(); }); });
+  $('btn-mais').onclick = function () { filtroLista += 60; lista(); };
+
+  /* ---------- leitor ---------- */
+  var DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+  function quem(r, pn) {
+    if (r === 'eu') return [pn, 'eu'];
+    if (r === 'lead') return ['Lead', 'lead'];
+    if (r === 'ia') return ['IA / automação', 'auto'];
+    if (r === 'disparo') return ['Disparo / template', 'auto'];
+    if (r.indexOf('time:') === 0) return [r.slice(5) + ' (cadência/time)', 'auto'];
+    return [r, 'auto'];
+  }
+  function bolhas(msgs, alvo) {
+    var pn = A.resumo.primeiro_nome, html = '', dia = '', canal = null, alvoFeito = false;
+    msgs.forEach(function (m) {
+      var t = m[0], d = t.slice(0, 10);
+      if (m[3] && m[3] !== canal) { canal = m[3]; html += '<div class="canal' + (canal === 'pessoal' ? ' pess' : '') + '">' + (canal === 'pessoal' ? 'Número pessoal de ' + esc(pn) : 'Compass · ' + esc(m[4] || 'número de atendimento')) + '</div>'; }
+      if (d !== dia) { dia = d; var dt = new Date(d + 'T12:00:00'); html += '<div class="dia">' + DIAS[dt.getDay()] + ', ' + d.slice(8, 10) + '/' + d.slice(5, 7) + '/' + d.slice(0, 4) + '</div>'; }
+      var w = quem(m[1], pn), hm = t.slice(11, 16), marca = '';
+      if (alvo && !alvoFeito && m[1] === 'lead' && (t.slice(8, 10) + '/' + t.slice(5, 7) + ' ' + hm) === alvo) { marca = ' alvo" id="msg-alvo'; alvoFeito = true; }
+      html += '<div class="msg ' + w[1] + marca + '"><span class="quem">' + esc(w[0]) + (m[3] ? '<span class="tag ' + (m[3] === 'pessoal' ? 'p">pessoal' : 'c">Compass') + '</span>' : '') + '</span>' + esc(m[2] || '') + '<span class="hora">' + hm + '</span></div>';
+    });
+    return html || '<div class="dia">Sem mensagens registradas.</div>';
+  }
+  function abreLeitor(titulo, sub, html, link, rodape) {
+    $('l-titulo').textContent = titulo; $('l-sub').textContent = sub || '';
+    $('l-leg').innerHTML = '<span><i style="background:#fff;border:1px solid #ddd"></i>Lead</span><span><i style="background:#d9fdd3"></i>' + esc(A.resumo.primeiro_nome) + '</span><span><i style="background:#f2f2f6;border:1px solid #ddd"></i>IA, disparos e cadência (não contam na nota)</span>';
+    $('l-chat').innerHTML = html; $('l-rod').textContent = rodape || '';
+    if (link) { $('l-compass').href = link; $('l-compass').hidden = false; } else $('l-compass').hidden = true;
+    $('fundo').hidden = false; $('leitor').setAttribute('aria-hidden', 'false');
+    requestAnimationFrame(function () { $('fundo').classList.add('on'); $('leitor').classList.add('on'); var al = $('msg-alvo'); if (al) al.scrollIntoView({ block: 'center' }); else $('l-chat').scrollTop = 0; });
+    document.body.style.overflow = 'hidden'; $('l-fechar').focus();
+  }
+  function fecha() { $('fundo').classList.remove('on'); $('leitor').classList.remove('on'); $('leitor').setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; setTimeout(function () { $('fundo').hidden = true; }, 300); }
+  $('l-fechar').onclick = fecha; $('fundo').onclick = fecha; document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fecha(); });
+  function abreConversa(id, titulo, sub, link, alvo) {
+    var msgs = A.conversas[id] || [];
+    abreLeitor(titulo, sub, bolhas(msgs, alvo), link, msgs.length + ' mensagens');
+  }
+  function abreLinha(c) {
+    if (!(c.linha && c.linha.length > 1)) return abreConversa(c.id, c.caso, c.desfecho + ' · nota ' + br(c.nota), c.link);
+    var j = juntar(c.linha);
+    abreLeitor(c.caso, c.percurso, bolhas(j.t), c.link, j.rod);
+  }
+  function juntar(lin) {
+    var t = [], n = { compass: 0, pessoal: 0 };
+    lin.forEach(function (x) { (A.conversas[x[0]] || []).forEach(function (m) { n[x[1]]++; t.push([m[0], m[1], m[2], x[1], 'número de atendimento']); }); });
+    t.sort(function (p, q) { return p[0] < q[0] ? -1 : p[0] > q[0] ? 1 : 0; });
+    return { t: t, rod: n.compass + ' mensagens no Compass · ' + n.pessoal + ' no número pessoal' };
+  }
+  function abreMig(m) {
+    var j = juntar(m.linha && m.linha.length ? m.linha : [[m.id_compass, 'compass'], [m.id_pessoal, 'pessoal']]);
+    abreLeitor(m.lead, cap(m.motivo), bolhas(j.t), m.link_compass, j.rod);
+  }
+
+  /* abas: destaca a seção visível */
+  var abas = [].slice.call(document.querySelectorAll('.abas a'));
+  if ('IntersectionObserver' in window) {
+    var ob = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) abas.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-40% 0px -55% 0px' });
+    ['geral', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
+  }
+})();
+</script>
+</body>
+</html>

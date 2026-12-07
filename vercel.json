@@ -73,6 +73,19 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/analise-sdr/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -108,6 +121,9 @@
   "functions": {
     "api/painel.js": {
       "includeFiles": "api/_painel.html"
+    },
+    "api/analise-sdr.js": {
+      "includeFiles": "api/_analise-sdr/**"
     }
   },
   "redirects": [

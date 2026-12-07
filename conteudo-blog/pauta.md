@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Reconhecimento no trabalho: perguntar como cada pessoa gosta de ser reconhecida (Gallup) · pilar Clima e engajamento (pilar há mais tempo sem post, último em 03/12)
+- Descrição de cargo por comportamentos: como escrever o que a função pede antes de abrir a vaga · pilar Análise comportamental ou Recrutamento e seleção
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -32,7 +32,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como comunicar o resultado da pesquisa de clima para a empresa toda: o que mostrar, o que não mostrar e em que ordem · pilar Clima e engajamento
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
 - Entrevista de desligamento: como coletar e usar os motivos de saída para ajustar a seleção · pilar Recrutamento e seleção
-- Descrição de cargo por comportamentos: como escrever o que a função pede antes de abrir a vaga · pilar Análise comportamental
 - Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
@@ -48,3 +47,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Subaproveitamento: como o gestor identifica e trata quem está com pouco desafio (sequência do post de 06/12 sobre natural e adaptado; exige fonte independente) · pilar Liderança ou Desenvolvimento
 - Pausas e recuperação na agenda do time: como o gestor organiza blocos de trabalho (Cambridge 2015; Leikas 2020; sem invadir saúde emocional, que é do Lumi) · pilar Liderança
 - Consentimento e sigilo no uso de relatórios comportamentais: quem vê o quê e como combinar antes da aplicação (exige abrir a LGPD na fonte oficial) · pilar Análise comportamental
+- Programa de reconhecimento entre pares: regras, critérios e como evitar que vire concurso de popularidade (sequência do post de 07/12) · pilar Clima e engajamento
+- Reconhecimento em time remoto e híbrido: o que muda na forma e na frequência · pilar Clima e engajamento ou Times e vendas

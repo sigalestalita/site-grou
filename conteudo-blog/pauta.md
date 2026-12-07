@@ -11,7 +11,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como reduzir turnover nos primeiros 90 dias
 - Sucessão de liderança em empresa média
 - Comunicação entre perfis comportamentais: conflitos comuns
-- Liderança situacional na prática
 - Resiliência no trabalho: como medir e desenvolver
 - Queda de confiança e de feedback na liderança (Pluxee 2026): o que o RH pode fazer pelo gestor
 - Assessment de liderança: quando vale a pena
@@ -22,7 +21,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
-- Como liderar ex-colegas: roteiros de conversa para o recém-promovido · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
 - Valores da empresa em comportamentos observáveis: oficina com gestores para escrever o que se espera · pilar Clima e engajamento ou Recrutamento e seleção
 - Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
@@ -49,3 +47,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Consentimento e sigilo no uso de relatórios comportamentais: quem vê o quê e como combinar antes da aplicação (exige abrir a LGPD na fonte oficial) · pilar Análise comportamental
 - Programa de reconhecimento entre pares: regras, critérios e como evitar que vire concurso de popularidade (sequência do post de 07/12) · pilar Clima e engajamento
 - Reconhecimento em time remoto e híbrido: o que muda na forma e na frequência · pilar Clima e engajamento ou Times e vendas
+- Como escolher quem promover a gestor: critérios além do desempenho técnico (Gallup 2026: promovidos por desempenho têm 31% de engajamento contra 42%; Benson, Li e Shue, NBER) · pilar Desenvolvimento ou Recrutamento e seleção
+- Liderança situacional na prática: escolha do estilo por pessoa e tarefa, com exemplos de fala (concorrentes só definem o modelo) · pilar Liderança

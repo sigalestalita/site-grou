@@ -56,5 +56,8 @@ module.exports = async (req, res) => {
   res.statusCode = 200;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store');
-  res.end(zlib.gunzipSync(gz)); // a Vercel comprime a resposta por conta própria
+  // o arquivo já é gzip: vai comprimido, para ficar bem abaixo do limite de resposta da função (4,5 MB)
+  const aceitaGzip = /\bgzip\b/.test(String(req.headers['accept-encoding'] || ''));
+  if (aceitaGzip) { res.setHeader('Content-Encoding', 'gzip'); res.setHeader('Vary', 'Accept-Encoding'); return res.end(gz); }
+  res.end(zlib.gunzipSync(gz));
 };

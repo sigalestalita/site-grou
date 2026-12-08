@@ -119,6 +119,30 @@ a{color:var(--eletrico)}
 .chip.azul{background:#e9ecff;color:var(--royal)}
 .pill{display:inline-grid;place-items:center;min-width:46px;padding:6px 10px;border-radius:12px;font-family:var(--ft);font-weight:600;font-size:15px;color:#fff}
 
+/* funil e gráficos */
+.funil{display:grid;gap:10px}
+.etapa{display:grid;grid-template-columns:190px 1fr 120px;gap:14px;align-items:center}
+.etapa .nm{font-family:var(--ft);font-weight:600;font-size:14px;color:var(--noite)}
+.etapa .tr{height:44px;border-radius:12px;background:var(--nevoa-2);overflow:hidden;position:relative}
+.etapa .tr i{position:absolute;inset:0 auto 0 0;border-radius:12px;background:linear-gradient(90deg,var(--royal),var(--eletrico));animation:cresce 1.1s var(--mola) both;transform-origin:left}
+.etapa:nth-child(5) .tr i{background:linear-gradient(90deg,var(--ciano-f),var(--ciano))}
+.etapa .tr b{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#fff;font-family:var(--ft);font-size:16px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.etapa .pc{font-size:12.5px;color:var(--tinta-2);line-height:1.35}
+.etapa .pc b{font-family:var(--ft);font-size:15px;color:var(--noite);display:block}
+.destaque-n{display:flex;gap:18px;align-items:center;margin-top:20px;padding:18px 20px;border-radius:var(--raio);background:var(--ciano-fundo)}
+.destaque-n b{font-family:var(--ft);font-size:34px;font-weight:600;color:var(--ciano-t);line-height:1}
+.destaque-n span{font-size:14px;color:var(--tinta)}
+.colunas{display:flex;align-items:flex-end;gap:10px;height:190px;padding-top:10px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.col i{display:block;width:100%;max-width:64px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--eletrico),var(--royal));animation:sobe 1s var(--mola) both;transform-origin:bottom}
+.col i.ciano{background:linear-gradient(180deg,var(--ciano),var(--ciano-f))}
+.col i.ruim{background:linear-gradient(180deg,#fb923c,var(--ruim))}
+.col span{font-size:12px;color:var(--tinta-2);text-align:center}
+.col b{font-family:var(--ft);font-size:13px;color:var(--noite)}
+@keyframes sobe{from{transform:scaleY(0)}}
+.evo{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-family:var(--ft);font-size:11.5px;font-weight:600;white-space:nowrap}
+.evo.venda{background:#dcfce7;color:#166534}.evo.proposta{background:#e0e7ff;color:#3730a3}.evo.negocio{background:#ede9fe;color:#5b21b6}.evo.agenda{background:var(--ciano-fundo);color:var(--ciano-t)}
+
 /* migração */
 .motivos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
 .motivo{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:18px;cursor:pointer;transition:box-shadow .2s,border-color .2s}
@@ -216,6 +240,7 @@ a{color:var(--eletrico)}
   .caso summary{grid-template-columns:minmax(0,1fr) auto auto}
   .caso summary .chip{display:none}
   .linha{grid-template-columns:110px 1fr 44px}
+  .etapa{grid-template-columns:1fr;gap:4px}
   .topo .titulo,.topo .quem{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -254,7 +279,7 @@ a{color:var(--eletrico)}
     </div>
   </div>
   <nav class="abas" aria-label="Seções"><div class="wrap">
-    <a href="#geral">Visão geral</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
+    <a href="#geral">Visão geral</a><a href="#funil">Funil (RD)</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
   </div></nav>
 </header>
 
@@ -284,6 +309,21 @@ a{color:var(--eletrico)}
   </div>
 </div></section>
 
+<section class="secao" style="padding-top:20px"><div class="wrap">
+  <div class="g2">
+    <div class="painel"><h3>Distribuição das notas</h3><div class="colunas" id="g-hist"></div><p class="leg" style="margin-top:10px">Quantas conversas em cada faixa de nota (0 a 5).</p></div>
+    <div class="painel"><h3>Volume e nota por mês</h3><div class="colunas" id="g-mes"></div><p class="leg" style="margin-top:10px">Barra: conversas em que ela escreveu pela primeira vez no mês. Número em cima: nota média do mês.</p></div>
+  </div>
+</div></section>
+
+<section class="secao" id="funil"><div class="wrap">
+  <div class="cab"><div><h2 id="f-h">Até onde esses leads chegaram</h2><p>Cruzamento de cada lead com o RD e o Compass: agenda marcada, negócio aberto com executivo, proposta e venda. Só contam negócios ligados ao lead ou abertos depois da conversa dela; recompra e expansão de cliente antigo ficam de fora. Ter evoluído não quer dizer que foi só mérito da conversa.</p></div></div>
+  <div class="g2">
+    <div class="painel"><h3>Funil</h3><div class="funil" id="f-funil"></div><div class="destaque-n" id="f-nota"></div></div>
+    <div class="painel"><h3>Negócios por executivo</h3><div id="f-exec"></div><p class="leg" style="margin-top:12px">Para ver cada lead, use o filtro de evolução em “Todos os casos”.</p></div>
+  </div>
+</div></section>
+
 <section class="secao" id="achados"><div class="wrap">
   <div class="cab"><div><h2>O que mais pesa</h2><p>Quantas conversas tiveram cada problema. Clique em um cartão para ver só esses casos.</p></div></div>
   <div class="g3" id="achados-lista"></div>
@@ -306,6 +346,7 @@ a{color:var(--eletrico)}
     <input id="busca" type="search" placeholder="Buscar lead ou empresa" aria-label="Buscar lead ou empresa">
     <select id="fDes" aria-label="Desfecho"><option value="">Todos os desfechos</option></select>
     <select id="fTag" aria-label="Problema"><option value="">Todos os problemas</option></select>
+    <select id="fEvo" aria-label="Evolução"><option value="">Toda evolução</option><option value="qualquer">Evoluiu (qualquer etapa)</option><option value="agenda">Até agenda</option><option value="negocio">Negócio com executivo</option><option value="proposta">Proposta</option><option value="venda">Venda</option><option value="nenhuma">Não evoluiu</option></select>
     <select id="ord" aria-label="Ordem"><option value="asc">Menor nota primeiro</option><option value="desc">Maior nota primeiro</option></select>
   </div>
   <div class="conta" id="conta"></div>
@@ -413,6 +454,7 @@ a{color:var(--eletrico)}
       el.addEventListener('click', f); el.addEventListener('keydown', function (e) { if (e.key === 'Enter') f(); });
     });
 
+    graficos(r);
     migra(a); janela(a);
     $('fDes').innerHTML = '<option value="">Todos os desfechos</option>' + r.des.map(function (d) { return '<option value="' + esc(d[0]) + '">' + esc(cap(d[0])) + '</option>'; }).join('');
     $('fTag').innerHTML = '<option value="">Todos os problemas</option>' + cats.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[1]) + '</option>'; }).join('');
@@ -421,6 +463,32 @@ a{color:var(--eletrico)}
     $('rod').textContent = r.nome + ' · ' + r.periodo;
   }
 
+  var EVO = { agenda: 'Agenda', negocio: 'Negócio com executivo', proposta: 'Proposta', venda: 'Venda' };
+  var ORD = ['agenda', 'negocio', 'proposta', 'venda'];
+  function graficos(r) {
+    var hist = r.hist || [], mh = Math.max.apply(null, hist.concat([1]));
+    $('g-hist').innerHTML = hist.map(function (v, i) { return '<div class="col"><b>' + v + '</b><i class="' + (i < 2 ? 'ruim' : i >= 3 ? 'ciano' : '') + '" style="height:' + Math.max(v / mh * 140, 3) + 'px"></i><span>' + i + ' a ' + (i + 1) + '</span></div>'; }).join('');
+    var ms = r.meses || [], mm = Math.max.apply(null, ms.map(function (x) { return x[1]; }).concat([1])), NM = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    $('g-mes').innerHTML = ms.map(function (x) { return '<div class="col"><b>' + br(x[2]) + '</b><i style="height:' + Math.max(x[1] / mm * 130, 3) + 'px"></i><span>' + NM[+x[0].slice(5, 7) - 1] + '<br>' + x[1] + '</span></div>'; }).join('');
+    var f = r.funil || [];
+    if (!f.length) { $('funil').hidden = true; return; }
+    var tot = f[0][1];
+    $('f-h').textContent = f[1][1] + ' dos ' + tot + ' leads chegaram à agenda; ' + f[4][1] + ' viraram venda';
+    $('f-funil').innerHTML = f.map(function (x, i) {
+      var ant = i ? f[i - 1][1] : null;
+      var w = Math.max(x[1] / tot * 100, 3), fora = w < 22;
+      return '<div class="etapa"><span class="nm">' + esc(x[0]) + '</span><div class="tr"><i style="width:' + w + '%"></i><b' + (fora ? ' style="left:calc(' + w + '% + 10px);color:var(--noite);text-shadow:none"' : '') + '>' + x[1] + '</b></div><span class="pc"><b>' + Math.round(x[1] / tot * 100) + '%</b>' + (ant ? Math.round(x[1] / Math.max(ant, 1) * 100) + '% da etapa anterior' : 'do total') + '</span></div>';
+    }).join('');
+    var ne = r.nota_evoluiu || [];
+    $('f-nota').innerHTML = ne.length ? '<b>' + br(ne[0]) + '</b><span>é a nota média das ' + ne[2] + ' conversas cujo lead evoluiu, contra <strong>' + br(ne[1]) + '</strong> das que não evoluíram. Atendimento melhor anda junto com lead que avança.</span>' : '';
+    var pe = r.por_exec || [], mx = Math.max.apply(null, pe.map(function (x) { return x[1]; }).concat([1]));
+    $('f-exec').innerHTML = pe.map(function (x) { return '<div class="linha"><span>' + esc(x[0]) + '</span><div class="barra ciano"><i style="width:' + x[1] / mx * 100 + '%"></i></div><span class="v">' + x[1] + '</span></div>'; }).join('');
+  }
+  function evoChip(c) {
+    var e = c.evolucao; if (!e || !e.nivel) return '';
+    var ex = (e.negocios || []).map(function (n) { return n.exec; }).filter(Boolean)[0];
+    return '<span class="evo ' + e.nivel + '">' + EVO[e.nivel] + (ex ? ' · ' + esc(ex.split(' ')[0]) : '') + '</span>';
+  }
   function corNota(n) { return n < 2 ? 'var(--ruim)' : n < 3 ? 'var(--royal)' : 'var(--ciano-f)'; }
 
   /* ---------- Compass → pessoal ---------- */
@@ -463,13 +531,18 @@ a{color:var(--eletrico)}
   /* ---------- casos ---------- */
   var li = function (arr) { return arr && arr.length ? '<ul>' + arr.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '<p style="color:var(--tinta-3)">—</p>'; };
   function lista() {
-    var q = $('busca').value.trim().toLowerCase(), d = $('fDes').value, t = $('fTag').value, o = $('ord').value;
-    var fil = A.casos.filter(function (c) { return (!q || c.caso.toLowerCase().indexOf(q) >= 0) && (!d || c.desfecho_g === d) && (!t || c.tags.indexOf(t) >= 0); })
+    var q = $('busca').value.trim().toLowerCase(), d = $('fDes').value, t = $('fTag').value, o = $('ord').value, ev = $('fEvo').value;
+    var okEvo = function (c) {
+      var nv = c.evolucao && c.evolucao.nivel;
+      if (!ev) return true; if (ev === 'nenhuma') return !nv; if (ev === 'qualquer') return !!nv;
+      return nv && ORD.indexOf(nv) >= ORD.indexOf(ev);
+    };
+    var fil = A.casos.filter(function (c) { return (!q || c.caso.toLowerCase().indexOf(q) >= 0) && (!d || c.desfecho_g === d) && (!t || c.tags.indexOf(t) >= 0) && okEvo(c); })
       .sort(function (x, y) { return o === 'asc' ? x.nota - y.nota : y.nota - x.nota; });
     $('conta').textContent = fil.length + ' caso' + (fil.length === 1 ? '' : 's');
     $('lista').innerHTML = fil.slice(0, filtroLista).map(function (c) {
       var i = A.casos.indexOf(c);
-      return '<details class="caso" data-i="' + i + '"><summary><span class="nome"><b>' + esc(c.caso) + '</b><small>' + esc([c.tipo_lead, c.porte].filter(Boolean).join(' · ')) + (c.percurso ? ' · <span style="color:var(--ruim);font-weight:600">Compass + pessoal</span>' : '') + '</small></span><span class="chip ' + (c.desfecho_g === 'agenda marcada' ? 'ok' : '') + '">' + esc(cap(c.desfecho_g)) + '</span><span class="pill" style="background:' + corNota(c.nota) + '">' + br(c.nota) + '</span><span class="seta"></span></summary><div class="det-alvo"></div></details>';
+      return '<details class="caso" data-i="' + i + '"><summary><span class="nome"><b>' + esc(c.caso) + '</b><small>' + esc([c.tipo_lead, c.porte].filter(Boolean).join(' · ')) + (c.percurso ? ' · <span style="color:var(--ruim);font-weight:600">Compass + pessoal</span>' : '') + '</small>' + (c.evolucao && c.evolucao.nivel ? '<span style="display:block;margin-top:5px">' + evoChip(c) + '</span>' : '') + '</span><span class="chip ' + (c.desfecho_g === 'agenda marcada' ? 'ok' : '') + '">' + esc(cap(c.desfecho_g)) + '</span><span class="pill" style="background:' + corNota(c.nota) + '">' + br(c.nota) + '</span><span class="seta"></span></summary><div class="det-alvo"></div></details>';
     }).join('');
     $('lista-mais').hidden = fil.length <= filtroLista;
     [].forEach.call(document.querySelectorAll('.caso'), function (el) {
@@ -480,6 +553,7 @@ a{color:var(--eletrico)}
     var rep = c.perguntas_repetidas || [];
     return '<div class="det">' +
       '<div class="full notas"><span class="chip azul">Aderência ' + br(c.aderencia) + '</span><span class="chip azul">Escrita ' + br(c.escrita) + '</span><span class="chip azul">Premium ' + br(c.premium) + '</span><span class="chip azul">Condução ' + br(c.conducao) + '</span><span class="chip">' + esc(c.desfecho) + '</span></div>' +
+      (c.evolucao && c.evolucao.negocios && c.evolucao.negocios.length ? '<div class="full"><h5>Negócios no RD depois da conversa</h5><ul>' + c.evolucao.negocios.map(function (n) { return '<li><b>' + esc(n.nome) + '</b> — ' + esc(n.etapa || '') + (n.status === 'won' ? ' (ganho)' : n.status === 'lost' ? ' (perdido)' : '') + (n.exec ? ' · ' + esc(n.exec) : '') + '</li>'; }).join('') + '</ul></div>' : (c.evolucao && c.evolucao.nivel === 'agenda' ? '<div class="full"><h5>Evolução</h5><p>Agenda marcada' + (c.evolucao.realizada ? ' e realizada' : '') + ', sem negócio aberto com executivo até agora.</p></div>' : '')) +
       (c.percurso ? '<div class="full percurso"><h5>Linha do tempo nos dois números</h5><p>' + esc(c.percurso) + '</p></div>' : '') +
       '<div><h5>Motivo de conversão</h5><p>' + esc(c.motivo_conversao) + '</p></div><div><h5>O que aconteceu</h5><p>' + esc(c.o_que_aconteceu) + '</p></div>' +
       '<div class="full"><h5>O que ela escreveu</h5>' + li((c.trechos || []).map(function (x) { return '“' + x + '”'; })) + '</div>' +
@@ -491,7 +565,7 @@ a{color:var(--eletrico)}
       '<div class="full acoes" style="justify-content:flex-start"><button class="bt pri" data-ver="1">' + (c.percurso ? 'Ver linha do tempo (Compass + pessoal)' : 'Ver conversa') + '</button><a class="bt" href="' + esc(c.link) + '" target="_blank" rel="noopener">Abrir no Compass</a></div></div>';
   }
   function ligaBotoes(el) { var c = A.casos[+el.getAttribute('data-i')]; var b = el.querySelector('[data-ver]'); if (b) b.onclick = function () { abreLinha(c); }; }
-  ['busca', 'fDes', 'fTag', 'ord'].forEach(function (id) { $(id).addEventListener(id === 'busca' ? 'input' : 'change', function () { filtroLista = 60; lista(); }); });
+  ['busca', 'fDes', 'fTag', 'fEvo', 'ord'].forEach(function (id) { $(id).addEventListener(id === 'busca' ? 'input' : 'change', function () { filtroLista = 60; lista(); }); });
   $('btn-mais').onclick = function () { filtroLista += 60; lista(); };
 
   /* ---------- leitor ---------- */
@@ -551,7 +625,7 @@ a{color:var(--eletrico)}
   var abas = [].slice.call(document.querySelectorAll('.abas a'));
   if ('IntersectionObserver' in window) {
     var ob = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) abas.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-40% 0px -55% 0px' });
-    ['geral', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
+    ['geral', 'funil', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
   }
 })();
 </script>

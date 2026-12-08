@@ -279,7 +279,7 @@ a{color:var(--eletrico)}
     </div>
   </div>
   <nav class="abas" aria-label="Seções"><div class="wrap">
-    <a href="#geral">Visão geral</a><a href="#funil">Funil (RD)</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
+    <a href="#geral">Visão geral</a><a href="#veloc">Conversão × atendimento</a><a href="#funil">Funil (RD)</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
   </div></nav>
 </header>
 
@@ -313,6 +313,24 @@ a{color:var(--eletrico)}
   <div class="g2">
     <div class="painel"><h3>Distribuição das notas</h3><div class="colunas" id="g-hist"></div><p class="leg" style="margin-top:10px">Quantas conversas em cada faixa de nota (0 a 5).</p></div>
     <div class="painel"><h3>Volume e nota por mês</h3><div class="colunas" id="g-mes"></div><p class="leg" style="margin-top:10px">Barra: conversas em que ela escreveu pela primeira vez no mês. Número em cima: nota média do mês.</p></div>
+  </div>
+</div></section>
+
+<section class="secao" id="veloc"><div class="wrap">
+  <div class="cab"><div><h2 id="v-h">Da conversão ao primeiro atendimento humano</h2><p id="v-p"></p></div></div>
+  <div class="g2">
+    <div class="painel"><h3>Tempo da conversão até ela falar com o lead novo</h3><div class="colunas" id="v-vel"></div><p class="leg" style="margin-top:10px">Barra: leads novos em cada faixa de tempo. Em cima: quantos deles evoluíram (agenda ou além).</p></div>
+    <div class="painel"><h3>Leads novos por mês de conversão</h3><div class="colunas" id="v-coorte"></div><p class="leg" style="margin-top:10px">Barra: leads novos que converteram no mês e foram atendidos por ela. Em cima: % que evoluiu.</p></div>
+  </div>
+  <div class="g2" style="margin-top:20px">
+    <div class="painel"><h3>Lead novo × base antiga</h3><div class="tabela" id="v-tipo" style="border-radius:var(--raio)"></div><p class="leg" style="margin-top:10px">Lead novo: converteu até 7 dias antes do primeiro contato dela. Base antiga: conversão mais velha, lead reativado. Sem data: lead sem conversão registrada (indicação, evento, contato direto).</p></div>
+    <div class="painel"><h3>Por onde ela atendeu</h3><div class="tabela" id="v-canal" style="border-radius:var(--raio)"></div><p class="leg" style="margin-top:10px">Onde estão as mensagens dela: só no Compass, só no número pessoal ou nos dois.</p></div>
+  </div>
+  <div class="painel" style="margin-top:20px"><h3>Lead a lead</h3>
+    <div class="filtros" style="margin:4px 0 12px"><select id="vTipo" aria-label="Tipo de lead"><option value="lead novo">Leads novos</option><option value="base antiga / reativação">Base antiga / reativação</option><option value="">Todos com data de conversão</option></select>
+      <select id="vCanal" aria-label="Canal"><option value="">Qualquer canal</option><option value="só Compass">Só Compass</option><option value="ambos">Compass e pessoal</option><option value="só pessoal">Só pessoal</option></select>
+      <select id="vOrd" aria-label="Ordem"><option value="desc">Mais demorados primeiro</option><option value="asc">Mais rápidos primeiro</option></select></div>
+    <div class="tabela" id="v-lista"></div>
   </div>
 </div></section>
 
@@ -457,7 +475,7 @@ a{color:var(--eletrico)}
       el.addEventListener('click', f); el.addEventListener('keydown', function (e) { if (e.key === 'Enter') f(); });
     });
 
-    graficos(r);
+    graficos(r); veloc(a);
     migra(a); janela(a);
     $('fDes').innerHTML = '<option value="">Todos os desfechos</option>' + r.des.map(function (d) { return '<option value="' + esc(d[0]) + '">' + esc(cap(d[0])) + '</option>'; }).join('');
     $('fTag').innerHTML = '<option value="">Todos os problemas</option>' + cats.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[1]) + '</option>'; }).join('');
@@ -501,6 +519,40 @@ a{color:var(--eletrico)}
     var pe = r.por_exec || [], mx = Math.max.apply(null, pe.map(function (x) { return x[1]; }).concat([1]));
     $('f-exec').innerHTML = pe.map(function (x) { return '<div class="linha"><span>' + esc(x[0]) + '</span><div class="barra ciano"><i style="width:' + x[1] / mx * 100 + '%"></i></div><span class="v">' + x[1] + '</span></div>'; }).join('');
   }
+  var dur = function (h) { if (h == null) return '–'; if (h < 1) return Math.round(h * 60) + ' min'; if (h < 48) return br(h) + ' h'; return br(h / 24) + ' dias'; };
+  var dh = function (t) { return t.slice(8, 10) + '/' + t.slice(5, 7) + ' ' + t.slice(11, 16); };
+  var CANAL = { compass: 'Compass', pessoal: 'pessoal' };
+  function tabelaGrupos(id, linhas) {
+    var pc = function (a, i) { return a[i] + ' <small>(' + Math.round(a[i] / Math.max(a[0], 1) * 100) + '%)</small>'; };
+    $(id).innerHTML = '<div class="tl cab-t" style="grid-template-columns:1.5fr repeat(5,1fr)"><span></span><span>Leads</span><span>Agenda</span><span>Negócio</span><span>Venda</span><span>Nota</span></div>' +
+      linhas.map(function (x) { var a = x[1]; return '<div class="tl" style="grid-template-columns:1.5fr repeat(5,1fr)"><b>' + esc(cap(x[0])) + '</b><span>' + a[0] + '</span><span>' + pc(a, 1) + '</span><span>' + pc(a, 2) + '</span><span>' + pc(a, 4) + '</span><span>' + br(a[5]) + '</span></div>'; }).join('');
+  }
+  var verVel = 30;
+  function veloc(a) {
+    var r = a.resumo;
+    if (!r.resposta) { $('veloc').hidden = true; return; }
+    var rp = r.resposta;
+    $('v-h').textContent = 'Lead novo esperou ' + dur(rp.mediana_h) + ' (mediana) pelo primeiro atendimento humano';
+    $('v-p').textContent = 'Para cada lead: a data da conversão (formulário ou anúncio) e a primeira mensagem escrita por ' + r.primeiro_nome + ', no Compass ou no número pessoal. Dos ' + rp.n + ' leads novos, ' + rp.ate_1h + ' (' + Math.round(rp.ate_1h / rp.n * 100) + '%) foram atendidos em até 1 hora e ' + rp.ate_24h + ' (' + Math.round(rp.ate_24h / rp.n * 100) + '%) em até 24 horas. Mensagem automática e disparo não contam como atendimento.';
+    var v = r.velocidade || [], mv = Math.max.apply(null, v.map(function (x) { return x[1]; }).concat([1]));
+    $('v-vel').innerHTML = v.map(function (x, i) { return '<div class="col"><b>' + (x[1] ? Math.round(x[2] / x[1] * 100) + '%' : '–') + '</b><i class="' + (i < 2 ? 'ciano' : i > 2 ? 'ruim' : '') + '" style="height:' + Math.max(x[1] / mv * 120, 3) + 'px"></i><span>' + esc(x[0]) + '<br>' + x[1] + ' leads</span></div>'; }).join('');
+    var co = r.coorte || [], mc = Math.max.apply(null, co.map(function (x) { return x[1]; }).concat([1])), NM = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    $('v-coorte').innerHTML = co.map(function (x) { return '<div class="col"><b>' + Math.round(x[2] / Math.max(x[1], 1) * 100) + '%</b><i style="height:' + Math.max(x[1] / mc * 120, 3) + 'px"></i><span>' + NM[+x[0].slice(5, 7) - 1] + '<br>' + x[1] + '</span></div>'; }).join('');
+    tabelaGrupos('v-tipo', r.por_tipo || []); tabelaGrupos('v-canal', r.por_canal || []);
+    listaVel();
+  }
+  function listaVel() {
+    var t = $('vTipo').value, ch = $('vCanal').value, o = $('vOrd').value;
+    var l = A.casos.filter(function (c) { var at = c.atendimento, cv = at && at.conversao; return cv && at.primeiro && (!t || cv.tipo === t) && (!ch || at.canais === ch); })
+      .sort(function (x, y) { var a = x.atendimento.conversao.horas_ate_contato, b = y.atendimento.conversao.horas_ate_contato; return o === 'asc' ? a - b : b - a; });
+    $('v-lista').innerHTML = '<div class="tl cab-t" style="grid-template-columns:1.6fr 1.3fr 1.3fr .8fr 1fr auto"><span>Lead</span><span>Conversão</span><span>1º atendimento dela</span><span>Esperou</span><span>Evolução</span><span></span></div>' +
+      l.slice(0, verVel).map(function (c) { var at = c.atendimento, cv = at.conversao, h = cv.horas_ate_contato;
+        return '<div class="tl" style="grid-template-columns:1.6fr 1.3fr 1.3fr .8fr 1fr auto"><div><b>' + esc(c.caso) + '</b><small>' + esc(at.canais) + '</small></div><div>' + dh(cv.em) + '<small>' + esc(cv.nome || '') + '</small></div><div>' + dh(at.primeiro.em) + '<small>' + (at.primeiro.canal === 'pessoal' ? '<span style="color:var(--ruim);font-weight:600">número pessoal</span>' : 'Compass') + '</small></div><div><b style="color:' + (h < 1 ? 'var(--ciano-t)' : h < 24 ? 'var(--noite)' : 'var(--ruim)') + '">' + dur(h) + '</b></div><div>' + (evoChip(c) || '<small>não evoluiu</small>') + '</div><div class="acoes"><button class="bt pri" data-vel="' + A.casos.indexOf(c) + '">Ver linha do tempo</button></div></div>'; }).join('') +
+      (l.length > verVel ? '<div class="mais"><button class="bt" id="vel-mais">Mostrar mais (' + (l.length - verVel) + ')</button></div>' : '');
+    if ($('vel-mais')) $('vel-mais').onclick = function () { verVel += 50; listaVel(); };
+    [].forEach.call(document.querySelectorAll('[data-vel]'), function (b) { b.onclick = function () { abreLinha(A.casos[+b.getAttribute('data-vel')]); }; });
+  }
+  ['vTipo', 'vCanal', 'vOrd'].forEach(function (id) { $(id).addEventListener('change', function () { verVel = 30; listaVel(); }); });
   function evoChip(c) {
     var e = c.evolucao; if (!e || !e.nivel) return '';
     var ex = (e.negocios || []).map(function (n) { return n.exec; }).filter(Boolean)[0];
@@ -513,11 +565,16 @@ a{color:var(--eletrico)}
     }).join('') + '</ul></div>';
   }
   function marcos(c) {
-    var e = c.evolucao; if (!e || !e.nivel || !e.marcos) return '';
+    var e = c.evolucao, at = c.atendimento; if (!e || !e.marcos) return '';
+    var cv = at && at.conversao, DC = (at && at.dias_desde_conversao) || {};
+    var pre = (cv ? '<span class="chip">Conversão ' + dh(cv.em) + (cv.nome ? ' · ' + esc(cv.nome.slice(0, 40)) : '') + '</span><span style="color:var(--tinta-3)">→</span>' : '') +
+      (at && at.primeiro ? '<span class="chip ' + (at.primeiro.canal === 'pessoal' ? 'ruim' : 'azul') + '">1º atendimento dela ' + dh(at.primeiro.em) + ' · ' + CANAL[at.primeiro.canal] + (cv ? ' · esperou ' + dur(cv.horas_ate_contato) : '') + '</span>' : '');
+    if (!e.nivel) return pre ? '<div class="full"><h5>Linha do tempo do lead</h5><div class="notas" style="padding-top:2px">' + pre + '</div></div>' : '';
     var M = e.marcos, D = e.dias || {}, fmt = function (d) { return d.slice(8, 10) + '/' + d.slice(5, 7); };
-    var passos = [['inicio', '1ª mensagem'], ['agenda', 'Agenda'], ['negocio', 'Negócio'], ['proposta', 'Proposta'], ['venda', 'Venda']].filter(function (p) { return M[p[0]]; });
-    return '<div class="full"><h5>Linha do tempo do lead</h5><div class="notas" style="padding-top:2px">' + passos.map(function (p) {
-      var d = D[p[0]]; return '<span class="chip ' + (p[0] === 'venda' ? 'ok' : 'azul') + '">' + p[1] + ' ' + fmt(M[p[0]]) + (d != null ? (d < 0 ? ' · antes da conversa' : ' · +' + d + 'd') : '') + '</span>';
+    var passos = [['agenda', 'Agenda'], ['negocio', 'Negócio'], ['proposta', 'Proposta'], ['venda', 'Venda']].filter(function (p) { return M[p[0]]; });
+    if (cv) D = DC;
+    return '<div class="full"><h5>Linha do tempo do lead' + (cv ? ' (dias contados da conversão)' : '') + '</h5><div class="notas" style="padding-top:2px">' + pre + (pre && passos.length ? '<span style="color:var(--tinta-3)">→</span>' : '') + passos.map(function (p) {
+      var d = D[p[0]]; return '<span class="chip ' + (p[0] === 'venda' ? 'ok' : 'azul') + '">' + p[1] + ' ' + fmt(M[p[0]]) + (d != null ? (d < 0 ? ' · antes' : ' · +' + d + 'd') : '') + '</span>';
     }).join('<span style="color:var(--tinta-3)">→</span>') + '</div></div>';
   }
   function corNota(n) { return n < 2 ? 'var(--ruim)' : n < 3 ? 'var(--royal)' : 'var(--ciano-f)'; }
@@ -658,7 +715,7 @@ a{color:var(--eletrico)}
   var abas = [].slice.call(document.querySelectorAll('.abas a'));
   if ('IntersectionObserver' in window) {
     var ob = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) abas.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-40% 0px -55% 0px' });
-    ['geral', 'funil', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
+    ['geral', 'veloc', 'funil', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
   }
 })();
 </script>

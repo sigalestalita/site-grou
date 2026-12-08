@@ -320,7 +320,9 @@ a{color:var(--eletrico)}
   <div class="cab"><div><h2 id="f-h">Até onde esses leads chegaram</h2><p>Cruzamento de cada lead com o RD e o Compass: agenda marcada, negócio aberto com executivo, proposta e venda. Só contam negócios ligados ao lead ou abertos depois da conversa dela; recompra e expansão de cliente antigo ficam de fora. Ter evoluído não quer dizer que foi só mérito da conversa.</p></div></div>
   <div class="g2">
     <div class="painel"><h3>Funil</h3><div class="funil" id="f-funil"></div><div class="destaque-n" id="f-nota"></div></div>
-    <div class="painel"><h3>Negócios por executivo</h3><div id="f-exec"></div><p class="leg" style="margin-top:12px">Para ver cada lead, use o filtro de evolução em “Todos os casos”.</p></div>
+    <div class="painel"><h3>Negócios por executivo</h3><div id="f-exec"></div>
+      <h3 style="margin-top:28px">Da 1ª mensagem até a agenda</h3><div class="colunas" id="f-tempo" style="height:170px"></div>
+      <p class="leg" style="margin-top:8px" id="f-tempo-leg"></p><p class="leg" style="margin-top:12px">Para ver cada lead, use o filtro de evolução em “Todos os casos”.</p></div>
   </div>
 </div></section>
 
@@ -472,15 +474,21 @@ a{color:var(--eletrico)}
     $('g-mes').innerHTML = ms.map(function (x) { return '<div class="col"><b>' + br(x[2]) + '</b><i style="height:' + Math.max(x[1] / mm * 130, 3) + 'px"></i><span>' + NM[+x[0].slice(5, 7) - 1] + '<br>' + x[1] + '</span></div>'; }).join('');
     var f = r.funil || [];
     if (!f.length) { $('funil').hidden = true; return; }
-    var tot = f[0][1];
+    var tot = f[0][1], CH = [null, 'agenda', 'negocio', 'proposta', 'venda'];
+    var dd = function (n) { return n == null ? '' : n === 0 ? 'no mesmo dia' : (n % 1 ? br(n) : n) + (n === 1 ? ' dia' : ' dias'); };
+    function tempoTxt(i) { var t = r.tempos && CH[i] && r.tempos[CH[i]]; if (!t || !t.n) return ''; return 'mediana: ' + dd(t.mediana) + (t.n < f[i][1] ? ' (' + t.n + ' com data)' : ''); }
     $('f-h').textContent = f[1][1] + ' dos ' + tot + ' leads chegaram à agenda; ' + f[4][1] + ' viraram venda';
     $('f-funil').innerHTML = f.map(function (x, i) {
       var ant = i ? f[i - 1][1] : null;
-      var w = Math.max(x[1] / tot * 100, 3), fora = w < 22;
-      return '<div class="etapa"><span class="nm">' + esc(x[0]) + '</span><div class="tr"><i style="width:' + w + '%"></i><b' + (fora ? ' style="left:calc(' + w + '% + 10px);color:var(--noite);text-shadow:none"' : '') + '>' + x[1] + '</b></div><span class="pc"><b>' + Math.round(x[1] / tot * 100) + '%</b>' + (ant ? Math.round(x[1] / Math.max(ant, 1) * 100) + '% da etapa anterior' : 'do total') + '</span></div>';
+      var w = Math.max(x[1] / tot * 100, 3), fora = w < 40;
+      return '<div class="etapa"><span class="nm">' + esc(x[0]) + '</span><div class="tr"><i style="width:' + w + '%"></i><b' + (fora ? ' style="left:calc(' + w + '% + 10px);color:var(--noite);text-shadow:none"' : '') + '>' + x[1] + '</b></div><span class="pc"><b>' + Math.round(x[1] / tot * 100) + '%</b>' + (ant ? Math.round(x[1] / Math.max(ant, 1) * 100) + '% da etapa anterior' : 'do total') + (tempoTxt(i) ? '<br><span style="color:var(--ciano-t);font-weight:600">' + tempoTxt(i) + '</span>' : '') + '</span></div>';
     }).join('');
     var ne = r.nota_evoluiu || [];
     $('f-nota').innerHTML = ne.length ? '<b>' + br(ne[0]) + '</b><span>é a nota média das ' + ne[2] + ' conversas cujo lead evoluiu, contra <strong>' + br(ne[1]) + '</strong> das que não evoluíram. Atendimento melhor anda junto com lead que avança.</span>' : '';
+    var fa = r.faixas_agenda || [], mf = Math.max.apply(null, fa.map(function (x) { return x[1]; }).concat([1]));
+    $('f-tempo').innerHTML = fa.map(function (x, i) { return '<div class="col"><b>' + x[1] + '</b><i class="' + (i < 2 ? 'ciano' : i > 3 ? 'ruim' : '') + '" style="height:' + Math.max(x[1] / mf * 120, 3) + 'px"></i><span>' + esc(x[0]) + '</span></div>'; }).join('');
+    var ta = r.tempos && r.tempos.agenda;
+    $('f-tempo-leg').textContent = ta ? 'Contado da primeira mensagem com o lead, no Compass ou no número pessoal. ' + (ta.antes ? ta.antes + ' leads já tinham agenda antes da conversa dela e ficaram fora do gráfico. ' : '') + 'Proposta e venda dependem do histórico de etapas do RD, que nem sempre tem data.' : '';
     var pe = r.por_exec || [], mx = Math.max.apply(null, pe.map(function (x) { return x[1]; }).concat([1]));
     $('f-exec').innerHTML = pe.map(function (x) { return '<div class="linha"><span>' + esc(x[0]) + '</span><div class="barra ciano"><i style="width:' + x[1] / mx * 100 + '%"></i></div><span class="v">' + x[1] + '</span></div>'; }).join('');
   }
@@ -488,6 +496,14 @@ a{color:var(--eletrico)}
     var e = c.evolucao; if (!e || !e.nivel) return '';
     var ex = (e.negocios || []).map(function (n) { return n.exec; }).filter(Boolean)[0];
     return '<span class="evo ' + e.nivel + '">' + EVO[e.nivel] + (ex ? ' · ' + esc(ex.split(' ')[0]) : '') + '</span>';
+  }
+  function marcos(c) {
+    var e = c.evolucao; if (!e || !e.nivel || !e.marcos) return '';
+    var M = e.marcos, D = e.dias || {}, fmt = function (d) { return d.slice(8, 10) + '/' + d.slice(5, 7); };
+    var passos = [['inicio', '1ª mensagem'], ['agenda', 'Agenda'], ['negocio', 'Negócio'], ['proposta', 'Proposta'], ['venda', 'Venda']].filter(function (p) { return M[p[0]]; });
+    return '<div class="full"><h5>Linha do tempo do lead</h5><div class="notas" style="padding-top:2px">' + passos.map(function (p) {
+      var d = D[p[0]]; return '<span class="chip ' + (p[0] === 'venda' ? 'ok' : 'azul') + '">' + p[1] + ' ' + fmt(M[p[0]]) + (d != null ? (d < 0 ? ' · antes da conversa' : ' · +' + d + 'd') : '') + '</span>';
+    }).join('<span style="color:var(--tinta-3)">→</span>') + '</div></div>';
   }
   function corNota(n) { return n < 2 ? 'var(--ruim)' : n < 3 ? 'var(--royal)' : 'var(--ciano-f)'; }
 
@@ -553,6 +569,7 @@ a{color:var(--eletrico)}
     var rep = c.perguntas_repetidas || [];
     return '<div class="det">' +
       '<div class="full notas"><span class="chip azul">Aderência ' + br(c.aderencia) + '</span><span class="chip azul">Escrita ' + br(c.escrita) + '</span><span class="chip azul">Premium ' + br(c.premium) + '</span><span class="chip azul">Condução ' + br(c.conducao) + '</span><span class="chip">' + esc(c.desfecho) + '</span></div>' +
+      marcos(c) +
       (c.evolucao && c.evolucao.negocios && c.evolucao.negocios.length ? '<div class="full"><h5>Negócios no RD depois da conversa</h5><ul>' + c.evolucao.negocios.map(function (n) { return '<li><b>' + esc(n.nome) + '</b> — ' + esc(n.etapa || '') + (n.status === 'won' ? ' (ganho)' : n.status === 'lost' ? ' (perdido)' : '') + (n.exec ? ' · ' + esc(n.exec) : '') + '</li>'; }).join('') + '</ul></div>' : (c.evolucao && c.evolucao.nivel === 'agenda' ? '<div class="full"><h5>Evolução</h5><p>Agenda marcada' + (c.evolucao.realizada ? ' e realizada' : '') + ', sem negócio aberto com executivo até agora.</p></div>' : '')) +
       (c.percurso ? '<div class="full percurso"><h5>Linha do tempo nos dois números</h5><p>' + esc(c.percurso) + '</p></div>' : '') +
       '<div><h5>Motivo de conversão</h5><p>' + esc(c.motivo_conversao) + '</p></div><div><h5>O que aconteceu</h5><p>' + esc(c.o_que_aconteceu) + '</p></div>' +

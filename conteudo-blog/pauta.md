@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Descrição de cargo por comportamentos: como escrever o que a função pede antes de abrir a vaga · pilar Análise comportamental ou Recrutamento e seleção
+- Como escolher quem promover a gestor: critérios além do desempenho técnico (Gallup 2026; Benson, Li e Shue, NBER) · pilar Desenvolvimento ou Recrutamento e seleção
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -47,5 +47,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Consentimento e sigilo no uso de relatórios comportamentais: quem vê o quê e como combinar antes da aplicação (exige abrir a LGPD na fonte oficial) · pilar Análise comportamental
 - Programa de reconhecimento entre pares: regras, critérios e como evitar que vire concurso de popularidade (sequência do post de 07/12) · pilar Clima e engajamento
 - Reconhecimento em time remoto e híbrido: o que muda na forma e na frequência · pilar Clima e engajamento ou Times e vendas
-- Como escolher quem promover a gestor: critérios além do desempenho técnico (Gallup 2026: promovidos por desempenho têm 31% de engajamento contra 42%; Benson, Li e Shue, NBER) · pilar Desenvolvimento ou Recrutamento e seleção
 - Liderança situacional na prática: escolha do estilo por pessoa e tarefa, com exemplos de fala (concorrentes só definem o modelo) · pilar Liderança
+- CBO e descrição de cargo: o que a classificação oficial traz e o que a empresa ainda precisa escrever (exige abrir a página oficial da CBO) · pilar Recrutamento e seleção
+- Obrigatório x desejável na vaga: como cortar requisitos que afastam bons candidatos (sequência do post de 08/12) · pilar Recrutamento e seleção

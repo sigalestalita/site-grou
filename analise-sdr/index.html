@@ -317,7 +317,7 @@ a{color:var(--eletrico)}
 </div></section>
 
 <section class="secao" id="funil"><div class="wrap">
-  <div class="cab"><div><h2 id="f-h">Até onde esses leads chegaram</h2><p>Cruzamento de cada lead com o RD e o Compass: agenda marcada, negócio aberto com executivo, proposta e venda. Só contam negócios ligados ao lead ou abertos depois da conversa dela; recompra e expansão de cliente antigo ficam de fora. Ter evoluído não quer dizer que foi só mérito da conversa.</p></div></div>
+  <div class="cab"><div><h2 id="f-h">Até onde esses leads chegaram</h2><p>Cruzamento de cada lead com o RD e o Compass: agenda marcada (inclusive no funil de SDR do RD, achado pelo e-mail ou telefone do lead), negócio aberto com executivo, proposta e venda. Só contam negócios ligados ao lead ou abertos depois da conversa dela; recompra e expansão de cliente antigo ficam de fora. Ter evoluído não quer dizer que foi só mérito da conversa.</p></div></div>
   <div class="g2">
     <div class="painel"><h3>Funil</h3><div class="funil" id="f-funil"></div><div class="destaque-n" id="f-nota"></div></div>
     <div class="painel"><h3>Negócios por executivo</h3><div id="f-exec"></div>
@@ -506,6 +506,12 @@ a{color:var(--eletrico)}
     var ex = (e.negocios || []).map(function (n) { return n.exec; }).filter(Boolean)[0];
     return '<span class="evo ' + e.nivel + '">' + EVO[e.nivel] + (ex ? ' · ' + esc(ex.split(' ')[0]) : '') + '</span>';
   }
+  function rdSdr(c) {
+    var l = c.evolucao && c.evolucao.rd_sdr; if (!l || !l.length) return '';
+    return '<div class="full"><h5>Funil de SDR no RD' + (c.evolucao.fonte_agenda ? ' (agenda contada por aqui)' : '') + '</h5><ul>' + l.map(function (x) {
+      return '<li><a href="' + esc(x.link) + '" target="_blank" rel="noopener">' + esc(x.funil) + '</a> — ' + esc(x.etapa) + (x.status === 'won' ? ' (ganho = agenda)' : x.status === 'lost' ? ' (perdido)' : ' (aberto)') + ' · ' + esc(x.dono || 'sem dono') + ' · criado ' + esc(x.criado.slice(8, 10) + '/' + x.criado.slice(5, 7)) + '</li>';
+    }).join('') + '</ul></div>';
+  }
   function marcos(c) {
     var e = c.evolucao; if (!e || !e.nivel || !e.marcos) return '';
     var M = e.marcos, D = e.dias || {}, fmt = function (d) { return d.slice(8, 10) + '/' + d.slice(5, 7); };
@@ -579,7 +585,7 @@ a{color:var(--eletrico)}
     var rep = c.perguntas_repetidas || [];
     return '<div class="det">' +
       '<div class="full notas"><span class="chip azul">Aderência ' + br(c.aderencia) + '</span><span class="chip azul">Escrita ' + br(c.escrita) + '</span><span class="chip azul">Premium ' + br(c.premium) + '</span><span class="chip azul">Condução ' + br(c.conducao) + '</span><span class="chip">' + esc(c.desfecho) + '</span></div>' +
-      marcos(c) + (c.camila && c.camila.length ? '<div class="full"><h5>Passou pela Camila</h5><p>' + esc(cap(c.camila.join('; '))) + '.</p></div>' : '') +
+      marcos(c) + rdSdr(c) + (c.camila && c.camila.length ? '<div class="full"><h5>Passou pela Camila</h5><p>' + esc(cap(c.camila.join('; '))) + '.</p></div>' : '') +
       (c.evolucao && c.evolucao.negocios && c.evolucao.negocios.length ? '<div class="full"><h5>Negócios no RD depois da conversa</h5><ul>' + c.evolucao.negocios.map(function (n) { return '<li><b>' + esc(n.nome) + '</b> — ' + esc(n.etapa || '') + (n.status === 'won' ? ' (ganho)' : n.status === 'lost' ? ' (perdido)' : '') + (n.exec ? ' · ' + esc(n.exec) : '') + '</li>'; }).join('') + '</ul></div>' : (c.evolucao && c.evolucao.nivel === 'agenda' ? '<div class="full"><h5>Evolução</h5><p>Agenda marcada' + (c.evolucao.realizada ? ' e realizada' : '') + ', sem negócio aberto com executivo até agora.</p></div>' : '')) +
       (c.percurso ? '<div class="full percurso"><h5>Linha do tempo nos dois números</h5><p>' + esc(c.percurso) + '</p></div>' : '') +
       '<div><h5>Motivo de conversão</h5><p>' + esc(c.motivo_conversao) + '</p></div><div><h5>O que aconteceu</h5><p>' + esc(c.o_que_aconteceu) + '</p></div>' +

@@ -1,0 +1,8 @@
+{
+  "name": "site-grou",
+  "private": true,
+  "description": "Site da Grou: páginas estáticas e funções da Vercel em api/.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.18.0"
+  }
+}

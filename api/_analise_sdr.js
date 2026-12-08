@@ -61,3 +61,8 @@ module.exports = async (req, res) => {
   if (aceitaGzip) { res.setHeader('Content-Encoding', 'gzip'); res.setHeader('Vary', 'Accept-Encoding'); return res.end(gz); }
   res.end(zlib.gunzipSync(gz));
 };
+/* usados pelo chat da análise (_analise_chat.js) */
+module.exports.abre = abre;
+module.exports.bloqueado = bloqueado;
+module.exports.falhou = falhou;
+module.exports.DOMINIO = DOMINIO;

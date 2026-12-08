@@ -94,6 +94,10 @@
       "destination": "/api/acesso?analise=sdr"
     },
     {
+      "source": "/api/analise-sdr/chat/",
+      "destination": "/api/acesso?analise=chat"
+    },
+    {
       "source": "/gestao/nr1/",
       "destination": "/api/painel"
     },
@@ -127,7 +131,8 @@
       "includeFiles": "api/_painel.html"
     },
     "api/acesso.js": {
-      "includeFiles": "api/_analise-sdr/**"
+      "includeFiles": "api/_analise-sdr/**",
+      "maxDuration": 300
     }
   },
   "redirects": [

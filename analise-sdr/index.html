@@ -230,6 +230,51 @@ a{color:var(--eletrico)}
 .msg.alvo{outline:3px solid #f59e0b;outline-offset:2px}
 .leitor footer{padding:10px 16px;background:#fff;border-top:1px solid var(--linha);display:flex;gap:8px;justify-content:space-between;align-items:center;font-size:12px;color:var(--tinta-3)}
 
+/* ---------- chat com IA ---------- */
+.ia-abre{position:fixed;right:22px;bottom:22px;z-index:55;display:inline-flex;align-items:center;gap:10px;padding:13px 20px 13px 16px;border-radius:999px;border:0;background:linear-gradient(135deg,var(--noite),var(--royal));color:#fff;font-family:var(--ft);font-size:14px;font-weight:600;cursor:pointer;box-shadow:var(--sombra-m);transition:transform .25s var(--mola),box-shadow .25s}
+.ia-abre:hover{transform:translateY(-2px);box-shadow:var(--sombra-g)}
+.ia-abre svg{width:20px;height:20px;color:var(--ciano)}
+.ia-abre[hidden]{display:none}
+.ia{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);z-index:58;background:var(--nevoa);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s var(--mola);box-shadow:var(--sombra-g)}
+.ia.on{transform:none}
+.ia header{background:linear-gradient(135deg,var(--noite),var(--royal));color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.ia header h3{color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;gap:8px}
+.ia header h3 svg{width:18px;height:18px;color:var(--ciano)}
+.ia header p{margin:3px 0 0;font-size:12.5px;color:rgba(255,255,255,.72)}
+.ia header .acoes-ia{margin-left:auto;display:flex;gap:8px;flex:none}
+.ia header button{background:rgba(255,255,255,.1);border:0;color:#fff;height:34px;min-width:34px;padding:0 12px;border-radius:999px;cursor:pointer;font-size:12.5px;font-family:var(--ft);font-weight:600}
+.ia header button.x{font-size:18px;padding:0;width:34px}
+.ia-msgs{flex:1;overflow-y:auto;padding:18px 16px 24px;display:flex;flex-direction:column;gap:14px}
+.ia-vazio{margin:auto 0;text-align:center;padding:10px 4px}
+.ia-vazio h4{font-size:17px;margin-bottom:6px}
+.ia-vazio p{font-size:13.5px;color:var(--tinta-2);margin:0 auto 16px;max-width:420px}
+.ia-sug{display:flex;flex-direction:column;gap:8px;text-align:left}
+.ia-sug button{border:1px solid var(--linha);background:#fff;border-radius:14px;padding:11px 14px;font-family:var(--fc);font-size:13.5px;color:var(--tinta);cursor:pointer;text-align:left;transition:border-color .2s,box-shadow .2s}
+.ia-sug button:hover{border-color:var(--ciano-f);box-shadow:var(--sombra-s)}
+.ia-p{align-self:flex-end;max-width:86%;background:var(--noite);color:#fff;padding:10px 14px;border-radius:16px 16px 4px 16px;font-size:14px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word}
+.ia-r{align-self:stretch;background:#fff;border:1px solid var(--linha);border-radius:4px 16px 16px 16px;padding:14px 16px;font-size:14px;line-height:1.6;color:var(--tinta);box-shadow:var(--sombra-s);overflow-wrap:anywhere}
+.ia-r h1,.ia-r h2,.ia-r h3,.ia-r h4{font-size:15px;margin:14px 0 6px;color:var(--noite)}
+.ia-r h1:first-child,.ia-r h2:first-child,.ia-r h3:first-child,.ia-r h4:first-child{margin-top:0}
+.ia-r p{margin:0 0 10px}.ia-r p:last-child{margin-bottom:0}
+.ia-r ul,.ia-r ol{margin:0 0 10px;padding-left:20px}.ia-r li{margin:3px 0}
+.ia-r a{color:var(--eletrico);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.ia-r code{background:var(--nevoa-2);padding:1px 5px;border-radius:5px;font-size:12.5px}
+.ia-r .tab{overflow-x:auto;margin:0 0 10px}
+.ia-r table{border-collapse:collapse;font-size:12.5px;min-width:100%}
+.ia-r th,.ia-r td{border:1px solid var(--linha);padding:5px 8px;text-align:left;vertical-align:top}
+.ia-r th{background:var(--nevoa)}
+.ia-r .ref{display:inline-flex;align-items:center;gap:4px;border:0;background:var(--ciano-fundo);color:var(--ciano-t);font-family:var(--ft);font-weight:600;font-size:12px;padding:1px 8px;border-radius:999px;cursor:pointer;vertical-align:1px}
+.ia-r .ref:hover{background:var(--ciano);color:var(--noite)}
+.ia-r .erro-ia{color:var(--ruim);font-weight:600}
+.ia-st{font-size:12px;color:var(--tinta-3);display:flex;align-items:center;gap:8px;margin-top:8px}
+.ia-st i{width:7px;height:7px;border-radius:50%;background:var(--ciano-f);animation:pulsa 1s infinite ease-in-out}
+@keyframes pulsa{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+.ia form{display:flex;gap:8px;align-items:flex-end;padding:12px 14px 14px;background:#fff;border-top:1px solid var(--linha)}
+.ia textarea{flex:1;resize:none;border:1px solid var(--linha);border-radius:14px;padding:10px 12px;font-family:var(--fc);font-size:14px;line-height:1.45;max-height:160px;min-height:44px;color:var(--tinta);background:var(--nevoa)}
+.ia textarea:focus{outline:2px solid var(--ciano);border-color:transparent;background:#fff}
+.ia form .bt{height:44px;padding:0 18px}
+.ia-nota{font-size:11px;color:var(--tinta-3);padding:0 16px 10px;background:#fff;margin:0}
+
 @media (max-width:900px){
   .hero .grid{grid-template-columns:1fr}
   .anel{width:160px;height:160px}
@@ -246,6 +291,8 @@ a{color:var(--eletrico)}
   .linha{grid-template-columns:110px 1fr 44px}
   .etapa{grid-template-columns:1fr;gap:4px}
   .topo .titulo,.topo .quem{display:none}
+  .ia-abre{right:14px;bottom:14px;padding:12px 16px 12px 14px}
+  .ia-abre span{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -323,7 +370,7 @@ a{color:var(--eletrico)}
 <section class="secao" id="veloc"><div class="wrap">
   <div class="cab"><div><h2 id="v-h">Da conversão ao primeiro atendimento humano</h2><p id="v-p"></p></div></div>
   <div class="g2">
-    <div class="painel"><h3>Tempo da conversão até ela falar com o lead novo</h3><div class="colunas" id="v-vel"></div><p class="leg" style="margin-top:10px">Barra: leads novos em cada faixa de tempo. Em cima: quantos deles evoluíram (agenda ou além).</p></div>
+    <div class="painel"><h3>Tempo da conversão até ela falar com o lead novo (horas úteis)</h3><div class="colunas" id="v-vel"></div><p class="leg" style="margin-top:10px">Barra: leads novos em cada faixa de tempo. Em cima: quantos deles evoluíram (agenda ou além). Sábado, domingo e feriado não contam no tempo.</p></div>
     <div class="painel"><h3>Leads novos por mês de conversão</h3><div class="colunas" id="v-coorte"></div><p class="leg" style="margin-top:10px">Barra: leads novos que converteram no mês e foram atendidos por ela. Em cima: % que evoluiu.</p></div>
   </div>
   <div class="g2" style="margin-top:20px">
@@ -362,7 +409,7 @@ a{color:var(--eletrico)}
 </div></section>
 
 <section class="secao" id="janela"><div class="wrap">
-  <div class="cab"><div><h2 id="j-h">Lead esperando</h2><p>Mensagens do lead que ficaram mais de 24 horas sem resposta: a janela do WhatsApp fechou e só template volta a falar com ele. Não entram aqui: resposta dada pelo número pessoal em até 24 h, despedidas e agradecimentos (“obrigada, igualmente”, “recebi sim”), conversas de suporte (certificado, acesso, cliente atual) e conversas repassadas a outra pessoa do time. A conversa também é tocada pela cadência e por colegas, então nem todo atraso é só dela.</p></div></div>
+  <div class="cab"><div><h2 id="j-h">Lead esperando</h2><p>Mensagens do lead que ficaram mais de 24 horas úteis sem resposta (sábado, domingo e feriado não contam). Passado esse tempo a janela do WhatsApp, que é de 24 h corridas, já fechou e só template volta a falar com ele. Não entram aqui: resposta dada pelo número pessoal em até 24 h úteis, despedidas e agradecimentos (“obrigada, igualmente”, “recebi sim”), conversas de suporte (certificado, acesso, cliente atual) e conversas repassadas a outra pessoa do time. A conversa também é tocada pela cadência e por colegas, então nem todo atraso é só dela.</p></div></div>
   <div class="tabela" id="j-lista"></div>
 </div></section>
 
@@ -404,6 +451,15 @@ a{color:var(--eletrico)}
   <footer><span id="l-rod"></span><a class="bt" id="l-compass" href="#" target="_blank" rel="noopener">Abrir no Compass</a></footer>
 </aside>
 
+<!-- ============ CHAT COM IA ============ -->
+<button class="ia-abre" id="ia-abre" type="button" hidden aria-controls="ia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span>Perguntar à IA</span></button>
+<aside class="ia" id="ia" aria-hidden="true" aria-labelledby="ia-t" role="dialog">
+  <header><div><h3 id="ia-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>Análise com IA</h3><p>Mesmos critérios da análise, com as conversas e o RD destes leads</p></div><div class="acoes-ia"><button type="button" id="ia-nova" title="Começar uma conversa nova">Nova</button><button type="button" class="x" id="ia-fechar" aria-label="Fechar">×</button></div></header>
+  <div class="ia-msgs" id="ia-msgs" aria-live="polite"></div>
+  <form id="ia-form"><textarea id="ia-txt" rows="1" placeholder="Pergunte sobre a análise ou o RD…" aria-label="Sua pergunta"></textarea><button class="bt pri" type="submit" id="ia-env">Enviar</button></form>
+  <p class="ia-nota">A IA lê os mesmos dados da página. Confira os casos citados antes de usar numa conversa com a pessoa.</p>
+</aside>
+
 <script>
 (function () {
   'use strict';
@@ -413,7 +469,7 @@ a{color:var(--eletrico)}
   var cap = function (s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
   var NOME = { aderencia: 'Aderência ao motivo', escrita: 'Escrita e gramática', premium: 'Postura premium', conducao: 'Condução', nota: 'Nota geral' };
   var COR = { 'agenda marcada': 'var(--ciano-f)', 'qualificado sem agenda': '#5b8def', 'em andamento': '#8b8fa3', 'sem resposta do lead': '#c6cad8', 'lead desistiu': '#f59e0b', 'lead desqualificado': '#a3a3a3', 'repassado a outra pessoa do time': '#7c6cf0', 'outro': '#d6d9e4' };
-  var DADOS = null, A = null, email = '';
+  var DADOS = null, A = null, email = '', senhaIa = '';
 
   /* ---------- login ---------- */
   $('ver').addEventListener('click', function () {
@@ -431,19 +487,19 @@ a{color:var(--eletrico)}
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (!x.ok) throw new Error(x.j && x.j.erro || 'Não foi possível entrar.');
-        email = e; $('senha').value = ''; abre(x.j);
+        email = e; senhaIa = s; $('senha').value = ''; abre(x.j);
       })
       .catch(function (err) { mostraErro(err.message || 'Não foi possível entrar agora.'); })
       .then(function () { $('entrar').disabled = false; $('entrar').textContent = 'Entrar'; });
   });
   function mostraErro(t) { $('erro').textContent = t; $('erro').hidden = false; }
-  $('sair').addEventListener('click', function () { DADOS = A = null; location.replace(location.pathname); });
+  $('sair').addEventListener('click', function () { DADOS = A = null; senhaIa = ''; location.replace(location.pathname); });
 
   function abre(d) {
     DADOS = d;
-    $('login').hidden = true; $('app').hidden = false; $('quem').textContent = email;
+    $('login').hidden = true; $('app').hidden = false; $('quem').textContent = email; $('ia-abre').hidden = false;
     var q = $('qual');
-    if (d.analises.length > 1) { q.hidden = false; q.innerHTML = d.analises.map(function (a, i) { return '<option value="' + i + '">' + esc(a.nome) + '</option>'; }).join(''); q.onchange = function () { mostra(d.analises[+q.value]); }; }
+    if (d.analises.length > 1) { q.hidden = false; q.innerHTML = d.analises.map(function (a, i) { return '<option value="' + i + '">' + esc(a.nome) + '</option>'; }).join(''); q.onchange = function () { mostra(d.analises[+q.value]); iaNova(); }; }
     mostra(d.analises[0]);
   }
 
@@ -559,8 +615,8 @@ a{color:var(--eletrico)}
     var r = a.resumo;
     if (!r.resposta) { $('veloc').hidden = true; return; }
     var rp = r.resposta;
-    $('v-h').textContent = 'Lead novo esperou ' + dur(rp.mediana_h) + ' (mediana) pelo primeiro atendimento humano';
-    $('v-p').textContent = 'Para cada lead: a data da conversão (formulário ou anúncio) e a primeira mensagem escrita por ' + r.primeiro_nome + ', no Compass ou no número pessoal. Dos ' + rp.n + ' leads novos, ' + rp.ate_1h + ' (' + Math.round(rp.ate_1h / rp.n * 100) + '%) foram atendidos em até 1 hora e ' + rp.ate_24h + ' (' + Math.round(rp.ate_24h / rp.n * 100) + '%) em até 24 horas. Mensagem automática e disparo não contam como atendimento.';
+    $('v-h').textContent = 'Lead novo esperou ' + dur(rp.mediana_h) + ' úteis (mediana) pelo primeiro atendimento humano';
+    $('v-p').textContent = 'Para cada lead: a data da conversão (formulário ou anúncio) e a primeira mensagem escrita por ' + r.primeiro_nome + ', no Compass ou no número pessoal. Dos ' + rp.n + ' leads novos, ' + rp.ate_1h + ' (' + Math.round(rp.ate_1h / rp.n * 100) + '%) foram atendidos em até 1 hora útil e ' + rp.ate_24h + ' (' + Math.round(rp.ate_24h / rp.n * 100) + '%) em até 24 horas úteis. O tempo conta só dias úteis: sábado, domingo e feriado nacional ficam de fora. Mensagem automática e disparo não contam como atendimento.';
     var v = r.velocidade || [], mv = Math.max.apply(null, v.map(function (x) { return x[1]; }).concat([1]));
     $('v-vel').innerHTML = v.map(function (x, i) { return '<div class="col"><b>' + (x[1] ? Math.round(x[2] / x[1] * 100) + '%' : '–') + '</b><i class="' + (i < 2 ? 'ciano' : i > 2 ? 'ruim' : '') + '" style="height:' + Math.max(x[1] / mv * 120, 3) + 'px"></i><span>' + esc(x[0]) + '<br>' + x[1] + ' leads</span></div>'; }).join('');
     var co = r.coorte || [], mc = Math.max.apply(null, co.map(function (x) { return x[1]; }).concat([1])), NM = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
@@ -572,7 +628,7 @@ a{color:var(--eletrico)}
     var t = $('vTipo').value, ch = $('vCanal').value, o = $('vOrd').value;
     var l = A.casos.filter(function (c) { var at = c.atendimento, cv = at && at.conversao; return cv && at.primeiro && (!t || cv.tipo === t) && (!ch || at.canais === ch); })
       .sort(function (x, y) { var a = x.atendimento.conversao.horas_ate_contato, b = y.atendimento.conversao.horas_ate_contato; return o === 'asc' ? a - b : b - a; });
-    $('v-lista').innerHTML = '<div class="tl cab-t" style="grid-template-columns:1.6fr 1.3fr 1.3fr .8fr 1fr auto"><span>Lead</span><span>Conversão</span><span>1º atendimento dela</span><span>Esperou</span><span>Evolução</span><span></span></div>' +
+    $('v-lista').innerHTML = '<div class="tl cab-t" style="grid-template-columns:1.6fr 1.3fr 1.3fr .8fr 1fr auto"><span>Lead</span><span>Conversão</span><span>1º atendimento dela</span><span>Esperou (úteis)</span><span>Evolução</span><span></span></div>' +
       l.slice(0, verVel).map(function (c) { var at = c.atendimento, cv = at.conversao, h = cv.horas_ate_contato;
         return '<div class="tl" style="grid-template-columns:1.6fr 1.3fr 1.3fr .8fr 1fr auto"><div><b>' + esc(c.caso) + '</b><small>' + esc(at.canais) + '</small></div><div>' + dh(cv.em) + '<small>' + esc(cv.nome || '') + '</small></div><div>' + dh(at.primeiro.em) + '<small>' + (at.primeiro.canal === 'pessoal' ? '<span style="color:var(--ruim);font-weight:600">número pessoal</span>' : 'Compass') + '</small></div><div><b style="color:' + (h < 1 ? 'var(--ciano-t)' : h < 24 ? 'var(--noite)' : 'var(--ruim)') + '">' + dur(h) + '</b></div><div>' + (evoChip(c) || '<small>não evoluiu</small>') + '</div><div class="acoes"><button class="bt pri" data-vel="' + A.casos.indexOf(c) + '">Ver linha do tempo</button></div></div>'; }).join('') +
       (l.length > verVel ? '<div class="mais"><button class="bt" id="vel-mais">Mostrar mais (' + (l.length - verVel) + ')</button></div>' : '');
@@ -595,7 +651,7 @@ a{color:var(--eletrico)}
     var e = c.evolucao, at = c.atendimento; if (!e || !e.marcos) return '';
     var cv = at && at.conversao, DC = (at && at.dias_desde_conversao) || {};
     var pre = (cv ? '<span class="chip">Conversão ' + dh(cv.em) + (cv.nome ? ' · ' + esc(cv.nome.slice(0, 40)) : '') + '</span><span style="color:var(--tinta-3)">→</span>' : '') +
-      (at && at.primeiro ? '<span class="chip ' + (at.primeiro.canal === 'pessoal' ? 'ruim' : 'azul') + '">1º atendimento dela ' + dh(at.primeiro.em) + ' · ' + CANAL[at.primeiro.canal] + (cv ? ' · esperou ' + dur(cv.horas_ate_contato) : '') + '</span>' : '');
+      (at && at.primeiro ? '<span class="chip ' + (at.primeiro.canal === 'pessoal' ? 'ruim' : 'azul') + '">1º atendimento dela ' + dh(at.primeiro.em) + ' · ' + CANAL[at.primeiro.canal] + (cv ? ' · esperou ' + dur(cv.horas_ate_contato) + ' úteis' : '') + '</span>' : '');
     if (!e.nivel) return pre ? '<div class="full"><h5>Linha do tempo do lead</h5><div class="notas" style="padding-top:2px">' + pre + '</div></div>' : '';
     var M = e.marcos, D = e.dias || {}, fmt = function (d) { return d.slice(8, 10) + '/' + d.slice(5, 7); };
     var passos = [['agenda', 'Agenda'], ['negocio', 'Negócio'], ['proposta', 'Proposta'], ['venda', 'Venda']].filter(function (p) { return M[p[0]]; });
@@ -623,7 +679,7 @@ a{color:var(--eletrico)}
     });
     var L = cj.migracoes.filter(function (m) { return !filtroMig || m.motivo === filtroMig; });
     $('m-lista').innerHTML = '<div class="tl cab-t"><span>Lead</span><span>No Compass</span><span>No pessoal</span><span></span></div>' + L.slice(0, verMig).map(function (m, i) {
-      return '<div class="tl"><div><b>' + esc(m.lead) + '</b><small>' + esc(m.motivo) + '</small></div><div><small>' + esc(m.conta_compass) + '</small>Última em ' + esc(m.ultima_compass) + ', por ' + esc(m.quem_ultima_compass) + (m.ultimo_lead_compass ? '<small>lead escreveu lá em ' + esc(m.ultimo_lead_compass) + '</small>' : '') + '</div><div>' + esc(m.primeira_pessoal) + (m.horas_desde_lead != null ? '<small>' + br(m.horas_desde_lead) + ' h depois do lead</small>' : '') + '</div><div class="acoes"><button class="bt pri" data-mig="' + cj.migracoes.indexOf(m) + '">Ver conversa</button></div></div>';
+      return '<div class="tl"><div><b>' + esc(m.lead) + '</b><small>' + esc(m.motivo) + '</small></div><div><small>' + esc(m.conta_compass) + '</small>Última em ' + esc(m.ultima_compass) + ', por ' + esc(m.quem_ultima_compass) + (m.ultimo_lead_compass ? '<small>lead escreveu lá em ' + esc(m.ultimo_lead_compass) + '</small>' : '') + '</div><div>' + esc(m.primeira_pessoal) + (m.horas_desde_lead != null ? '<small>' + br(m.horas_desde_lead) + ' h corridas depois do lead</small>' : '') + '</div><div class="acoes"><button class="bt pri" data-mig="' + cj.migracoes.indexOf(m) + '">Ver conversa</button></div></div>';
     }).join('') + (L.length > verMig ? '<div class="mais"><button class="bt" id="mig-mais">Mostrar mais (' + (L.length - verMig) + ')</button></div>' : '');
     if ($('mig-mais')) $('mig-mais').onclick = function () { verMig += 50; migra(A); };
     [].forEach.call(document.querySelectorAll('[data-mig]'), function (b) { b.onclick = function () { abreMig(cj.migracoes[+b.getAttribute('data-mig')]); }; });
@@ -633,7 +689,7 @@ a{color:var(--eletrico)}
   var verJan = 20;
   function janela(a) {
     var js = a.janela || [], jan = js.filter(function (x) { return x.tipo === 'janela'; }), con = js.filter(function (x) { return x.tipo === 'contornar'; });
-    $('j-h').textContent = jan.length ? jan.length + ' vezes o lead ficou mais de 24 h esperando' : 'A janela de 24 h não venceu em nenhuma conversa';
+    $('j-h').textContent = jan.length ? jan.length + ' vezes o lead ficou mais de 24 h úteis esperando' : 'A janela de 24 h não venceu em nenhuma conversa';
     var todos = jan.concat(con);
     var linha = function (x, i) {
       return '<div class="jan"><div><b style="font-family:var(--ft);font-size:14px;color:var(--noite)">' + esc(x.caso) + '</b>' + (x.quando ? '<small style="display:block;color:var(--tinta-3);font-size:12px">' + esc(x.quando) + '</small>' : '') + '</div><div>' + (x.lead ? '<q>' + esc(x.lead.length > 200 ? x.lead.slice(0, 200) + '…' : x.lead) + '</q>' : '') + (x.comentario ? '<small style="display:block;color:var(--tinta-2);font-size:12.5px;margin-top:4px">' + esc(x.comentario) + '</small>' : '') + '</div><div class="w">' + esc(x.resposta) + '</div><div class="acoes"><button class="bt pri" data-jan="' + i + '">Ver conversa</button></div></div>';
@@ -746,6 +802,121 @@ a{color:var(--eletrico)}
     var j = juntar(m.linha && m.linha.length ? m.linha : [[m.id_compass, 'compass'], [m.id_pessoal, 'pessoal']]);
     abreLeitor(m.lead, cap(m.motivo), bolhas(j.t), m.link_compass, j.rod);
   }
+
+  /* ---------- chat com IA ---------- */
+  var iaHist = [], iaOcupado = false;
+  var IA_SUG = [
+    'Quais são os 3 padrões que mais travam a conversão dela, com exemplos?',
+    'Monte um plano de coaching de 30 dias para ela, com metas e como medir.',
+    'Compare com a Camila: onde cada uma é melhor e o que copiar?',
+    'Quais vendas do RD passaram por ela neste período? Traga os links.',
+    'Quais leads ficaram esperando e ainda dá para retomar hoje?'
+  ];
+  function iaAbre() { var p = $('ia'); p.classList.add('on'); p.setAttribute('aria-hidden', 'false'); $('ia-abre').hidden = true; if (!iaHist.length) iaVazio(); setTimeout(function () { $('ia-txt').focus(); }, 300); }
+  function iaFecha() { var p = $('ia'); p.classList.remove('on'); p.setAttribute('aria-hidden', 'true'); $('ia-abre').hidden = false; }
+  function iaVazio() {
+    var n = A ? A.resumo.primeiro_nome : 'a pessoa';
+    $('ia-msgs').innerHTML = '<div class="ia-vazio"><h4>Pergunte sobre a análise de ' + esc(n) + '</h4><p>A IA usa os mesmos critérios da avaliação, lê as conversas inteiras quando precisa e cruza com os negócios do RD, com os links.</p><div class="ia-sug">' +
+      IA_SUG.map(function (t) { return '<button type="button">' + esc(t) + '</button>'; }).join('') + '</div></div>';
+    [].forEach.call($('ia-msgs').querySelectorAll('.ia-sug button'), function (b) { b.onclick = function () { iaPergunta(b.textContent); }; });
+  }
+  function iaNova() { if (iaOcupado) return; iaHist = []; iaVazio(); }
+  $('ia-abre').onclick = iaAbre; $('ia-fechar').onclick = iaFecha; $('ia-nova').onclick = iaNova;
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape' && $('ia').classList.contains('on') && !$('leitor').classList.contains('on')) iaFecha(); }, true); // antes do Esc do leitor: fecha um de cada vez
+  var ta = $('ia-txt');
+  ta.addEventListener('input', function () { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight, 160) + 'px'; });
+  ta.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('ia-form').requestSubmit ? $('ia-form').requestSubmit() : $('ia-env').click(); } });
+  $('ia-form').addEventListener('submit', function (e) { e.preventDefault(); var t = ta.value.trim(); if (t) iaPergunta(t); });
+
+  /* markdown simples e seguro: escapa tudo e só então formata */
+  function iaInline(t) {
+    t = esc(t);
+    t = t.replace(/\[\[([0-9a-f]{8})\]\]/g, function (m, id) { return '<button type="button" class="ref" data-caso="' + id + '">ver conversa</button>'; });
+    t = t.replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g, function (m, txt, url) { return '<a href="' + url.replace(/&amp;/g, '&').replace(/"/g, '%22') + '" target="_blank" rel="noopener noreferrer">' + txt + '</a>'; });
+    t = t.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, function (m, pre, url) { return pre + '<a href="' + url.replace(/&amp;/g, '&').replace(/"/g, '%22') + '" target="_blank" rel="noopener noreferrer">' + url + '</a>'; });
+    t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
+    t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    t = t.replace(/(^|[^\w*])\*([^*\n]+)\*(?!\w)/g, '$1<em>$2</em>').replace(/(^|\s)_([^_\n]+)_(?=\s|$|[.,;:])/g, '$1<em>$2</em>');
+    return t;
+  }
+  function iaMd(src) {
+    var L = String(src || '').replace(/\r/g, '').split('\n'), out = [], i = 0, lista = null;
+    function fechaLista() { if (lista) { out.push('</' + lista + '>'); lista = null; } }
+    while (i < L.length) {
+      var l = L[i], m;
+      if (/^\s*\|.*\|\s*$/.test(l) && i + 1 < L.length && /^\s*\|?\s*:?-{2,}/.test(L[i + 1])) {
+        fechaLista();
+        var cel = function (x) { return x.trim().replace(/^\||\|$/g, '').split('|').map(function (c) { return iaInline(c.trim()); }); };
+        var h = cel(l), rows = []; i += 2;
+        while (i < L.length && /^\s*\|.*\|\s*$/.test(L[i])) { rows.push(cel(L[i])); i++; }
+        out.push('<div class="tab"><table><thead><tr>' + h.map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>');
+        continue;
+      }
+      if ((m = l.match(/^(#{1,4})\s+(.*)/))) { fechaLista(); out.push('<h' + m[1].length + '>' + iaInline(m[2]) + '</h' + m[1].length + '>'); }
+      else if ((m = l.match(/^\s*[-*•]\s+(.*)/))) { if (lista !== 'ul') { fechaLista(); out.push('<ul>'); lista = 'ul'; } out.push('<li>' + iaInline(m[1]) + '</li>'); }
+      else if ((m = l.match(/^\s*\d+[.)]\s+(.*)/))) { if (lista !== 'ol') { fechaLista(); out.push('<ol>'); lista = 'ol'; } out.push('<li>' + iaInline(m[1]) + '</li>'); }
+      else if (!l.trim()) { fechaLista(); }
+      else if (/^\s*-{3,}\s*$/.test(l)) { fechaLista(); }
+      else { fechaLista(); var p = [l]; while (i + 1 < L.length && L[i + 1].trim() && !/^(#{1,4}\s|\s*[-*•]\s|\s*\d+[.)]\s|\s*\|)/.test(L[i + 1])) p.push(L[++i]); out.push('<p>' + p.map(iaInline).join('<br>') + '</p>'); }
+      i++;
+    }
+    fechaLista();
+    return out.join('');
+  }
+  function iaLiga(el) {
+    [].forEach.call(el.querySelectorAll('[data-caso]'), function (b) {
+      var id = b.getAttribute('data-caso'), c = A && A.casos.find(function (x) { return x.id.slice(0, 8) === id; });
+      if (!c) { b.disabled = true; b.textContent = 'caso ' + id; return; }
+      b.textContent = c.caso.split(' — ')[0].slice(0, 40) + ' ↗'; b.title = 'Abrir a conversa: ' + c.caso;
+      b.onclick = function () { abreLinha(c); };
+    });
+  }
+  var FERR = { abrir_caso: 'Lendo a conversa e o RD do caso', buscar_mensagens: 'Procurando nas mensagens', filtrar_casos: 'Contando e filtrando os casos' };
+  function iaPergunta(texto) {
+    if (iaOcupado || !A) return;
+    if (!senhaIa) { iaErro('Entre de novo na análise para usar o chat.'); return; }
+    iaOcupado = true; $('ia-env').disabled = true; ta.value = ''; ta.style.height = '';
+    if (!iaHist.length) $('ia-msgs').innerHTML = '';
+    iaHist.push({ role: 'user', content: texto });
+    var box = $('ia-msgs');
+    box.insertAdjacentHTML('beforeend', '<div class="ia-p">' + esc(texto) + '</div><div class="ia-r"><div class="corpo"></div><div class="ia-st"><i></i><span>Pensando…</span></div></div>');
+    var r = box.lastElementChild, corpo = r.querySelector('.corpo'), st = r.querySelector('.ia-st span'), txt = '', fim = false;
+    box.scrollTop = box.scrollHeight;
+    var pinta = function () { corpo.innerHTML = iaMd(txt); iaLiga(corpo); var perto = box.scrollHeight - box.scrollTop - box.clientHeight < 140; if (perto) box.scrollTop = box.scrollHeight; };
+    var agendado = false, pede = function () { if (!agendado) { agendado = true; requestAnimationFrame(function () { agendado = false; pinta(); }); } };
+    function evento(o) {
+      if (o.t === 'txt') { txt += o.d; st.textContent = 'Escrevendo…'; pede(); }
+      else if (o.t === 'ferr') { st.textContent = (FERR[o.n] || 'Consultando os dados') + (o.a ? ' (' + String(o.a).slice(0, 40) + ')' : '') + '…'; }
+      else if (o.t === 'sep') { if (txt && !/\n\n$/.test(txt)) txt += '\n\n'; }
+      else if (o.t === 'erro') { txt += (txt ? '\n\n' : '') + '⚠️ ' + o.d; pede(); }
+      else if (o.t === 'fim') fim = true;
+    }
+    fetch('/api/analise-sdr/chat/', { method: 'POST', credentials: 'same-origin', cache: 'no-store', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, senha: senhaIa, qual: +($('qual').value || 0), mensagens: iaHist }) })
+      .then(function (res) {
+        if (!res.ok) return res.json().catch(function () { return {}; }).then(function (j) { throw new Error(j.erro || 'Não consegui responder agora.'); });
+        var rd = res.body.getReader(), dec = new TextDecoder(), buf = '';
+        function le() {
+          return rd.read().then(function (p) {
+            if (p.done) { if (buf.trim()) try { evento(JSON.parse(buf)); } catch (e) {} return; }
+            buf += dec.decode(p.value, { stream: true });
+            var ls = buf.split('\n'); buf = ls.pop();
+            ls.forEach(function (l) { if (l.trim()) try { evento(JSON.parse(l)); } catch (e) {} });
+            return le();
+          });
+        }
+        return le();
+      })
+      .catch(function (e) { txt += (txt ? '\n\n' : '') + '⚠️ ' + (e.message || 'Falha de conexão.'); })
+      .then(function () {
+        pinta(); r.querySelector('.ia-st').remove();
+        if (txt.trim() && !/^⚠️/.test(txt.trim())) iaHist.push({ role: 'assistant', content: txt });
+        else iaHist.pop();
+        if (!fim && txt && !/⚠️/.test(txt)) { corpo.insertAdjacentHTML('beforeend', '<p class="erro-ia">A resposta foi interrompida. Pergunte de novo se faltou algo.</p>'); }
+        iaOcupado = false; $('ia-env').disabled = false; ta.focus();
+      });
+  }
+  function iaErro(t) { $('ia-msgs').insertAdjacentHTML('beforeend', '<div class="ia-r"><p class="erro-ia">' + esc(t) + '</p></div>'); }
 
   /* abas: destaca a seção visível */
   var abas = [].slice.call(document.querySelectorAll('.abas a'));

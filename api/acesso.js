@@ -3,6 +3,7 @@ const db = require('./_db');
 const sessao = require('./_sessao');
 const ponte = require('./_ponte');
 const analiseSdr = require('./_analise_sdr');
+const analiseChat = (req, res) => require('./_analise_chat')(req, res); // carrega o SDK da IA só quando o chat é usado
 
 const MAX_FALHAS = 5, BLOQUEIO_MIN = 15;
 
@@ -10,6 +11,8 @@ const MAX_FALHAS = 5, BLOQUEIO_MIN = 15;
 module.exports = async (req, res) => {
   /* análise de atendimento das SDRs: senha própria, sem sessão do painel (ver _analise_sdr.js) */
   if (/[?&]analise=sdr(&|$)/.test(req.url || '')) return analiseSdr(req, res);
+  /* chat com IA da mesma análise (ver _analise_chat.js) */
+  if (/[?&]analise=chat(&|$)/.test(req.url || '')) return analiseChat(req, res);
   if (!db.ativo()) return c.responde(res, 503, { erro: 'Acesso indisponível no momento.' });
 
   if (req.method === 'GET') {

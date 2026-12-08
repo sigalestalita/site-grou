@@ -296,7 +296,7 @@ a{color:var(--eletrico)}
 </div></section>
 
 <section class="secao" id="janela"><div class="wrap">
-  <div class="cab"><div><h2 id="j-h">Lead esperando</h2><p>Mensagens do lead que ficaram mais de 24 horas sem resposta: a janela do WhatsApp fechou e só template volta a falar com ele. Resposta pelo número pessoal em até 24 h não entra aqui. A conversa também é tocada pela cadência e por colegas, então nem todo atraso é só dela.</p></div></div>
+  <div class="cab"><div><h2 id="j-h">Lead esperando</h2><p>Mensagens do lead que ficaram mais de 24 horas sem resposta: a janela do WhatsApp fechou e só template volta a falar com ele. Não entram aqui: resposta dada pelo número pessoal em até 24 h, despedidas e agradecimentos (“obrigada, igualmente”, “recebi sim”), conversas de suporte (certificado, acesso, cliente atual) e conversas repassadas a outra pessoa do time. A conversa também é tocada pela cadência e por colegas, então nem todo atraso é só dela.</p></div></div>
   <div class="tabela" id="j-lista"></div>
 </div></section>
 
@@ -337,7 +337,7 @@ a{color:var(--eletrico)}
   var br = function (n) { return n == null ? '–' : (Math.round(n * 10) / 10).toFixed(1).replace('.', ','); };
   var cap = function (s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); };
   var NOME = { aderencia: 'Aderência ao motivo', escrita: 'Escrita e gramática', premium: 'Postura premium', conducao: 'Condução', nota: 'Nota geral' };
-  var COR = { 'agenda marcada': 'var(--ciano-f)', 'qualificado sem agenda': '#5b8def', 'em andamento': '#8b8fa3', 'sem resposta do lead': '#c6cad8', 'lead desistiu': '#f59e0b', 'lead desqualificado': '#a3a3a3', 'outro': '#d6d9e4' };
+  var COR = { 'agenda marcada': 'var(--ciano-f)', 'qualificado sem agenda': '#5b8def', 'em andamento': '#8b8fa3', 'sem resposta do lead': '#c6cad8', 'lead desistiu': '#f59e0b', 'lead desqualificado': '#a3a3a3', 'repassado a outra pessoa do time': '#7c6cf0', 'outro': '#d6d9e4' };
   var DADOS = null, A = null, email = '';
 
   /* ---------- login ---------- */

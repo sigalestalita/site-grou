@@ -84,6 +84,7 @@ function contexto(a) {
     if ((x.camila || []).length) l.push('  Camila: ' + x.camila.join('; '));
     l.push('  O que aconteceu: ' + corta(x.o_que_aconteceu, 300));
     if ((x.pontos_a_melhorar || []).length) l.push('  A melhorar: ' + corta(x.pontos_a_melhorar[0], 180));
+    if (x.potencial) l.push('  Potencial (modelo): chance de agenda ' + Math.round(x.potencial.atual * 100) + '% → ' + Math.round(x.potencial.com_melhorias * 100) + '% se: ' + x.potencial.o_que_mudar.join(', '));
     if ((x.perguntas_repetidas || []).length) l.push('  Perguntou de novo: ' + x.perguntas_repetidas.length);
     if ((x.erros_ia || []).length) l.push('  Erros da IA (não contam na nota): ' + x.erros_ia.length);
     out.push(l.join('\n'));
@@ -133,6 +134,7 @@ const FERRAMENTAS = [
         texto: { type: 'string', description: 'parte do nome do lead/empresa ou do resumo do caso' },
         porte: { type: 'string', description: 'faixa de funcionários: "até 10", "11 a 50", "51 a 200", "201 a 500", "501 a 2.000", "mais de 2.000", "pessoa física", "não informado" (ou parte do texto do cadastro)' },
         tipo_lead: { type: 'string', description: 'empresa, consultoria, pessoa física ou não informado' },
+        ordenar: { type: 'string', enum: ['potencial', 'nota', 'nota_desc'], description: 'potencial = leads com mais agenda a ganhar primeiro (modelo preditivo); nota = piores notas primeiro' },
         agrupar_por: { type: 'string', enum: ['porte', 'tipo_lead', 'desfecho', 'evolucao', 'canal', 'mes', 'executivo'], description: 'devolve também, para os casos filtrados, a contagem por grupo com quantos evoluíram (agenda ou além), vendas e nota média' }
       }
     }
@@ -225,6 +227,9 @@ function filtrar(D, f) {
     if (f.tipo_lead && !(has(x.tipo_lead, f.tipo_lead) || sem(tipoLead(x.tipo_lead)) === sem(f.tipo_lead))) return false;
     return true;
   });
+  if (f.ordenar === 'potencial') lista.sort((p, q) => ((q.potencial || {}).ganho || 0) - ((p.potencial || {}).ganho || 0));
+  else if (f.ordenar === 'nota') lista.sort((p, q) => (p.nota == null ? 9 : p.nota) - (q.nota == null ? 9 : q.nota));
+  else if (f.ordenar === 'nota_desc') lista.sort((p, q) => (q.nota || 0) - (p.nota || 0));
   let grupos;
   if (f.agrupar_por) {
     const chave = (x) => {
@@ -250,6 +255,7 @@ function filtrar(D, f) {
     casos: lista.slice(0, 120).map((x) => ({
       id: x.id.slice(0, 8), caso: x.caso, nota: x.nota, desfecho: x.desfecho_g, evolucao: (x.evolucao || {}).nivel || null,
       primeiro_atendimento: x.atendimento && x.atendimento.primeiro ? x.atendimento.primeiro.em : null,
+      potencial: x.potencial || undefined,
       compass: x.link,
       rd: ((x.rd && x.rd.negocios) || []).slice(0, 4).map((n) => ({ negocio: n.nome, resumo: linhaRd(n), link: n.link })),
       rd_empresa: ((x.rd && x.rd.empresas) || []).map((e) => e.link)
@@ -265,7 +271,7 @@ function executa(D, nome, inp) {
   if (nome === 'abrir_caso') return typeof inp.id === 'string' ? abrirCaso(D, inp) : { erro: 'Informe o id do caso.' };
   if (nome === 'buscar_mensagens') return typeof inp.termo === 'string' && str('quem') ? buscar(D, inp) : { erro: 'Informe o termo.' };
   if (nome === 'filtrar_casos') {
-    const ok = ['desfecho', 'tag', 'evolucao', 'canal', 'mes', 'executivo', 'rd_funil', 'rd_etapa', 'rd_status', 'texto', 'porte', 'tipo_lead', 'agrupar_por'].every(str) && ['nota_min', 'nota_max'].every(num);
+    const ok = ['desfecho', 'tag', 'evolucao', 'canal', 'mes', 'executivo', 'rd_funil', 'rd_etapa', 'rd_status', 'texto', 'porte', 'tipo_lead', 'agrupar_por', 'ordenar'].every(str) && ['nota_min', 'nota_max'].every(num);
     return ok ? filtrar(D, inp) : { erro: 'Filtros com tipo inválido.' };
   }
   return { erro: 'Ferramenta desconhecida.' };
@@ -282,6 +288,7 @@ Como trabalhar:
 - Escreva em português do Brasil, direto, como um gestor experiente fala com a diretoria. Comece pela resposta; depois o porquê e a evidência. Use listas e títulos curtos quando ajudarem; evite parágrafos longos.
 - Fundamente cada afirmação nos dados. Para números, use os do resumo ou conte com filtrar_casos (a contagem dele é exata); não estime de cabeça. Para afirmar algo sobre um lead específico ou citar trechos, abra o caso com abrir_caso. Para o que ela escreveu, use buscar_mensagens.
 - Para recortes (por porte da empresa, tipo de lead, mês, canal, desfecho, evolução ou executivo), use filtrar_casos com agrupar_por: ele devolve casos, quantos evoluíram, vendas e nota média por grupo. O porte vem do cadastro do lead (formulário/anúncio) e foi agrupado em faixas; cerca de um quarto dos casos não tem porte informado.
+- Análise preditiva (resumo.preditiva e a linha "Potencial" de cada caso): um modelo estatístico com os casos do período estimou quantas agendas a mais ela teria com cada melhoria (cenarios: [nome, leads afetados, estimativa, mínimo, máximo da faixa de 80%]), o teto com tudo corrigido (teorico), a meta realista de metade das melhorias (realista), a conversão histórica de agenda para venda (agenda_venda) e os tickets das vendas. Velocidade foi medida só em leads novos; a condução, só em quem respondeu. Ao usar esses números, diga que são estimativas e não prova de causa; o ganho com objeções pode estar inflado e o modelo de velocidade tem faixa larga. Para listar onde ela mais deixou agenda na mesa, use filtrar_casos com ordenar: "potencial". Não invente cenários fora destes: se pedirem outro (por exemplo, só outubro), estime a partir dos casos com filtrar_casos e deixe claro que é uma conta aproximada, não o modelo.
 - Cite casos com o id curto entre colchetes duplos, assim: [[05a53a1e]]. A página transforma isso em um botão que abre a conversa. Ao citar, ponha o nome do lead junto.
 - Links: quando pedirem link do RD (negócio, empresa, contato, venda) ou do Compass, mostre o link completo em formato markdown [texto](url), copiando exatamente o que as ferramentas devolvem. Nunca monte nem invente um link.
 - Os dados do RD foram cruzados por empresa, e-mail e negócio ligado ao lead; numa empresa grande podem aparecer negócios de outras pessoas da mesma empresa. Diga isso quando fizer diferença. O campo "direto" = true indica o negócio ligado ao próprio lead.

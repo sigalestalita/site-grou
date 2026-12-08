@@ -230,6 +230,30 @@ a{color:var(--eletrico)}
 .msg.alvo{outline:3px solid #f59e0b;outline-offset:2px}
 .leitor footer{padding:10px 16px;background:#fff;border-top:1px solid var(--linha);display:flex;gap:8px;justify-content:space-between;align-items:center;font-size:12px;color:var(--tinta-3)}
 
+/* ---------- potencial (análise preditiva) ---------- */
+.pot-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.pot-kpi{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:18px 20px;box-shadow:var(--sombra-s)}
+.pot-kpi b{display:block;font-family:var(--ft);font-size:30px;font-weight:600;color:var(--noite);line-height:1.1}
+.pot-kpi span{display:block;font-size:13px;color:var(--tinta-2);margin-top:4px}
+.pot-kpi.forte{background:linear-gradient(135deg,var(--noite),var(--royal));border-color:transparent}
+.pot-kpi.forte b{color:var(--ciano)}.pot-kpi.forte span{color:rgba(255,255,255,.8)}
+.cen{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.6fr) 118px;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--linha)}
+.cen:first-of-type{border-top:0}
+.cen .nm{font-size:13.5px;color:var(--tinta)}.cen .nm small{display:block;color:var(--tinta-3);font-size:11.5px}
+.cen .trilho{position:relative;height:14px;border-radius:999px;background:var(--nevoa-2)}
+.cen .trilho .fx{position:absolute;top:0;bottom:0;border-radius:999px;background:rgba(27,63,214,.18)}
+.cen .trilho .pt{position:absolute;top:-3px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--eletrico);border:3px solid #fff;box-shadow:0 1px 4px rgba(12,10,46,.3)}
+.cen.total .trilho .fx{background:rgba(18,165,148,.22)}.cen.total .trilho .pt{background:var(--ciano-f)}
+.cen.total .nm{font-weight:600}
+.cen .vl{text-align:right;font-family:var(--ft);font-weight:600;color:var(--noite);font-size:15px}.cen .vl small{display:block;font-family:var(--fc);font-weight:400;color:var(--tinta-3);font-size:11.5px}
+.vel-par{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vel-par .bl{border:1px solid var(--linha);border-radius:var(--raio);padding:16px}
+.vel-par h4{font-size:13px;color:var(--tinta-2);font-weight:600;margin-bottom:10px}
+.vel-par .linha{grid-template-columns:96px 1fr 44px;padding:6px 0}
+.pot-l .tl{grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) minmax(0,1.8fr) auto}
+.pot-l .chance{font-family:var(--ft);font-weight:600;color:var(--noite);font-size:14px}.pot-l .chance i{font-style:normal;color:var(--ciano-t)}
+.pot-l .chips{display:flex;flex-wrap:wrap;gap:6px}.pot-l .chips .chip{font-size:11px;padding:3px 8px}
+
 /* ---------- chat com IA ---------- */
 .ia-abre{position:fixed;right:22px;bottom:22px;z-index:55;display:inline-flex;align-items:center;gap:10px;padding:13px 20px 13px 16px;border-radius:999px;border:0;background:linear-gradient(135deg,var(--noite),var(--royal));color:#fff;font-family:var(--ft);font-size:14px;font-weight:600;cursor:pointer;box-shadow:var(--sombra-m);transition:transform .25s var(--mola),box-shadow .25s}
 .ia-abre:hover{transform:translateY(-2px);box-shadow:var(--sombra-g)}
@@ -295,6 +319,10 @@ body.ia-larga{--ia-w:clamp(560px,52vw,960px)}
   .linha{grid-template-columns:110px 1fr 44px}
   .etapa{grid-template-columns:1fr;gap:4px}
   .topo .titulo,.topo .quem{display:none}
+  .pot-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cen{grid-template-columns:1fr;gap:6px}.cen .vl{text-align:left}
+  .vel-par{grid-template-columns:1fr}
+  .pot-l .tl{grid-template-columns:1fr!important}
   .ia-abre{right:14px;bottom:14px;padding:12px 16px 12px 14px}
   .ia-abre span{display:none}
   .ia .so-desk{display:none}
@@ -335,7 +363,7 @@ body.ia-larga{--ia-w:clamp(560px,52vw,960px)}
     </div>
   </div>
   <nav class="abas" aria-label="Seções"><div class="wrap">
-    <a href="#geral">Visão geral</a><a href="#veloc">Conversão × atendimento</a><a href="#funil">Funil (RD)</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
+    <a href="#geral">Visão geral</a><a href="#veloc">Conversão × atendimento</a><a href="#funil">Funil (RD)</a><a href="#potencial" id="aba-pot" hidden>Potencial</a><a href="#achados">O que mais pesa</a><a href="#migra" id="aba-migra">Compass → pessoal</a><a href="#janela">Lead esperando</a><a href="#casos">Casos</a><a href="#metodo">Método</a>
   </div></nav>
 </header>
 
@@ -400,6 +428,17 @@ body.ia-larga{--ia-w:clamp(560px,52vw,960px)}
   </div>
   <div class="painel" id="f-vendas" style="margin-top:20px" hidden><h3 id="fv-h">Vendas no RD com ela como SDR</h3><p class="metodo" id="fv-p" style="margin:-8px 0 16px"></p><div class="motivos" id="fv-sit" style="grid-template-columns:repeat(3,minmax(0,1fr))"></div><div class="tabela" id="fv-lista" style="border-radius:var(--raio)"></div></div>
   <div class="painel" id="f-camila" style="margin-top:20px" hidden><h3>Leads que também passaram pela Camila</h3><p class="metodo" id="f-camila-p" style="margin:-8px 0 16px"></p><div class="tabela" id="f-camila-t" style="border-radius:var(--raio)"></div></div>
+</div></section>
+
+<section class="secao" id="potencial" hidden><div class="wrap">
+  <div class="cab"><div><h2 id="p-h">Quantas agendas a mais ela poderia ter</h2><p id="p-p"></p></div></div>
+  <div class="pot-kpis" id="p-kpis"></div>
+  <div class="g2">
+    <div class="painel"><h3>Agendas a mais por melhoria</h3><p class="leg" style="margin:-6px 0 14px">Ponto: estimativa. Faixa: 80% das simulações. As linhas de conversa não se somam uma a uma (vários leads têm mais de um problema); a última já junta todas.</p><div id="p-cen"></div></div>
+    <div class="painel"><h3>Velocidade do primeiro contato (leads novos)</h3><div class="vel-par" id="p-vel"></div><p class="leg" style="margin-top:14px" id="p-vel-leg"></p></div>
+  </div>
+  <div class="painel pot-l" style="margin-top:20px"><h3>Onde ela mais deixou agenda na mesa</h3><p class="metodo" style="margin:-8px 0 16px" id="p-l-p"></p><div class="tabela" id="p-lista" style="border-radius:var(--raio)"></div><div class="mais" id="p-mais"></div></div>
+  <p class="leg" style="margin-top:16px" id="p-cuidado"></p>
 </div></section>
 
 <section class="secao" id="achados"><div class="wrap">
@@ -512,6 +551,7 @@ body.ia-larga{--ia-w:clamp(560px,52vw,960px)}
   var filtroLista = 60;
   function mostra(a) {
     A = a; var r = a.resumo, c = r.crit;
+    potencial(a);
     document.title = 'Análise de atendimento · ' + r.nome + ' | Grou';
     $('h-eyebrow').textContent = 'Atendimento humano no WhatsApp · ' + r.periodo;
     $('h-nome').textContent = r.nome;
@@ -808,6 +848,46 @@ body.ia-larga{--ia-w:clamp(560px,52vw,960px)}
     abreLeitor(m.lead, cap(m.motivo), bolhas(j.t), m.link_compass, j.rod);
   }
 
+  /* ---------- potencial: análise preditiva ---------- */
+  var verPot = 15;
+  function potencial(a) {
+    var P = a.resumo.preditiva, sec = $('potencial');
+    sec.hidden = !P; $('aba-pot').hidden = !P; if (!P) return;
+    var n1 = a.resumo.primeiro_nome, pct = function (x) { return Math.round(x * 100) + '%'; }, i0 = function (x) { return Math.round(x); };
+    var vendas = Math.round(P.realista * P.agenda_venda);
+    $('p-h').textContent = 'Com o atendimento corrigido, ' + n1 + ' poderia ter marcado de ' + P.realista + ' a ' + P.teorico + ' agendas a mais';
+    $('p-p').textContent = 'Estimativa feita com os ' + P.casos + ' casos do período. Um modelo compara leads parecidos (porte, tipo de lead, canal, mês) com e sem cada problema de atendimento e calcula, lead a lead, a chance de agenda se o problema não tivesse acontecido. Velocidade foi medida só nos leads novos; a condução da conversa, só nos ' + P.n_responderam + ' leads que responderam a ela.';
+    $('p-kpis').innerHTML = [
+      [P.agendas, 'agendas no período (agenda ou além)'],
+      ['+' + P.realista, 'meta realista: metade das melhorias (≈ ' + (P.agendas + P.realista) + ' agendas)', 1],
+      ['+' + P.teorico, 'teto: tudo corrigido (≈ ' + (P.agendas + P.teorico) + ' agendas)'],
+      ['≈ ' + vendas, 'vendas a mais na meta realista (' + pct(P.agenda_venda) + ' das agendas viram venda)']
+    ].map(function (k) { return '<div class="pot-kpi' + (k[2] ? ' forte' : '') + '"><b>' + esc(k[0]) + '</b><span>' + esc(k[1]) + '</span></div>'; }).join('');
+    var linhas = P.cenarios.slice(0, 1).concat(P.cenarios.slice(1).sort(function (x, y) { return y[2] - x[2]; }));
+    linhas.push(['Tudo na conversa junto', P.n_responderam].concat(P.conversa_junto));
+    var mx = Math.max.apply(null, linhas.map(function (x) { return x[4]; })) * 1.05;
+    $('p-cen').innerHTML = linhas.map(function (x, i) {
+      var tot = i === linhas.length - 1;
+      return '<div class="cen' + (tot ? ' total' : '') + '"><div class="nm">' + esc(x[0]) + '<small>' + x[1] + ' leads ' + (tot ? 'que responderam' : 'com o problema') + '</small></div><div class="trilho"><span class="fx" style="left:' + (x[3] / mx * 100) + '%;width:' + ((x[4] - x[3]) / mx * 100) + '%"></span><span class="pt" style="left:' + (x[2] / mx * 100) + '%"></span></div><div class="vl">+' + i0(x[2]) + '<small>' + i0(x[3]) + ' a ' + i0(x[4]) + '</small></div></div>';
+    }).join('');
+    var V = P.velocidade, par = function (t, a2, b2, cls) { return '<div class="linha"><span>' + t + '</span><div class="barra ' + cls + '"><i style="width:' + a2 + '%"></i></div><b>' + a2 + '%</b></div>'; };
+    $('p-vel').innerHTML = '<div class="bl"><h4>Responderam a ela</h4>' + par('até 4 h úteis', V.rapido[1], 0, 'ciano') + par('mais de 4 h', V.lento[1], 0, 'ruim') + '</div><div class="bl"><h4>Viraram agenda</h4>' + par('até 4 h úteis', V.rapido[2], 0, 'ciano') + par('mais de 4 h', V.lento[2], 0, 'ruim') + '</div>';
+    $('p-vel-leg').textContent = V.rapido[0] + ' leads novos foram atendidos em até 4 horas úteis e ' + V.lento[0] + ' depois disso. Levando todos para até 4 h, a estimativa é de +' + i0(P.cenarios[0][2]) + ' agendas (' + i0(P.cenarios[0][3]) + ' a ' + i0(P.cenarios[0][4]) + '): é a maior alavanca isolada.';
+    var L = a.casos.filter(function (c) { return c.potencial; }).sort(function (x, y) { return y.potencial.ganho - x.potencial.ganho; });
+    $('p-l-p').textContent = L.length + ' leads que não viraram agenda tinham chance real de virar com o atendimento corrigido. A chance é estimada pelo modelo; vale abrir a conversa antes de usar no feedback.';
+    function lista() {
+      $('p-lista').innerHTML = '<div class="tl cab-t"><span>Lead</span><span>Chance de agenda</span><span>O que teria mudado</span><span></span></div>' + L.slice(0, verPot).map(function (c) {
+        var p = c.potencial;
+        return '<div class="tl"><div><b>' + esc(c.caso) + '</b><small>' + esc(c.desfecho_g) + ' · nota ' + br(c.nota) + '</small></div><div class="chance">' + pct(p.atual) + ' → <i>' + pct(p.com_melhorias) + '</i></div><div class="chips">' + p.o_que_mudar.map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join('') + '</div><div class="acoes"><button class="bt pri" data-pot="' + a.casos.indexOf(c) + '">Ver conversa</button></div></div>';
+      }).join('');
+      $('p-mais').innerHTML = L.length > verPot ? '<button class="bt" id="pot-mais">Mostrar mais (' + (L.length - verPot) + ')</button>' : '';
+      if ($('pot-mais')) $('pot-mais').onclick = function () { verPot += 30; lista(); };
+      [].forEach.call(document.querySelectorAll('[data-pot]'), function (b) { b.onclick = function () { abreLinha(a.casos[+b.getAttribute('data-pot')]); }; });
+    }
+    verPot = 15; lista();
+    $('p-cuidado').textContent = 'Cuidados: é estimativa estatística, não prova de causa. O modelo de velocidade erra mais (faixa larga); o de conversa é bem mais preciso. O ganho com objeções pode estar inflado, porque lead que levanta objeção já tende a fechar menos. Parte da demora pode vir de distribuição de leads ou ausência, que a conversa não mostra. Em vendas, a conta usa a conversão histórica dela de agenda para venda; ticket mediano das vendas do período: R$ ' + P.ticket_mediano.toLocaleString('pt-BR') + '.';
+  }
+
   /* ---------- chat com IA ---------- */
   var iaHist = [], iaOcupado = false;
   var IA_SUG = [
@@ -928,7 +1008,7 @@ body.ia-larga{--ia-w:clamp(560px,52vw,960px)}
   var abas = [].slice.call(document.querySelectorAll('.abas a'));
   if ('IntersectionObserver' in window) {
     var ob = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) abas.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); }); }, { rootMargin: '-40% 0px -55% 0px' });
-    ['geral', 'veloc', 'funil', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
+    ['geral', 'veloc', 'funil', 'potencial', 'achados', 'migra', 'janela', 'casos', 'metodo'].forEach(function (id) { ob.observe($(id)); });
   }
 })();
 </script>

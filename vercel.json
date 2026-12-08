@@ -90,6 +90,10 @@
   ],
   "rewrites": [
     {
+      "source": "/api/analise-sdr/",
+      "destination": "/api/acesso?analise=sdr"
+    },
+    {
       "source": "/gestao/nr1/",
       "destination": "/api/painel"
     },
@@ -122,7 +126,7 @@
     "api/painel.js": {
       "includeFiles": "api/_painel.html"
     },
-    "api/analise-sdr.js": {
+    "api/acesso.js": {
       "includeFiles": "api/_analise-sdr/**"
     }
   },

@@ -3,7 +3,9 @@
    Os dados (conversas de leads e avaliação de pessoas) ficam em api/_analise-sdr/dados.bin, cifrados com
    AES-256-GCM e chave derivada da senha (scrypt). O arquivo fica fora da pasta pública e o código não guarda
    a senha nem um hash dela: a senha certa é a que consegue abrir o arquivo. Para trocar a senha ou os dados,
-   gere o arquivo de novo com scripts/cifrar-analise-sdr.mjs. */
+   gere o arquivo de novo com scripts/cifrar-analise-sdr.mjs.
+   Não é uma função própria (o plano da Vercel limita a 12): /api/analise-sdr/ é reescrito para
+   /api/acesso?analise=sdr, e acesso.js repassa para cá. */
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');

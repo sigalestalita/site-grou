@@ -2,11 +2,14 @@ const c = require('./_comum');
 const db = require('./_db');
 const sessao = require('./_sessao');
 const ponte = require('./_ponte');
+const analiseSdr = require('./_analise_sdr');
 
 const MAX_FALHAS = 5, BLOQUEIO_MIN = 15;
 
 /* Login, sair e troca de senha do painel interno. */
 module.exports = async (req, res) => {
+  /* análise de atendimento das SDRs: senha própria, sem sessão do painel (ver _analise_sdr.js) */
+  if (/[?&]analise=sdr(&|$)/.test(req.url || '')) return analiseSdr(req, res);
   if (!db.ativo()) return c.responde(res, 503, { erro: 'Acesso indisponível no momento.' });
 
   if (req.method === 'GET') {

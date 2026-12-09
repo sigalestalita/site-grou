@@ -47,7 +47,7 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Consentimento e sigilo no uso de relatórios comportamentais: quem vê o quê e como combinar antes da aplicação (exige abrir a LGPD na fonte oficial) · pilar Análise comportamental
 - Programa de reconhecimento entre pares: regras, critérios e como evitar que vire concurso de popularidade (sequência do post de 07/12) · pilar Clima e engajamento
 - Reconhecimento em time remoto e híbrido: o que muda na forma e na frequência · pilar Clima e engajamento ou Times e vendas
-- Liderança situacional na prática: escolha do estilo por pessoa e tarefa, com exemplos de fala (concorrentes só definem o modelo) · pilar Liderança
 - CBO e descrição de cargo: o que a classificação oficial traz e o que a empresa ainda precisa escrever (exige abrir a página oficial da CBO) · pilar Recrutamento e seleção
 - Carreira em Y: trilha técnica para quem não quer (ou não deve) virar gestor (sequência do post de 08/12 à tarde) · pilar Desenvolvimento
 - Feedback para o candidato interno que não foi promovido: roteiro da conversa e plano (Keller e Dlugos, Cornell 2021) · pilar Liderança ou Desenvolvimento
+- Como perguntar ao liderado de que forma ele quer receber reconhecimento e feedback (Gallup 2024: só 12% foram perguntados) · pilar Clima e engajamento

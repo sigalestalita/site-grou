@@ -14,7 +14,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Resiliência no trabalho: como medir e desenvolver
 - Queda de confiança e de feedback na liderança (Pluxee 2026): o que o RH pode fazer pelo gestor
 - Assessment de liderança: quando vale a pena
-- Team building que gera mudança de comportamento
 - Como dar feedback negativo sem destruir a relação
 - Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
@@ -51,3 +50,4 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Carreira em Y: trilha técnica para quem não quer (ou não deve) virar gestor (sequência do post de 08/12 à tarde) · pilar Desenvolvimento
 - Feedback para o candidato interno que não foi promovido: roteiro da conversa e plano (Keller e Dlugos, Cornell 2021) · pilar Liderança ou Desenvolvimento
 - Como perguntar ao liderado de que forma ele quer receber reconhecimento e feedback (Gallup 2024: só 12% foram perguntados) · pilar Clima e engajamento
+- Clarificação de papéis no time: matriz de responsabilidades simples para equipes pequenas (Gallup 2025: 46% sabem claramente o que se espera deles) · pilar Times e vendas ou Liderança

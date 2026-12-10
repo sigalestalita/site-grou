@@ -3,7 +3,7 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Obrigatório x desejável na vaga: como cortar requisitos que afastam bons candidatos (sequência do post de 08/12) · pilar Recrutamento e seleção
+- Linguagem do anúncio de vaga: palavras que afastam candidatos (Gaucher, Friesen e Kay, 2011) e como revisar o texto (sequência do post de 10/12) · pilar Recrutamento e seleção
 
 ## Banco de ideias
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -51,3 +51,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Feedback para o candidato interno que não foi promovido: roteiro da conversa e plano (Keller e Dlugos, Cornell 2021) · pilar Liderança ou Desenvolvimento
 - Como perguntar ao liderado de que forma ele quer receber reconhecimento e feedback (Gallup 2024: só 12% foram perguntados) · pilar Clima e engajamento
 - Clarificação de papéis no time: matriz de responsabilidades simples para equipes pequenas (Gallup 2025: 46% sabem claramente o que se espera deles) · pilar Times e vendas ou Liderança
+- Triagem de currículos alinhada aos requisitos obrigatórios: como evitar que o filtro volte a pedir o que o anúncio tirou (HBS e Burning Glass 2024) · pilar Recrutamento e seleção
+- Vaga para quem tem pouca experiência: como selecionar por potencial e o que a CLT permite exigir (art. 442-A) · pilar Recrutamento e seleção ou Desenvolvimento

@@ -32,7 +32,7 @@
   <url><loc>https://grougp.com.br/consulting/pdi-individual/</loc><priority>0.7</priority></url>
   <url><loc>https://grougp.com.br/tecnologias/pesquisa-de-clima/</loc><priority>0.7</priority></url>
   <!-- blog:inicio -->
-  <url><loc>https://grougp.com.br/blog/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://grougp.com.br/blog/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://grougp.com.br/blog/categoria/analise-comportamental/</loc><priority>0.5</priority></url>
   <url><loc>https://grougp.com.br/blog/categoria/clima-e-engajamento/</loc><priority>0.5</priority></url>
   <url><loc>https://grougp.com.br/blog/categoria/desenvolvimento/</loc><priority>0.5</priority></url>
@@ -41,6 +41,7 @@
   <url><loc>https://grougp.com.br/blog/categoria/people-analytics/</loc><priority>0.5</priority></url>
   <url><loc>https://grougp.com.br/blog/categoria/recrutamento-e-selecao/</loc><priority>0.5</priority></url>
   <url><loc>https://grougp.com.br/blog/categoria/times-e-vendas/</loc><priority>0.5</priority></url>
+  <url><loc>https://grougp.com.br/blog/requisitos-obrigatorios-e-desejaveis/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://grougp.com.br/blog/team-building/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://grougp.com.br/blog/lideranca-situacional-na-pratica/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://grougp.com.br/blog/promocao-para-cargo-de-lideranca/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>

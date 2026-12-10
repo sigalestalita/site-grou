@@ -25,7 +25,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
 - Gestor sobrecarregado de operação: como o RH ajuda a redesenhar a agenda da média liderança (Crescimentum 2026: 76% com desvio de função) · pilar Liderança ou Desenvolvimento
 - IA e liderança: o que o gestor deixa de ensinar quando faz tudo sozinho com a ferramenta (Afferolab e Tera 2026) · pilar Liderança
-- Taxa de participação na pesquisa de clima: o que derruba a adesão e como recuperar (Gallup 2024: só 8% concordam totalmente que a empresa age sobre as pesquisas) · pilar Clima e engajamento
 - Como comunicar o resultado da pesquisa de clima para a empresa toda: o que mostrar, o que não mostrar e em que ordem · pilar Clima e engajamento
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
 - Entrevista de desligamento: como coletar e usar os motivos de saída para ajustar a seleção · pilar Recrutamento e seleção
@@ -53,3 +52,4 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Clarificação de papéis no time: matriz de responsabilidades simples para equipes pequenas (Gallup 2025: 46% sabem claramente o que se espera deles) · pilar Times e vendas ou Liderança
 - Triagem de currículos alinhada aos requisitos obrigatórios: como evitar que o filtro volte a pedir o que o anúncio tirou (HBS e Burning Glass 2024) · pilar Recrutamento e seleção
 - Vaga para quem tem pouca experiência: como selecionar por potencial e o que a CLT permite exigir (art. 442-A) · pilar Recrutamento e seleção ou Desenvolvimento
+- Comentários abertos da pesquisa de clima: como ler e agrupar sem expor ninguém (Viva Glint: respondentes desfavoráveis comentam mais) · pilar Clima e engajamento

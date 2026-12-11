@@ -3,10 +3,9 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Linguagem do anúncio de vaga: palavras que afastam candidatos (Gaucher, Friesen e Kay, 2011) e como revisar o texto (sequência do post de 10/12) · pilar Recrutamento e seleção
+- Feedback por escrito depois da conversa: o que registrar, como mandar e o que nunca escrever (sequência do post de 11/12 de manhã) · pilar Desenvolvimento
 
 ## Banco de ideias
-- Feedback por escrito depois da conversa: o que registrar, como mandar e o que nunca escrever (sequência do post de 11/12) · pilar Liderança ou Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma
@@ -54,3 +53,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Triagem de currículos alinhada aos requisitos obrigatórios: como evitar que o filtro volte a pedir o que o anúncio tirou (HBS e Burning Glass 2024) · pilar Recrutamento e seleção
 - Vaga para quem tem pouca experiência: como selecionar por potencial e o que a CLT permite exigir (art. 442-A) · pilar Recrutamento e seleção ou Desenvolvimento
 - Comentários abertos da pesquisa de clima: como ler e agrupar sem expor ninguém (Viva Glint: respondentes desfavoráveis comentam mais) · pilar Clima e engajamento
+- Faixa salarial no anúncio de vaga: prós, contras e como decidir (exige estudo primário aberto; não há regra brasileira que obrigue) · pilar Recrutamento e seleção
+- Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção

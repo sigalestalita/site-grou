@@ -6,6 +6,8 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Linguagem do anúncio de vaga: palavras que afastam candidatos (Gaucher, Friesen e Kay, 2011) e como revisar o texto (sequência do post de 10/12) · pilar Recrutamento e seleção
 
 ## Banco de ideias
+- Feedback por escrito depois da conversa: o que registrar, como mandar e o que nunca escrever (sequência do post de 11/12) · pilar Liderança ou Desenvolvimento
+- Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma
 - Como reduzir turnover nos primeiros 90 dias
@@ -14,7 +16,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Resiliência no trabalho: como medir e desenvolver
 - Queda de confiança e de feedback na liderança (Pluxee 2026): o que o RH pode fazer pelo gestor
 - Assessment de liderança: quando vale a pena
-- Como dar feedback negativo sem destruir a relação
 - Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
 - Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas

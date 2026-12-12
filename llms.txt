@@ -61,6 +61,7 @@ Artigos práticos para RH e líderes sobre liderança, análise comportamental, 
 
 ### Desenvolvimento
 
+- [Registro de feedback: o que escrever depois da conversa (com modelo)](https://grougp.com.br/blog/registro-de-feedback/): Registro de feedback sem burocracia: o que anotar depois da conversa, modelo de e-mail em 5 blocos, palavras a evitar e quem pode ver o registro.
 - [Promoção para cargo de liderança: como decidir e comunicar](https://grougp.com.br/blog/promocao-para-cargo-de-lideranca/): Promoção para cargo de liderança: matriz de decisão com pesos, comitê, teste antes de promover e roteiro para comunicar ao escolhido, a quem ficou e ao time.
 - [Calibração de avaliação de desempenho: como conduzir a reunião](https://grougp.com.br/blog/calibracao-de-avaliacao-de-desempenho/): Calibração de avaliação de desempenho: o que a pesquisa mostra, como preparar os gestores, pauta com tempos, perguntas do facilitador e regras para mudar uma nota.
 - [Como aplicar feedback 360 sem virar caça às bruxas](https://grougp.com.br/blog/como-aplicar-feedback-360/): Como aplicar feedback 360 com segurança: seis decisões antes do questionário, regras de anonimato, roteiro de devolutiva e o que esperar de resultado.

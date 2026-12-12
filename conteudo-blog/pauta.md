@@ -3,9 +3,10 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Feedback por escrito depois da conversa: o que registrar, como mandar e o que nunca escrever (sequência do post de 11/12 de manhã) · pilar Desenvolvimento
+- Diário de desempenho do gestor: como anotar fatos ao longo do semestre para não avaliar só o último mês (sequência do post de 12/12 de manhã) · pilar Desenvolvimento
 
 ## Banco de ideias
+- Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Perguntas situacionais x comportamentais: quando usar cada uma

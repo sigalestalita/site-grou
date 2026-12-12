@@ -32,7 +32,7 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
-- Manual de uso pessoal ("como eu trabalho melhor"): uma página por pessoa para acelerar a integração no time, com apoio do perfil comportamental · pilar Análise comportamental ou Times e vendas
+- Manual de uso pessoal ("como eu trabalho melhor", também "como trabalhar comigo"; modelos da Atlassian, ClickUp e Miro): uma página por pessoa para acelerar a integração no time, com apoio do perfil comportamental · pilar Análise comportamental ou Times e vendas
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
 - Reuniões de equipe: auditoria das reuniões recorrentes e o que passar para comunicação assíncrona · pilar Liderança ou Times e vendas
 - Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
@@ -50,9 +50,9 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Carreira em Y: trilha técnica para quem não quer (ou não deve) virar gestor (sequência do post de 08/12 à tarde) · pilar Desenvolvimento
 - Feedback para o candidato interno que não foi promovido: roteiro da conversa e plano (Keller e Dlugos, Cornell 2021) · pilar Liderança ou Desenvolvimento
 - Como perguntar ao liderado de que forma ele quer receber reconhecimento e feedback (Gallup 2024: só 12% foram perguntados) · pilar Clima e engajamento
-- Clarificação de papéis no time: matriz de responsabilidades simples para equipes pequenas (Gallup 2025: 46% sabem claramente o que se espera deles) · pilar Times e vendas ou Liderança
 - Triagem de currículos alinhada aos requisitos obrigatórios: como evitar que o filtro volte a pedir o que o anúncio tirou (HBS e Burning Glass 2024) · pilar Recrutamento e seleção
 - Vaga para quem tem pouca experiência: como selecionar por potencial e o que a CLT permite exigir (art. 442-A) · pilar Recrutamento e seleção ou Desenvolvimento
 - Comentários abertos da pesquisa de clima: como ler e agrupar sem expor ninguém (Viva Glint: respondentes desfavoráveis comentam mais) · pilar Clima e engajamento
 - Faixa salarial no anúncio de vaga: prós, contras e como decidir (exige estudo primário aberto; não há regra brasileira que obrigue) · pilar Recrutamento e seleção
 - Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção
+- Passagem de bastão quando alguém troca de função: como transferir responsabilidades sem perder tarefas (sequência do post de 12/12 à tarde sobre matriz RACI) · pilar Times e vendas ou Liderança

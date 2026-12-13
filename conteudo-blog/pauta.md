@@ -32,7 +32,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
-- Manual de uso pessoal ("como eu trabalho melhor", também "como trabalhar comigo"; modelos da Atlassian, ClickUp e Miro): uma página por pessoa para acelerar a integração no time, com apoio do perfil comportamental · pilar Análise comportamental ou Times e vendas
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
 - Reuniões de equipe: auditoria das reuniões recorrentes e o que passar para comunicação assíncrona · pilar Liderança ou Times e vendas
 - Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
@@ -56,3 +55,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Faixa salarial no anúncio de vaga: prós, contras e como decidir (exige estudo primário aberto; não há regra brasileira que obrigue) · pilar Recrutamento e seleção
 - Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção
 - Passagem de bastão quando alguém troca de função: como transferir responsabilidades sem perder tarefas (sequência do post de 12/12 à tarde sobre matriz RACI) · pilar Times e vendas ou Liderança
+- Treinamento de leitura de perfis para times de projeto: o que a experiência da Harvard Business School (FIELD, 45 de 158 equipes com problema em 2024, uma em 2025) ensina para turmas de líderes · pilar Times e vendas ou Análise comportamental
+- Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana (sequência do post de 13/12 de manhã) · pilar Liderança

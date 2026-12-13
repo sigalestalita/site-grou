@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager (o arquivo do GTM carrega depois da página pronta: /assets/js/rastreio.js) -->
+<script>window.dataLayer=window.dataLayer||[];dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});</script>
+<script src="/assets/js/rastreio.js?v=673eb229" defer></script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viés de recência na avaliação de desempenho: como evitar | Grou</title>
+<meta name="description" content="Viés de recência na avaliação de desempenho: por que o último mês pesa demais, modelo de diário do gestor em 5 campos e o teste para fazer antes da nota.">
+<link rel="canonical" href="https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grou">
+<meta property="og:title" content="Viés de recência na avaliação de desempenho: como evitar | Grou">
+<meta property="og:description" content="Viés de recência na avaliação de desempenho: por que o último mês pesa demais, modelo de diário do gestor em 5 campos e o teste para fazer antes da nota.">
+<meta property="og:url" content="https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:title" content="Consulting · Workshops, treinamentos e capacitações | Grou">
+<meta name="twitter:description" content="Dezessete serviços em três frentes: programas e formações, aplicações em grupo e aplicações individuais com o PDA, da devolutiva de 1 hora à formação de 8 meses.">
+<meta name="theme-color" content="#07033a">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icone-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icone-180.png">
+<!-- Fontes Poppins e Montserrat servidas pelo próprio site (antes vinham do Google Fonts e travavam a primeira pintura) -->
+<link rel="preload" href="/assets/fonts/poppins-200-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:200;font-display:swap;src:url(/assets/fonts/poppins-200-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:200;font-display:swap;src:url(/assets/fonts/poppins-200-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<link rel="stylesheet" href="/assets/css/grou.css?v=2ce579a4">
+<style id="hero-capa">
+/* hero no estilo das capas da Apresentação Comercial: foto à direita, degradê claro, chips e cartão de vidro */
+.hero-capa{position:relative;overflow:hidden;background:#fff;min-height:clamp(600px,48vw,760px);display:flex;align-items:center}
+.hero-capa .hero-grade{display:none}
+.hero-capa>.hero-interno{position:relative;z-index:1;width:100%}
+.capa-foto{position:absolute;inset:0;background:var(--foto) 70% center/cover no-repeat}
+.capa-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 30%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.08) 70%,rgba(255,255,255,0) 100%)}
+.hero-capa h1{font-weight:300}
+.hero-capa h1 b{font-weight:600}
+.capa-chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px;max-width:560px}
+.capa-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.92);border:1px solid var(--linha);font-size:13px;line-height:1.3;color:var(--tinta);box-shadow:0 8px 20px -14px rgba(7,3,58,.35)}
+.capa-chip svg{width:15px;height:15px;flex:none;color:var(--ciano-forte,#12a594)}
+.hero-capa .hero-visual{align-self:flex-start;margin-top:clamp(0px,4vw,60px)}
+.capa-card{width:min(300px,100%);margin-left:auto;padding:16px 18px 14px;border-radius:16px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);box-shadow:0 24px 50px -26px rgba(7,3,58,.45)}
+.capa-card small{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ciano-texto,#0f8778);margin-bottom:10px}
+.capa-linha{display:grid;grid-template-columns:1fr 34px;gap:2px 10px;align-items:center;font-size:12px;color:var(--tinta);padding:5px 0}
+.capa-linha span{grid-column:1/-1;display:flex;justify-content:space-between}
+.capa-linha span b{font-weight:600;font-variant-numeric:tabular-nums}
+.capa-linha i{grid-column:1/-1;display:block;height:5px;border-radius:5px;background:rgba(7,3,58,.08);overflow:hidden}
+.capa-linha i::before{content:"";display:block;height:100%;width:var(--w);border-radius:5px;background:linear-gradient(90deg,#1b3fd6,#6cd8cf)}
+.capa-linha.baixo i::before{background:linear-gradient(90deg,#7c6cf0,#a99df6)}
+.hero-capa .hero-visual.capa-baixo{align-self:flex-end;margin-top:0;margin-bottom:-8px}
+@media (max-width:900px){
+  .hero-capa{display:block;min-height:0;padding-top:0}
+  .capa-foto{bottom:auto;height:330px;background-position:72% 30%}
+  .capa-foto::after{background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,rgba(255,255,255,0) 45%,rgba(255,255,255,.85) 85%,#fff 100%)}
+  .hero-capa>.hero-interno{padding-top:250px}
+  .hero-capa .hero-visual{display:none}
+  .capa-chips{justify-content:center;margin-left:auto;margin-right:auto}
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[]}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js'); /* o arquivo do Pixel carrega depois da página pronta: /assets/js/rastreio.js */
+fbq('init', '570597033128492');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+
+<link rel="stylesheet" href="/blog/blog.css?v=2">
+<link rel="alternate" type="application/rss+xml" title="Blog da Grou" href="https://grougp.com.br/blog/feed.xml">
+<meta property="og:image" content="https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/capa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/capa.jpg">
+<meta property="article:published_time" content="2026-12-13"><meta property="article:modified_time" content="2026-12-13"><meta property="article:section" content="Desenvolvimento">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Viés de recência na avaliação de desempenho: como evitar","description":"Viés de recência na avaliação de desempenho: por que o último mês pesa demais, modelo de diário do gestor em 5 campos e o teste para fazer antes da nota.","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"pt-BR","mainEntityOfPage":"https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/","image":"https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/capa.jpg","keywords":"viés de recência na avaliação de desempenho, viés de recência, avaliação de desempenho, diário de desempenho, incidentes críticos, gestão de desempenho","articleSection":"Desenvolvimento","wordCount":1915,"author":{"@type":"Organization","name":"Equipe Grou","url":"https://grougp.com.br/"},"publisher":{"@type":"Organization","name":"Grou","logo":{"@type":"ImageObject","url":"https://grougp.com.br/assets/img/icone-180.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://grougp.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://grougp.com.br/blog/"},{"@type":"ListItem","position":3,"name":"Desenvolvimento","item":"https://grougp.com.br/blog/categoria/desenvolvimento/"},{"@type":"ListItem","position":4,"name":"Viés de recência na avaliação de desempenho: como evitar (com modelo de diário)","item":"https://grougp.com.br/blog/vies-de-recencia-na-avaliacao-de-desempenho/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é viés de recência na avaliação de desempenho?","acceptedAnswer":{"@type":"Answer","text":"É a tendência de o avaliador dar peso excessivo aos fatos mais recentes do período. Na prática, a nota do ano passa a refletir as últimas semanas: um acerto recente infla a avaliação e um erro recente a derruba, mesmo que o restante do ano tenha sido diferente."}},{"@type":"Question","name":"Qual a diferença entre viés de recência e efeito halo?","acceptedAnswer":{"@type":"Answer","text":"O viés de recência é sobre tempo: o que aconteceu por último pesa mais. O efeito halo é sobre generalização: uma característica marcante, boa ou ruim, contamina a avaliação de todas as outras. Os dois podem aparecer juntos, e o registro de fatos datados ajuda contra ambos."}},{"@type":"Question","name":"Com que frequência o gestor deve anotar no diário de desempenho?","acceptedAnswer":{"@type":"Answer","text":"O ideal é um horário fixo semanal, de 15 minutos para o time todo, mais uma revisão por trimestre. Uma frequência quinzenal também funciona se for mantida. O que não funciona é anotar só quando algo dá errado."}},{"@type":"Question","name":"O colaborador pode ver o que o gestor anotou?","acceptedAnswer":{"@type":"Answer","text":"Depende da política da empresa, mas vale escrever como se ele fosse ler. Um fato registrado deveria ter sido conversado com a pessoa. Se o gestor não se sentiria confortável mostrando a anotação, ela provavelmente contém julgamento e não fato."}},{"@type":"Question","name":"E se a empresa avalia uma vez por ano e não vai mudar isso?","acceptedAnswer":{"@type":"Answer","text":"O diário funciona dentro de qualquer ciclo. A avaliação continua anual, mas a nota deixa de depender da memória de dezembro e passa a se apoiar em registros dos doze meses."}}]}</script>
+</head>
+<body>
+<div class="veu" aria-hidden="true"></div>
+<a class="sr" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<div class="progresso" aria-hidden="true"></div>
+<header class="topo">
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="/" aria-label="Grou · página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"><title>Grou</title> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg></a>
+    <ul class="menu">
+      <li class="menu-item"><a class="menu-link" href="/">Início</a></li>
+      <li class="menu-item">
+        <button class="menu-link" type="button" aria-expanded="false" aria-haspopup="true">Consulting <i class="seta" aria-hidden="true"></i></button>
+        <div class="submenu submenu-cons" data-cons>
+          <ul class="sc-cats"><li><button class="sc-cat ativo" type="button" data-cat="0" aria-controls="sc-p0" aria-expanded="true"><span class="sc-rot">Programas e formações</span><i class="sc-chev" aria-hidden="true"></i></button></li><li><button class="sc-cat" type="button" data-cat="1" aria-controls="sc-p1" aria-expanded="false"><span class="sc-rot">Aplicações em grupo</span><i class="sc-chev" aria-hidden="true"></i></button></li><li><button class="sc-cat" type="button" data-cat="2" aria-controls="sc-p2" aria-expanded="false"><span class="sc-rot">Aplicações individuais</span><i class="sc-chev" aria-hidden="true"></i></button></li>
+            <li class="divisor" aria-hidden="true"></li>
+            <li><a class="sc-todos" href="/consulting/">Ver os 17 serviços</a></li>
+          </ul>
+          <div class="sc-paineis"><ul class="sc-painel ativo" id="sc-p0" data-cat="0"><li><a href="/consulting/master-lider/">Master Líder<small>8 meses · 16 módulos</small></a></li><li><a href="/consulting/lider-360/">Líder 360°<small>8 semanas · 5 módulos</small></a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças<small>6h · 3 encontros</small></a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA<small>9h aberta · 12h in company</small></a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes<small>8h</small></a></li><li><a href="/consulting/sensibilizacao-pda/">Sensibilização de Lideranças com Foco no PDA<small>1h45</small></a></li></ul><ul class="sc-painel" id="sc-p1" data-cat="1"><li><a href="/consulting/team-building/">Team Building com o PDA<small>3h a 6h</small></a></li><li><a href="/consulting/entrevista-competencias/">Entrevista por Competências com o PDA<small>3h</small></a></li><li><a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas<small>5h</small></a></li><li><a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA<small>4h</small></a></li><li><a href="/consulting/devolutiva-pda/">Devolutiva em Grupo com o PDA<small>2h</small></a></li><li><a href="/consulting/comunicacao-comportamento/">Comunicação e Comportamento<small>3h</small></a></li></ul><ul class="sc-painel" id="sc-p2" data-cat="2"><li><a href="/consulting/assessment-40/">Assessment 5.0<small>PDA, Dilemas e Resiliência</small></a></li><li><a href="/consulting/mentoria-comportamental/">Mentoria Comportamental<small>Com o gestor</small></a></li><li><a href="/consulting/devolutiva-individual/">Devolutiva Individual<small>1h</small></a></li><li><a href="/consulting/pdi-individual/">PDI para Desenvolvimento Individual<small>4 sessões online</small></a></li><li><a href="/coaching/">Self Guru<small>Coaching</small></a></li></ul></div>
+        </div>
+      </li>
+      <li class="menu-item">
+        <button class="menu-link" type="button" aria-expanded="false" aria-haspopup="true">Tecnologias <i class="seta" aria-hidden="true"></i></button>
+        <ul class="submenu"><li><a href="/tecnologias/pda-assessment/">PDA Assessment<small>Perfil comportamental em 10 minutos</small></a></li><li><a href="/tecnologias/questionario-de-resiliencia/">Questionário de Resiliência<small>Oito componentes da alta performance</small></a></li><li><a href="/tecnologias/dilemas-de-gestao/">Dilemas de Gestão<small>Julgamento e decisão de liderança</small></a></li><li><a href="/tecnologias/pesquisa-de-clima/">Pesquisa de Clima Organizacional<small>Score de clima e eNPS</small></a></li>
+          <li class="divisor" aria-hidden="true"></li>
+          <li><a href="/tecnologias/">Ver todas as tecnologias<small>O hub de análise comportamental</small></a></li>
+        </ul>
+      </li>
+      <li class="menu-item"><a class="menu-link" href="/coaching/">Coaching</a></li>
+      <li class="menu-item"><a class="menu-link" href="/academy/">Academy</a></li>
+      <li class="menu-item"><a class="menu-link" href="/recrutamento-e-selecao/">R&amp;S</a></li><li class="menu-item"><a class="menu-link" href="/blog/" aria-current="page">Conteúdo</a></li>
+    </ul>
+    <div class="nav-acoes">
+      <a class="btn btn-solido" href="/contato/">Falar com a Grou</a>
+      <button class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="gaveta" id="gaveta">
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/">Início</a></div>
+  <div class="gaveta-grupo">
+    <button class="gaveta-titulo" type="button" aria-expanded="false">Consulting <span class="pm" aria-hidden="true">+</span></button>
+    <ul class="gaveta-sub"><li class="gav-fam">Programas e formações</li><li><a href="/consulting/master-lider/">Master Líder</a></li><li><a href="/consulting/lider-360/">Líder 360°</a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças</a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA</a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes</a></li><li><a href="/consulting/sensibilizacao-pda/">Sensibilização de Lideranças com Foco no PDA</a></li><li class="gav-fam">Aplicações em grupo</li><li><a href="/consulting/team-building/">Team Building com o PDA</a></li><li><a href="/consulting/entrevista-competencias/">Entrevista por Competências com o PDA</a></li><li><a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas</a></li><li><a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA</a></li><li><a href="/consulting/devolutiva-pda/">Devolutiva em Grupo com o PDA</a></li><li><a href="/consulting/comunicacao-comportamento/">Comunicação e Comportamento</a></li><li class="gav-fam">Aplicações individuais</li><li><a href="/consulting/assessment-40/">Assessment 5.0</a></li><li><a href="/consulting/mentoria-comportamental/">Mentoria Comportamental</a></li><li><a href="/consulting/devolutiva-individual/">Devolutiva Individual</a></li><li><a href="/consulting/pdi-individual/">PDI para Desenvolvimento Individual</a></li><li><a href="/coaching/">Self Guru</a></li><li><a href="/consulting/">Ver todos</a></li></ul>
+  </div>
+  <div class="gaveta-grupo">
+    <button class="gaveta-titulo" type="button" aria-expanded="false">Tecnologias <span class="pm" aria-hidden="true">+</span></button>
+    <ul class="gaveta-sub"><li><a href="/tecnologias/pda-assessment/">PDA Assessment</a></li><li><a href="/tecnologias/questionario-de-resiliencia/">Questionário de Resiliência</a></li><li><a href="/tecnologias/dilemas-de-gestao/">Dilemas de Gestão</a></li><li><a href="/tecnologias/pesquisa-de-clima/">Pesquisa de Clima Organizacional</a></li><li><a href="/tecnologias/">Ver todas</a></li></ul>
+  </div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/coaching/">Coaching</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/academy/">Grou Academy</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/recrutamento-e-selecao/">Recrutamento e Seleção</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/blog/">Conteúdo</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/contato/">Contato</a></div>
+  <div class="gaveta-ctas">
+    <a class="btn btn-primario" href="/contato/">Falar com a Grou <svg class="seta-btn" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11"/><path d="M9 3.5 13.5 8 9 12.5"/></svg></a>
+    <a class="btn btn-contorno" href="https://wa.me/5551991892049" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+  <div class="gaveta-contato">
+    <a href="tel:+555130623373">(51) 3062-3373</a><br>
+    <a href="mailto:atendimento@grougp.com.br">atendimento@grougp.com.br</a>
+  </div>
+</div>
+
+<main id="conteudo-principal" class="blog">
+
+<article class="bp">
+  <header class="bp-topo"><div class="bp-wrap">
+    <nav class="bp-migalhas" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/categoria/desenvolvimento/">Desenvolvimento</a></nav>
+    <a class="bp-cat" href="/blog/categoria/desenvolvimento/">Desenvolvimento</a>
+    <h1>Viés de recência na avaliação de desempenho: como evitar (com modelo de diário)</h1>
+    <p class="bp-lead">Viés de recência na avaliação de desempenho: por que o último mês pesa demais, modelo de diário do gestor em 5 campos e o teste para fazer antes da nota.</p>
+    <p class="bp-meta">Por Equipe Grou · <time datetime="2026-12-13">13 de dezembro de 2026</time> · 10 min de leitura</p>
+  </div></header>
+  <div class="bp-wrap"><img class="bp-capa" src="/blog/vies-de-recencia-na-avaliacao-de-desempenho/capa.jpg" alt="Viés de recência na avaliação de desempenho: como evitar (com modelo de diário)" width="1200" height="630"></div>
+  <div class="bp-wrap bp-grade">
+    <aside class="bp-sumario"><strong>Neste artigo</strong><ol><li><a href="#por-que-o-ultimo-mes-pesa-tanto">Por que o último mês pesa tanto</a></li><li><a href="#diario-de-desempenho-o-registro-que-corrige-o-vies">Diário de desempenho: o registro que corrige o viés</a></li><li><a href="#rotina-de-15-minutos-por-semana">Rotina de 15 minutos por semana</a></li><li><a href="#como-evitar-o-vies-de-recencia-na-avaliacao-de-desempenho-quando-o-ciclo-ja-acab">Como evitar o viés de recência na avaliação de desempenho quando o ciclo já acabou</a></li><li><a href="#o-papel-do-rh">O papel do RH</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li></ol></aside>
+    <div class="bp-corpo">
+<p>O <strong>viés de recência na avaliação de desempenho</strong> acontece quando o gestor dá à nota do ano o peso das últimas semanas: um bom projeto em novembro apaga um semestre fraco, e um erro em dezembro apaga dez meses de entrega. Ele não se resolve com &quot;atenção&quot; na hora de avaliar. Resolve-se antes, com um registro curto e regular de fatos ao longo do ciclo, e depois, com um teste simples antes de fechar a nota.</p>
+<p>Dezembro é o mês em que esse viés mais aparece, porque é quando a maioria dos gestores senta para avaliar o ano inteiro de uma vez. Este texto traz o que fazer nas duas pontas: um modelo de diário de desempenho que cabe em 15 minutos por semana e um roteiro para quem já está diante do formulário sem ter anotado nada.</p>
+<h2 id="por-que-o-ultimo-mes-pesa-tanto">Por que o último mês pesa tanto</h2>
+<p>A memória não guarda o ano em ordem e com o mesmo peso. O que aconteceu há pouco está mais fácil de lembrar, mais carregado de emoção e, muitas vezes, ainda tem consequências em andamento. O gestor que tenta lembrar março em dezembro acaba lembrando de uma impressão sobre março, e impressão é justamente o que a avaliação não deveria usar.</p>
+<p>O formato do processo agrava isso. Na edição mais recente da pesquisa Tendências de RH da Korn Ferry, 89% das empresas dizem ter um programa formal de gestão de desempenho, mas <strong>a avaliação anual ainda predomina, em 69% delas</strong>, e só 6% usam modelos de feedback contínuo. Para 43% das empresas, o resultado da avaliação está diretamente ligado a decisões de remuneração e promoção (<a href="https://www.abcdacomunicacao.com.br/estudo-da-korn-ferry-mostra-que-83-dos-gestores-compartilham-notas-de-desempenho-com-colaboradores-maioria-adota-pdi/" target="_blank" rel="noopener">Korn Ferry, via ABC da Comunicação</a>). Ou seja: uma nota que depende da memória de um mês costuma decidir aumento e promoção.</p>
+<p>A falta de conversa ao longo do ano piora o quadro. O Gallup relatou que quase metade dos empregados recebe feedback do gestor &quot;algumas vezes por ano ou menos&quot;, e só 14% concordam totalmente que a avaliação de desempenho os inspira a melhorar (<a href="https://www.gallup.com/workplace/249332/performance-management-breakthrough.aspx" target="_blank" rel="noopener">Gallup</a>). Se o gestor quase não conversou sobre desempenho durante o ano, também quase não registrou. Sobra a memória recente.</p>
+<h3 id="como-o-vies-aparece-na-pratica">Como o viés aparece na prática</h3>
+<ul><li><strong>A nota sobe por causa do fim do ano.</strong> A analista entregou o fechamento de novembro sem erro e com elogio da diretoria. Ninguém lembra que, de março a julho, três relatórios saíram com atraso.</li><li><strong>A nota cai por causa de um episódio.</strong> O vendedor bateu a meta em oito dos dez meses, mas perdeu um cliente grande em novembro. A avaliação vira uma conversa sobre o cliente perdido.</li><li><strong>O esforço do começo do ano some.</strong> Quem fez o trabalho pouco visível de estruturar um processo em fevereiro raramente recebe crédito por ele em dezembro.</li></ul>
+<h2 id="diario-de-desempenho-o-registro-que-corrige-o-vies">Diário de desempenho: o registro que corrige o viés</h2>
+<p>A ideia não é nova. Em 1954, o psicólogo John Flanagan descreveu a técnica dos incidentes críticos, um método para registrar &quot;comportamentos específicos, em vez de opiniões ou estimativas&quot; (<a href="https://psnet.ahrq.gov/issue/critical-incident-technique" target="_blank" rel="noopener">Flanagan, via AHRQ PSNet</a>). Aplicada à gestão de pessoas, ela vira um hábito do gestor: anotar, perto do momento em que acontecem, os fatos que mostram desempenho acima ou abaixo do esperado.</p>
+<p>O diário de desempenho é a versão prática dessa técnica. Não é um dossiê sobre a pessoa, nem uma lista de falhas para usar em dezembro. É um arquivo simples, um por liderado, com anotações curtas e datadas sobre entregas, comportamentos e combinados.</p>
+<h3 id="modelo-em-5-campos">Modelo em 5 campos</h3>
+<p>Cada anotação tem cinco campos. Escrita em dois ou três minutos, ela continua compreensível meses depois.</p>
+<div class="tabela-rolagem"><table><thead><tr><th>Campo</th><th>O que escrever</th><th>Exemplo</th></tr></thead><tbody><tr><td>Data</td><td>Quando aconteceu</td><td>14/03</td></tr><tr><td>Fato</td><td>O que a pessoa fez, sem adjetivo</td><td>Entregou o relatório de custos dois dias depois do prazo combinado</td></tr><tr><td>Impacto</td><td>O que o fato causou</td><td>A reunião com a diretoria foi remarcada</td></tr><tr><td>Meta ou competência</td><td>A que parte da avaliação o fato se liga</td><td>Meta 2: cumprir os prazos de reporte</td></tr><tr><td>Conversa</td><td>Se o assunto foi tratado com a pessoa e o que ficou combinado</td><td>Conversamos em 15/03; ela vai avisar com 48 horas se houver risco no prazo</td></tr></tbody></table></div>
+<p>O último campo é o que mais falta e o que mais protege. Um fato que aparece na avaliação de dezembro sem nunca ter sido conversado é uma surpresa, e surpresa na avaliação destrói a confiança mais rápido do que a nota baixa. Para as conversas mais delicadas, vale o registro completo, como está no post sobre <a href="/blog/registro-de-feedback/">registro de feedback</a>.</p>
+<h3 id="anotacao-vaga-x-anotacao-util">Anotação vaga x anotação útil</h3>
+<div class="tabela-rolagem"><table><thead><tr><th>Anotação vaga</th><th>Anotação útil</th></tr></thead><tbody><tr><td>&quot;Está mais proativa.&quot;</td><td>&quot;08/05: identificou o erro no cadastro de fornecedores antes do fechamento e propôs a correção sem ser pedida.&quot;</td></tr><tr><td>&quot;Problema de comunicação com o time.&quot;</td><td>&quot;22/06: não repassou ao time a mudança de escopo combinada com o cliente; duas pessoas refizeram parte do trabalho.&quot;</td></tr><tr><td>&quot;Ótimo trimestre.&quot;</td><td>&quot;30/09: fechou o trimestre com 112% da meta; três dos cinco maiores contratos vieram de indicação de clientes atuais.&quot;</td></tr><tr><td>&quot;Precisa melhorar a postura.&quot;</td><td>Não anote. Se não é possível descrever o comportamento, ainda não há o que registrar.</td></tr></tbody></table></div>
+<h2 id="rotina-de-15-minutos-por-semana">Rotina de 15 minutos por semana</h2>
+<p>Diário que depende de inspiração não dura. O que funciona é encaixar o registro numa rotina que o gestor já tem.</p>
+<ol><li><strong>Escolha um horário fixo.</strong> Sexta à tarde, 15 minutos, bloqueados na agenda. O gestor percorre a lista de liderados e se pergunta: &quot;o que essa pessoa fez esta semana que eu gostaria de lembrar em dezembro?&quot;</li><li><strong>Anote o bom e o ruim.</strong> Se o diário só tem problemas, ele vira um processo disciplinar disfarçado. Se só tem elogios, não ajuda a desenvolver. Uma boa regra é revisar, a cada mês, se há pelo menos uma anotação positiva por pessoa.</li><li><strong>Use a reunião individual como gatilho.</strong> Os cinco minutos finais da <a href="/blog/reuniao-one-on-one/">reunião one on one</a> são um bom momento para anotar o que foi combinado.</li><li><strong>Não deixe semanas vazias por meses seguidos.</strong> Se uma pessoa não aparece no diário há dois meses, o problema é do registro, não dela. É sinal de que o gestor está olhando pouco para aquele trabalho.</li><li><strong>Revise por trimestre.</strong> Leia as anotações do trimestre e escreva duas ou três linhas de síntese. Em dezembro, o gestor lê quatro sínteses, não 50 anotações soltas.</li></ol>
+<p>Uma frequência menor que semanal também funciona, desde que seja fixa. O dado do Gallup e da Workhuman ajuda a calibrar a expectativa: só 27% dos empregados dizem querer feedback do gestor ao menos uma vez por semana (<a href="https://www.gallup.com/workplace/651812/organizations-redefine-feedback-including-recognition.aspx" target="_blank" rel="noopener">Gallup e Workhuman</a>). Ou seja, o registro pode ser semanal sem que a conversa precise ser.</p>
+<h3 id="o-que-nao-entra-no-diario">O que não entra no diário</h3>
+<ul><li>Julgamentos sobre personalidade (&quot;é preguiçoso&quot;, &quot;é difícil&quot;).</li><li>Informações de saúde, vida familiar ou qualquer dado sensível que a pessoa tenha contado em confiança.</li><li>Comentários de terceiros que o gestor não verificou.</li><li>Comparações entre liderados pelo nome.</li></ul>
+<p>O diário deve ser escrito como se a pessoa fosse ler. Em muitas empresas, ela pode pedir para ler, e é melhor que possa.</p>
+<h2 id="como-evitar-o-vies-de-recencia-na-avaliacao-de-desempenho-quando-o-ciclo-ja-acab">Como evitar o viés de recência na avaliação de desempenho quando o ciclo já acabou</h2>
+<p>Se é dezembro e o diário não existe, ainda dá para reduzir o estrago. O caminho é reconstruir o ano a partir de registros que já estão em algum lugar, antes de abrir o formulário.</p>
+<ol><li><strong>Divida o ano em trimestres numa folha.</strong> Antes de pensar em nota, escreva as principais entregas e episódios de cada trimestre. Trimestre vazio é sinal de memória fraca, não de desempenho fraco.</li><li><strong>Procure os rastros.</strong> Atas de reunião, e-mails de entrega, relatórios de meta, o sistema de chamados, as mensagens de elogio de clientes ou de outras áreas. A maior parte do ano está documentada em algum lugar.</li><li><strong>Peça a autoavaliação antes de escrever a sua.</strong> O colaborador lembra coisas que o gestor não viu. Peça fatos e datas, não adjetivos.</li><li><strong>Faça o teste dos 12 meses.</strong> Com o rascunho pronto, pergunte: &quot;se os últimos dois meses tivessem sido diferentes, a nota seria a mesma?&quot; Se a resposta for não, a nota está medindo o fim do ano.</li><li><strong>Leve a nota para a calibração com os fatos ao lado.</strong> Na <a href="/blog/calibracao-de-avaliacao-de-desempenho/">calibração de avaliação de desempenho</a>, outros gestores conseguem questionar uma nota sustentada por um único episódio recente. A Korn Ferry aponta que 75% das empresas já fazem calibração de resultados.</li></ol>
+<p>E, para o próximo ciclo, comece o diário em janeiro. É o único jeito de não repetir este exercício.</p>
+<h2 id="o-papel-do-rh">O papel do RH</h2>
+<p>O gestor sozinho dificilmente mantém o hábito. O RH tem quatro alavancas:</p>
+<ul><li><strong>Dar o modelo pronto.</strong> Um arquivo padrão com os cinco campos, ou um espaço de anotações no próprio sistema de desempenho, tira a desculpa de &quot;não sei o que anotar&quot;.</li><li><strong>Lembrar no meio do ciclo.</strong> Um aviso trimestral pedindo a síntese do trimestre custa pouco e mantém o registro vivo.</li><li><strong>Treinar com casos.</strong> Mostrar anotações vagas e reescrevê-las em grupo é mais eficaz do que explicar o que é viés. Em programas de liderança como o <a href="/consulting/master-lider/">Master Líder</a>, esse tipo de exercício entra junto com feedback e conversas difíceis.</li><li><strong>Somar outras visões.</strong> O viés de recência é de quem avalia sozinho. Um <a href="/tecnologias/feedback-360/">Feedback 360</a> traz a percepção de pares e clientes internos e dilui o peso da memória de uma só pessoa.</li></ul>
+<p>Depois da avaliação, os fatos do diário também são a base mais honesta para o plano de desenvolvimento. É deles que saem metas concretas para o <a href="/blog/como-montar-um-pdi/">PDI</a>, em vez de &quot;melhorar a comunicação&quot;. Em processos que usam o perfil comportamental, o <a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA</a> ajuda a ligar esses fatos ao jeito de cada pessoa trabalhar.</p>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="o-que-e-vies-de-recencia-na-avaliacao-de-desempenho">O que é viés de recência na avaliação de desempenho?</h3>
+<p>É a tendência de o avaliador dar peso excessivo aos fatos mais recentes do período. Na prática, a nota do ano passa a refletir as últimas semanas: um acerto recente infla a avaliação e um erro recente a derruba, mesmo que o restante do ano tenha sido diferente.</p>
+<h3 id="qual-a-diferenca-entre-vies-de-recencia-e-efeito-halo">Qual a diferença entre viés de recência e efeito halo?</h3>
+<p>O viés de recência é sobre tempo: o que aconteceu por último pesa mais. O efeito halo é sobre generalização: uma característica marcante, boa ou ruim, contamina a avaliação de todas as outras. Os dois podem aparecer juntos, e o registro de fatos datados ajuda contra ambos.</p>
+<h3 id="com-que-frequencia-o-gestor-deve-anotar-no-diario-de-desempenho">Com que frequência o gestor deve anotar no diário de desempenho?</h3>
+<p>O ideal é um horário fixo semanal, de 15 minutos para o time todo, mais uma revisão por trimestre. Uma frequência quinzenal também funciona se for mantida. O que não funciona é anotar só quando algo dá errado.</p>
+<h3 id="o-colaborador-pode-ver-o-que-o-gestor-anotou">O colaborador pode ver o que o gestor anotou?</h3>
+<p>Depende da política da empresa, mas vale escrever como se ele fosse ler. Um fato registrado deveria ter sido conversado com a pessoa. Se o gestor não se sentiria confortável mostrando a anotação, ela provavelmente contém julgamento e não fato.</p>
+<h3 id="e-se-a-empresa-avalia-uma-vez-por-ano-e-nao-vai-mudar-isso">E se a empresa avalia uma vez por ano e não vai mudar isso?</h3>
+<p>O diário funciona dentro de qualquer ciclo. A avaliação continua anual, mas a nota deixa de depender da memória de dezembro e passa a se apoiar em registros dos doze meses.</p>
+      <section class="bp-fontes"><h2>Fontes e referências</h2><ol><li><a href="https://www.abcdacomunicacao.com.br/estudo-da-korn-ferry-mostra-que-83-dos-gestores-compartilham-notas-de-desempenho-com-colaboradores-maioria-adota-pdi/" target="_blank" rel="noopener">Korn Ferry, Tendências de RH (via ABC da Comunicação, 2026)</a></li><li><a href="https://www.gallup.com/workplace/249332/performance-management-breakthrough.aspx" target="_blank" rel="noopener">Gallup, More Harm Than Good: The Truth About Performance Reviews (2019)</a></li><li><a href="https://www.gallup.com/workplace/651812/organizations-redefine-feedback-including-recognition.aspx" target="_blank" rel="noopener">Gallup e Workhuman, Organizations Can Redefine Feedback by Including Recognition (2024)</a></li><li><a href="https://psnet.ahrq.gov/issue/critical-incident-technique" target="_blank" rel="noopener">Flanagan, The Critical Incident Technique (Psychological Bulletin, 1954), via AHRQ PSNet</a></li></ol></section>
+      <aside class="bp-cta">
+        <strong>Quer aplicar isso no seu time?</strong>
+        <p>A Grou combina análise comportamental, programas de liderança e diagnóstico de clima para transformar dado em decisão sobre pessoas.</p>
+        <a class="bp-botao" href="/contato/">Falar com um especialista</a>
+      </aside>
+    </div>
+  </div>
+  <section class="bp-wrap bp-relacionados"><h2>Continue lendo</h2><div class="bp-lista"><a class="bp-cartao" href="/blog/calibracao-de-avaliacao-de-desempenho/">
+  <img src="/blog/calibracao-de-avaliacao-de-desempenho/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Desenvolvimento</span>
+  <h3>Calibração de avaliação de desempenho: como conduzir a reunião</h3>
+  <p>Calibração de avaliação de desempenho: o que a pesquisa mostra, como preparar os gestores, pauta com tempos, perguntas do facilitador e regras para mudar uma nota.</p>
+  <span class="bp-meta">4 de dezembro de 2026 · 10 min de leitura</span>
+</a><a class="bp-cartao" href="/blog/registro-de-feedback/">
+  <img src="/blog/registro-de-feedback/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Desenvolvimento</span>
+  <h3>Registro de feedback: o que escrever depois da conversa (com modelo)</h3>
+  <p>Registro de feedback sem burocracia: o que anotar depois da conversa, modelo de e-mail em 5 blocos, palavras a evitar e quem pode ver o registro.</p>
+  <span class="bp-meta">12 de dezembro de 2026 · 10 min de leitura</span>
+</a><a class="bp-cartao" href="/blog/promocao-para-cargo-de-lideranca/">
+  <img src="/blog/promocao-para-cargo-de-lideranca/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Desenvolvimento</span>
+  <h3>Promoção para cargo de liderança: como decidir e comunicar</h3>
+  <p>Promoção para cargo de liderança: matriz de decisão com pesos, comitê, teste antes de promover e roteiro para comunicar ao escolhido, a quem ficou e ao time.</p>
+  <span class="bp-meta">8 de dezembro de 2026 · 10 min de leitura</span>
+</a></div></section>
+</article>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-interno">
+    <div class="rodape-cta" data-reveal="up">
+      <h3>Toda grande decisão sobre pessoas <b>começa com o dado certo</b>.</h3>
+      <p class="lead" style="margin:0 auto 26px;color:rgba(255,255,255,.62)">Fale com um especialista da Grou e veja a gestão comportamental aplicada ao seu contexto.</p>
+      <div class="pilha centro">
+        <a class="btn btn-primario" href="/contato/">Solicitar demonstração <svg class="seta-btn" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11"/><path d="M9 3.5 13.5 8 9 12.5"/></svg></a>
+        <a class="btn btn-vidro" href="https://wa.me/5551991892049" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="rodape-topo">
+      <div class="rodape-sobre">
+        <a class="marca" href="/" aria-label="Grou · página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"><title>Grou</title> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg></a>
+        <p>Um ecossistema de soluções para gestão de pessoas. Representante exclusiva do PDA International no Brasil.</p>
+        <div class="rodape-sociais">
+          <a href="https://www.instagram.com/grou_gp/" target="_blank" rel="noopener" aria-label="Instagram da Grou"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.linkedin.com/company/grou-gp/" target="_blank" rel="noopener" aria-label="LinkedIn da Grou"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9.5 9h3.8v1.7h.05c.53-1 1.83-2.05 3.76-2.05 4.02 0 4.76 2.6 4.76 5.98V21h-4v-5.5c0-1.3-.02-3-1.85-3-1.86 0-2.14 1.44-2.14 2.9V21h-4z"/></svg></a>
+          <a href="https://www.facebook.com/grougp" target="_blank" rel="noopener" aria-label="Facebook da Grou"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.54-1.5h1.65V3.63c-.29-.04-1.27-.13-2.4-.13-2.38 0-4 1.45-4 4.11V9.9H7.5V13h2.79v8z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Consulting</h4>
+        <ul><li><a href="/consulting/master-lider/">Master Líder</a></li><li><a href="/consulting/lider-360/">Líder 360°</a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças</a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA</a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes</a></li><li><a href="/consulting/">Ver os 17 serviços</a></li></ul>
+      </div>
+      <div class="rodape-col">
+        <h4>Ecossistema</h4>
+        <ul><li><a href="/consulting/">Consulting</a></li><li><a href="/tecnologias/">Tecnologias de Assessment</a></li><li><a href="/coaching/">Coaching</a></li><li><a href="/academy/">Grou Academy</a></li><li><a href="/recrutamento-e-selecao/">Recrutamento e Seleção</a></li><li><a href="/blog/">Blog</a></li></ul>
+      </div>
+      <div class="rodape-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="tel:+555130623373">(51) 3062-3373</a></li>
+          <li><a href="https://wa.me/5551991892049" target="_blank" rel="noopener">(51) 99189-2049</a></li>
+          <li><a href="mailto:atendimento@grougp.com.br">atendimento@grougp.com.br</a></li>
+          <li style="color:rgba(255,255,255,.5);font-size:13px;line-height:1.7;margin-top:14px">Av. Sen. Tarso Dutra, 565 &middot; Sala 304<br>Petrópolis &middot; Porto Alegre/RS &middot; 90690-140</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <span>&copy; <span data-ano>2026</span> Grou Gestão de Pessoas. Todos os direitos reservados.</span>
+      <span style="display:flex;gap:22px;flex-wrap:wrap">
+        <a href="https://conteudo.grougp.com.br/politica-de-privacidade-grou" target="_blank" rel="noopener">Política de privacidade</a>
+        <a href="#cookies" data-cookies>Preferências de cookies</a>
+        <a href="/academy/">Grou Academy</a>
+        <a href="https://selfguru.com.br/" target="_blank" rel="noopener">Self Guru</a>
+      </span>
+    </div>
+    <p class="rodape-empresa">Grou Inovação para Gestão de Pessoas Ltda. &middot; CNPJ 06.934.208/0001-64 &middot; Av. Senador Tarso Dutra, 565, Sala 304, Petrópolis, Porto Alegre/RS, <span>CEP 90690-140</span> &middot; <a href="mailto:contato@grougp.com.br">contato@grougp.com.br</a> &middot; <a href="https://wa.me/5551926344839" target="_blank" rel="noopener">WhatsApp (51) 92634-4839</a></p>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5551991892049" target="_blank" rel="noopener" aria-label="Falar com a Grou no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2.4c-5.3 0-9.6 4.3-9.6 9.6 0 1.7.44 3.34 1.29 4.79L2.4 21.6l4.95-1.3a9.56 9.56 0 0 0 4.69 1.2c5.3 0 9.6-4.3 9.6-9.6s-4.3-9.5-9.6-9.5zm0 17.56c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.03.79.81-2.95-.2-.31a7.95 7.95 0 1 1 6.97 3.81z"/></svg>
+</a>
+
+<script src="/assets/js/grou.js?v=ae3e13b3" defer></script>
+<script src="/assets/js/google-eventos.js?v=1"></script>
+<script src="/assets/js/meta-eventos.js?v=1"></script>
+</body>
+</html>

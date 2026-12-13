@@ -3,9 +3,11 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Diário de desempenho do gestor: como anotar fatos ao longo do semestre para não avaliar só o último mês (sequência do post de 12/12 de manhã) · pilar Desenvolvimento
+- Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana · pilar Liderança
 
 ## Banco de ideias
+- Autoavaliação de desempenho: como orientar o colaborador a escrever com fatos (sequência do post de 13/12 à tarde) · pilar Desenvolvimento
+- Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -56,4 +58,3 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção
 - Passagem de bastão quando alguém troca de função: como transferir responsabilidades sem perder tarefas (sequência do post de 12/12 à tarde sobre matriz RACI) · pilar Times e vendas ou Liderança
 - Treinamento de leitura de perfis para times de projeto: o que a experiência da Harvard Business School (FIELD, 45 de 158 equipes com problema em 2024, uma em 2025) ensina para turmas de líderes · pilar Times e vendas ou Análise comportamental
-- Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana (sequência do post de 13/12 de manhã) · pilar Liderança

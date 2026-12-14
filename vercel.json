@@ -90,6 +90,10 @@
   ],
   "rewrites": [
     {
+      "source": "/api/meta-lead/",
+      "destination": "/api/lead?meta=1"
+    },
+    {
       "source": "/api/analise-sdr/",
       "destination": "/api/acesso?analise=sdr"
     },

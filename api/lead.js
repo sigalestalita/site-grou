@@ -1,12 +1,15 @@
 const c = require('./_comum');
 const db = require('./_db');
 const acessoMateriais = require('./_email_materiais');
+const metaLead = require('./_meta_lead');
 
 const limpa = (v, max) => String(v || '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, max || 120);
 
 /* Lead de página de captação (ex.: /demo-pda/, aberta pelo QR code de um evento).
    Grava os dados e a página segue para a demo; "origem" diz de onde a pessoa veio. */
 module.exports = async (req, res) => {
+  // /api/meta-lead/ (rewrite no vercel.json): Lead da Meta pela API de Conversões
+  if (req.query && req.query.meta === '1') return metaLead(req, res);
   if (req.method !== 'POST') return c.responde(res, 405, { erro: 'Método não permitido.' });
   if (!db.ativo()) return c.responde(res, 503, { erro: 'Registro indisponível.' });
   if (!c.origemPermitida(req)) return c.responde(res, 403, { erro: 'Origem não permitida.' });

@@ -1,6 +1,6 @@
 /* Meta Pixel · eventos do site (guia "Instalação de eventos · Meta Pixel", pixel 570597033128492).
    ViewContent nas páginas de serviço e tecnologia, Contact em WhatsApp/telefone/e-mail,
-   CTA_Demonstracao nos botões para /contato/ e Lead quando o formulário de /contato/ é enviado com sucesso.
+   CTA_Demonstracao nos botões para /contato/. O Lead é disparado pelo GTM (GTM-T47W6QD) a partir do generate_lead.
    Carregado logo antes do </body>, depois do código-base do pixel no <head>. */
 (function () {
   if (typeof fbq !== 'function') return;
@@ -30,20 +30,4 @@
       fbq('trackCustom', 'CTA_Demonstracao');
     }
   });
-
-  /* Lead: formulario de /contato/ enviado com sucesso */
-  function observaLead() {
-    var ok = document.querySelector('#form-contato')
-          && document.querySelector('.form-ok');
-    if (!ok) return;
-    var enviado = false;
-    new MutationObserver(function () {
-      if (!enviado && ok.classList.contains('visivel')) {
-        enviado = true;
-        fbq('track', 'Lead');
-      }
-    }).observe(ok, { attributes: true, attributeFilter: ['class'] });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', observaLead);
-  else observaLead();
 })();

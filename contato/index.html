@@ -63,7 +63,7 @@
 .form-ok .ok-icone svg{width:100%;height:100%;stroke-width:1.6}
 .form-ok .ok-corpo p{margin:0;font-size:inherit;line-height:inherit}
 .form-ok .ok-titulo,.form-ok .ok-video,.form-ok .ok-eyebrow{display:none}
-/* sucesso: o cartão inteiro vira a confirmação (o .visivel também dispara o Lead do Meta Pixel) */
+/* sucesso: o cartão inteiro vira a confirmação (o .visivel também dispara o generate_lead (Lead da Meta via GTM)) */
 .painel.enviado > :not(.form-ok){display:none}
 .form-ok.visivel{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0;background:none;border:0;border-radius:0;padding:clamp(8px,2vw,18px) 0 4px;color:var(--tinta-suave);animation:ok-entra .6s var(--mola) both}
 .form-ok.visivel .ok-icone{width:68px;height:68px;margin:0 0 22px;border-radius:50%;background:var(--ciano-fundo);color:var(--ciano-forte);box-shadow:0 0 0 8px rgb(var(--ciano-rgb) / .14),0 14px 32px rgb(var(--ciano-rgb) / .35)}
@@ -455,7 +455,7 @@ fbq('track', 'PageView');
   function utm(k){ var v = new URLSearchParams(location.search).get(k); if (v) { try { sessionStorage.setItem('g_' + k, v); } catch(e) {} return v; } try { return sessionStorage.getItem('g_' + k) || ''; } catch(e) { return ''; } }
   var ORIGEM = origem(), U = { s: utm('utm_source'), m: utm('utm_medium'), c: utm('utm_campaign') };
   function erro(msg, campo){ var e = $('c-erro'); e.textContent = msg; e.hidden = false; if (campo) { campo.setAttribute('aria-invalid','true'); campo.focus(); } }
-  /* sucesso ganha .visivel (é o que dispara o Lead do Meta Pixel); o plano B por e-mail usa .aviso e não conta como Lead */
+  /* sucesso ganha .visivel (é o que dispara o generate_lead (Lead da Meta via GTM)); o plano B por e-mail usa .aviso e não conta como Lead */
   function mostraOk(txt){
     var f = $('form-contato'), ok = $('c-ok'); if (!ok) return;
     var p = $('c-ok-txt'); if (!p.hasAttribute('data-ok')) p.setAttribute('data-ok', p.innerHTML);
@@ -543,7 +543,7 @@ fbq('track', 'PageView');
   });
 })();
 </script>
-<script src="/assets/js/google-eventos.js?v=1"></script>
-<script src="/assets/js/meta-eventos.js?v=1"></script>
+<script src="/assets/js/google-eventos.js?v=2"></script>
+<script src="/assets/js/meta-eventos.js?v=2"></script>
 </body>
 </html>

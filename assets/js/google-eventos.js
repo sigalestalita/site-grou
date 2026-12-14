@@ -41,7 +41,22 @@
     new MutationObserver(function () {
       if (!enviado && ok.classList.contains('visivel')) {
         enviado = true;
-        ev('generate_lead');
+        var form = document.querySelector('#form-contato');
+        var d = form ? new FormData(form) : null;
+        var v = function (k) { return d ? String(d.get(k) || '').trim() : ''; };
+        var nome = v('name').split(/\s+/);
+        var tel = v('mobile_phone').replace(/\D/g, '');
+        if (tel.length === 10 || tel.length === 11) tel = '55' + tel;
+        ev('generate_lead', {
+          user_data: {
+            email: v('email').toLowerCase(),
+            phone_number: tel,
+            address: {
+              first_name: (nome[0] || '').toLowerCase(),
+              last_name: nome.slice(1).join(' ').toLowerCase()
+            }
+          }
+        });
       }
     }).observe(ok, { attributes: true, attributeFilter: ['class'] });
   }

@@ -39,7 +39,7 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
 - Colega de referência (buddy) na integração: como escolher, o que pedir e por quanto tempo (Bauer et al., 2025: peso da aceitação social) · pilar Desenvolvimento ou Times e vendas
 - Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento
-- Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança
+- Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança (o post de 14/12 à tarde sobre sobrecarga já cobre quadro de carga e critérios de redistribuição: só use com foco na comunicação ao time durante o afastamento)
 - Retorno de licença-maternidade e de licenças longas: conversa de volta e plano das primeiras semanas (sequência do post de 06/12; exige abrir as regras de estabilidade na fonte oficial) · pilar Liderança
 - Roteiro de ensaio de conversas difíceis para turmas de líderes: como montar casos, duplas e devolutiva do facilitador · pilar Desenvolvimento ou NR-1 e liderança
 - Subaproveitamento: como o gestor identifica e trata quem está com pouco desafio (sequência do post de 06/12 sobre natural e adaptado; exige fonte independente) · pilar Liderança ou Desenvolvimento
@@ -58,3 +58,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção
 - Passagem de bastão quando alguém troca de função: como transferir responsabilidades sem perder tarefas (sequência do post de 12/12 à tarde sobre matriz RACI) · pilar Times e vendas ou Liderança
 - Treinamento de leitura de perfis para times de projeto: o que a experiência da Harvard Business School (FIELD, 45 de 158 equipes com problema em 2024, uma em 2025) ensina para turmas de líderes · pilar Times e vendas ou Análise comportamental
+- Metas realistas: como o gestor negocia meta e prazo com a diretoria e com áreas clientes (guia do MTE cita "metas realistas" como papel da gerência) · pilar NR-1 e liderança ou Liderança
+- Apoio à média liderança: o que o RH faz quando o gestor do meio está sem suporte (Korn Ferry Workforce 2026: só 18% dizem receber apoio suficiente dos superiores) · pilar Liderança ou Desenvolvimento

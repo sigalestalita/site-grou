@@ -41,7 +41,40 @@
     new MutationObserver(function () {
       if (!enviado && ok.classList.contains('visivel')) {
         enviado = true;
-        ev('generate_lead');
+        var form = document.querySelector('#form-contato');
+        var d = form ? new FormData(form) : null;
+        var v = function (k) { return d ? String(d.get(k) || '').trim() : ''; };
+        var nome = v('name').split(/\s+/);
+        var tel = v('mobile_phone').replace(/\D/g, '');
+        if (tel.length === 10 || tel.length === 11) tel = '55' + tel;
+        var eid = (window.crypto && crypto.randomUUID)
+          ? crypto.randomUUID()
+          : Date.now() + '-' + Math.random().toString(36).slice(2);
+        var dados = {
+          email: v('email').toLowerCase(),
+          phone: tel,
+          first_name: (nome[0] || '').toLowerCase(),
+          last_name: nome.slice(1).join(' ').toLowerCase()
+        };
+        ev('generate_lead', {
+          event_id: eid,
+          user_data: {
+            email: dados.email,
+            phone_number: dados.phone,
+            address: { first_name: dados.first_name, last_name: dados.last_name }
+          }
+        });
+        // mesma condição do rastreio.js para carregar o pixel: aceite dos cookies
+        var aceite = false;
+        try { aceite = localStorage.getItem('grou-cookies') === 'aceito'; } catch (e) {}
+        if (aceite) {
+          fetch('/api/meta-lead/', {
+            method: 'POST',
+            keepalive: true,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.assign({ event_id: eid, event_source_url: location.href }, dados))
+          }).catch(function () {});
+        }
       }
     }).observe(ok, { attributes: true, attributeFilter: ['class'] });
   }

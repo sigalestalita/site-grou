@@ -3,9 +3,10 @@
 Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do dia, remove a que usou e acrescenta novas. Pode editar à vontade: o que estiver no topo tem prioridade.
 
 ## Prioridade
-- Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana · pilar Liderança
+- Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana · pilar Liderança (o post de 13/12 sobre "como trabalhar comigo" já trata do manual do gestor como ponto de partida: só use com ângulo novo)
 
 ## Banco de ideias
+- Entrevista de permanência (stay interview): perguntas para quem fica, antes de pensar em sair (Gallup 2024: 45% dos que saíram não tiveram conversa nos 3 meses anteriores) · pilar Liderança
 - Autoavaliação de desempenho: como orientar o colaborador a escrever com fatos (sequência do post de 13/12 à tarde) · pilar Desenvolvimento
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento
@@ -30,7 +31,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - IA e liderança: o que o gestor deixa de ensinar quando faz tudo sozinho com a ferramenta (Afferolab e Tera 2026) · pilar Liderança
 - Como comunicar o resultado da pesquisa de clima para a empresa toda: o que mostrar, o que não mostrar e em que ordem · pilar Clima e engajamento
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
-- Entrevista de desligamento: como coletar e usar os motivos de saída para ajustar a seleção · pilar Recrutamento e seleção
 - Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança

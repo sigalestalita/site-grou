@@ -30,7 +30,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
 - Gestor sobrecarregado de operação: como o RH ajuda a redesenhar a agenda da média liderança (Crescimentum 2026: 76% com desvio de função) · pilar Liderança ou Desenvolvimento
 - IA e liderança: o que o gestor deixa de ensinar quando faz tudo sozinho com a ferramenta (Afferolab e Tera 2026) · pilar Liderança
-- Como comunicar o resultado da pesquisa de clima para a empresa toda: o que mostrar, o que não mostrar e em que ordem · pilar Clima e engajamento
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
 - Curva forçada na avaliação de desempenho: o que é, por que empresas abandonaram e o que usar no lugar (exige fonte primária) · pilar Desenvolvimento
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
@@ -61,3 +60,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Treinamento de leitura de perfis para times de projeto: o que a experiência da Harvard Business School (FIELD, 45 de 158 equipes com problema em 2024, uma em 2025) ensina para turmas de líderes · pilar Times e vendas ou Análise comportamental
 - Metas realistas: como o gestor negocia meta e prazo com a diretoria e com áreas clientes (guia do MTE cita "metas realistas" como papel da gerência) · pilar NR-1 e liderança ou Liderança
 - Apoio à média liderança: o que o RH faz quando o gestor do meio está sem suporte (Korn Ferry Workforce 2026: só 18% dizem receber apoio suficiente dos superiores) · pilar Liderança ou Desenvolvimento
+- Comunicado de andamento do plano de clima ("vocês disseram, nós fizemos"): formato, frequência e o que dizer quando a ação atrasou (sequência do post de 15/12 à tarde) · pilar Clima e engajamento
+- Como preparar a diretoria para receber um resultado ruim de clima: reunião de leitura antes da divulgação · pilar Clima e engajamento ou Liderança

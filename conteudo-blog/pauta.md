@@ -6,7 +6,8 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana · pilar Liderança (o post de 13/12 sobre "como trabalhar comigo" já trata do manual do gestor como ponto de partida: só use com ângulo novo)
 
 ## Banco de ideias
-- Entrevista de permanência (stay interview): perguntas para quem fica, antes de pensar em sair (Gallup 2024: 45% dos que saíram não tiveram conversa nos 3 meses anteriores) · pilar Liderança
+- Contraproposta: quando fazer, quando não fazer e como o gestor conversa depois do pedido de demissão (sequência do post de 15/12 sobre entrevista de permanência; exige estudo primário aberto) · pilar Liderança ou Recrutamento e seleção
+- Conversa de carreira: roteiro para o gestor falar de futuro sem prometer promoção (Gallup 2024: só 29% dos que saíram tiveram conversa sobre futuro nos 3 meses anteriores) · pilar Desenvolvimento
 - Autoavaliação de desempenho: como orientar o colaborador a escrever com fatos (sequência do post de 13/12 à tarde) · pilar Desenvolvimento
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento

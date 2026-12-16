@@ -21,7 +21,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Assessment de liderança: quando vale a pena
 - Rotina de feedback que o gestor sustenta (Sólides 2026: feedback estruturado caiu de 54% para 44%) · pilar Desenvolvimento
 - Huddle de equipe: reunião curta semanal para tratar o retorno das pesquisas (Bain) · pilar Liderança ou Clima
-- Hunter e farmer: como dividir a carteira sem perder o cliente na passagem · pilar Times e vendas
 - Ambiguidade de papel no time comercial: como escrever o que se espera de cada função (Verbeke et al.; Agendor 2026) · pilar Times e vendas
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
@@ -62,4 +61,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Comunicado de andamento do plano de clima ("vocês disseram, nós fizemos"): formato, frequência e o que dizer quando a ação atrasou (sequência do post de 15/12 à tarde) · pilar Clima e engajamento
 - Como preparar a diretoria para receber um resultado ruim de clima: reunião de leitura antes da divulgação · pilar Clima e engajamento ou Liderança
 - Movimentação lateral: como o RH organiza trocas de área sem que pareçam rebaixamento (sequência do post de 16/12 sobre conversa de carreira) · pilar Desenvolvimento ou Times e vendas
+- Plano de conta para o farmer: o que registrar por cliente e com que frequência revisar (Agendor 2026; sequência do post de 16/12 à tarde sobre hunter e farmer) · pilar Times e vendas
+- Remuneração variável do time comercial: premiar esforço de prospecção x resultado (Sharma, Lam e DeCarlo; exige fonte brasileira) · pilar Times e vendas
 - Trajetória salarial: como o gestor explica a régua de remuneração sem prometer reajuste (Gallup recomenda conversa anual; exige fonte brasileira) · pilar Liderança

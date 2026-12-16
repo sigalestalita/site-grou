@@ -7,7 +7,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 
 ## Banco de ideias
 - Contraproposta: quando fazer, quando não fazer e como o gestor conversa depois do pedido de demissão (sequência do post de 15/12 sobre entrevista de permanência; exige estudo primário aberto) · pilar Liderança ou Recrutamento e seleção
-- Conversa de carreira: roteiro para o gestor falar de futuro sem prometer promoção (Gallup 2024: só 29% dos que saíram tiveram conversa sobre futuro nos 3 meses anteriores) · pilar Desenvolvimento
 - Autoavaliação de desempenho: como orientar o colaborador a escrever com fatos (sequência do post de 13/12 à tarde) · pilar Desenvolvimento
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento
@@ -62,3 +61,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Apoio à média liderança: o que o RH faz quando o gestor do meio está sem suporte (Korn Ferry Workforce 2026: só 18% dizem receber apoio suficiente dos superiores) · pilar Liderança ou Desenvolvimento
 - Comunicado de andamento do plano de clima ("vocês disseram, nós fizemos"): formato, frequência e o que dizer quando a ação atrasou (sequência do post de 15/12 à tarde) · pilar Clima e engajamento
 - Como preparar a diretoria para receber um resultado ruim de clima: reunião de leitura antes da divulgação · pilar Clima e engajamento ou Liderança
+- Movimentação lateral: como o RH organiza trocas de área sem que pareçam rebaixamento (sequência do post de 16/12 sobre conversa de carreira) · pilar Desenvolvimento ou Times e vendas
+- Trajetória salarial: como o gestor explica a régua de remuneração sem prometer reajuste (Gallup recomenda conversa anual; exige fonte brasileira) · pilar Liderança

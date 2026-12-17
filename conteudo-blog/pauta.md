@@ -12,7 +12,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
-- Perguntas situacionais x comportamentais: quando usar cada uma
 - Como reduzir turnover nos primeiros 90 dias
 - Sucessão de liderança em empresa média
 - Comunicação entre perfis comportamentais: conflitos comuns
@@ -64,3 +63,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Plano de conta para o farmer: o que registrar por cliente e com que frequência revisar (Agendor 2026; sequência do post de 16/12 à tarde sobre hunter e farmer) · pilar Times e vendas
 - Remuneração variável do time comercial: premiar esforço de prospecção x resultado (Sharma, Lam e DeCarlo; exige fonte brasileira) · pilar Times e vendas
 - Trajetória salarial: como o gestor explica a régua de remuneração sem prometer reajuste (Gallup recomenda conversa anual; exige fonte brasileira) · pilar Liderança
+- Contratar com orçamento apertado em 2027 (ManpowerGroup 1º tri de 2027: 52% pretendem contratar, 19% reduzir): como priorizar vagas e preencher por movimentação interna · pilar Recrutamento e seleção ou Desenvolvimento
+- Teste situacional (prova prática ou estudo de caso) x pergunta situacional na entrevista: quando cada um entra no processo · pilar Recrutamento e seleção

@@ -9,7 +9,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Contraproposta: quando fazer, quando não fazer e como o gestor conversa depois do pedido de demissão (sequência do post de 15/12 sobre entrevista de permanência; exige estudo primário aberto) · pilar Liderança ou Recrutamento e seleção
 - Autoavaliação de desempenho: como orientar o colaborador a escrever com fatos (sequência do post de 13/12 à tarde) · pilar Desenvolvimento
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
-- Plano de melhoria de desempenho (PIP): quando usar, prazos realistas e como acompanhar (SHRM: evitar "imediatamente") · pilar Liderança ou Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Como reduzir turnover nos primeiros 90 dias
@@ -65,3 +64,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Trajetória salarial: como o gestor explica a régua de remuneração sem prometer reajuste (Gallup recomenda conversa anual; exige fonte brasileira) · pilar Liderança
 - Contratar com orçamento apertado em 2027 (ManpowerGroup 1º tri de 2027: 52% pretendem contratar, 19% reduzir): como priorizar vagas e preencher por movimentação interna · pilar Recrutamento e seleção ou Desenvolvimento
 - Teste situacional (prova prática ou estudo de caso) x pergunta situacional na entrevista: quando cada um entra no processo · pilar Recrutamento e seleção
+- Encerramento do plano de melhoria sem sucesso: como o RH prepara a conversa de desligamento com respeito (sequência do post de 17/12 à tarde; exige fonte primária brasileira) · pilar Liderança ou Desenvolvimento
+- Clareza de expectativas no time (Gallup, julho de 2026: 49% sabem o que se espera, pico de 61% em 2015): como o gestor escreve e revisa expectativas por função · pilar Liderança ou Clima e engajamento

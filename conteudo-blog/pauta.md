@@ -49,7 +49,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como perguntar ao liderado de que forma ele quer receber reconhecimento e feedback (Gallup 2024: só 12% foram perguntados) · pilar Clima e engajamento
 - Triagem de currículos alinhada aos requisitos obrigatórios: como evitar que o filtro volte a pedir o que o anúncio tirou (HBS e Burning Glass 2024) · pilar Recrutamento e seleção
 - Vaga para quem tem pouca experiência: como selecionar por potencial e o que a CLT permite exigir (art. 442-A) · pilar Recrutamento e seleção ou Desenvolvimento
-- Comentários abertos da pesquisa de clima: como ler e agrupar sem expor ninguém (Viva Glint: respondentes desfavoráveis comentam mais) · pilar Clima e engajamento
 - Faixa salarial no anúncio de vaga: prós, contras e como decidir (exige estudo primário aberto; não há regra brasileira que obrigue) · pilar Recrutamento e seleção
 - Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção
 - Passagem de bastão quando alguém troca de função: como transferir responsabilidades sem perder tarefas (sequência do post de 12/12 à tarde sobre matriz RACI) · pilar Times e vendas ou Liderança
@@ -66,3 +65,4 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Teste situacional (prova prática ou estudo de caso) x pergunta situacional na entrevista: quando cada um entra no processo · pilar Recrutamento e seleção
 - Encerramento do plano de melhoria sem sucesso: como o RH prepara a conversa de desligamento com respeito (sequência do post de 17/12 à tarde; exige fonte primária brasileira) · pilar Liderança ou Desenvolvimento
 - Clareza de expectativas no time (Gallup, julho de 2026: 49% sabem o que se espera, pico de 61% em 2015): como o gestor escreve e revisa expectativas por função · pilar Liderança ou Clima e engajamento
+- Perguntas abertas na pesquisa de clima: quantas usar, como escrever e onde colocar no questionário (Culture Amp: pergunta aberta direta chega a cerca de 60% de resposta; sequência do post de 18/12 sobre comentários) · pilar Clima e engajamento

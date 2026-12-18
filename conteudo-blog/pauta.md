@@ -40,7 +40,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Roteiro de ensaio de conversas difíceis para turmas de líderes: como montar casos, duplas e devolutiva do facilitador · pilar Desenvolvimento ou NR-1 e liderança
 - Subaproveitamento: como o gestor identifica e trata quem está com pouco desafio (sequência do post de 06/12 sobre natural e adaptado; exige fonte independente) · pilar Liderança ou Desenvolvimento
 - Pausas e recuperação na agenda do time: como o gestor organiza blocos de trabalho (Cambridge 2015; Leikas 2020; sem invadir saúde emocional, que é do Lumi) · pilar Liderança
-- Consentimento e sigilo no uso de relatórios comportamentais: quem vê o quê e como combinar antes da aplicação (exige abrir a LGPD na fonte oficial) · pilar Análise comportamental
 - Programa de reconhecimento entre pares: regras, critérios e como evitar que vire concurso de popularidade (sequência do post de 07/12) · pilar Clima e engajamento
 - Reconhecimento em time remoto e híbrido: o que muda na forma e na frequência · pilar Clima e engajamento ou Times e vendas
 - CBO e descrição de cargo: o que a classificação oficial traz e o que a empresa ainda precisa escrever (exige abrir a página oficial da CBO) · pilar Recrutamento e seleção
@@ -66,3 +65,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Encerramento do plano de melhoria sem sucesso: como o RH prepara a conversa de desligamento com respeito (sequência do post de 17/12 à tarde; exige fonte primária brasileira) · pilar Liderança ou Desenvolvimento
 - Clareza de expectativas no time (Gallup, julho de 2026: 49% sabem o que se espera, pico de 61% em 2015): como o gestor escreve e revisa expectativas por função · pilar Liderança ou Clima e engajamento
 - Perguntas abertas na pesquisa de clima: quantas usar, como escrever e onde colocar no questionário (Culture Amp: pergunta aberta direta chega a cerca de 60% de resposta; sequência do post de 18/12 sobre comentários) · pilar Clima e engajamento
+- Devolutiva do perfil comportamental ao candidato não aprovado: o que entregar e como (LGPD art. 18, direito de acesso; sequência do post de 18/12 à tarde) · pilar Análise comportamental ou Recrutamento e seleção
+- Ranking automático de candidatos por perfil ou IA: onde entra a revisão humana (LGPD art. 20) · pilar Recrutamento e seleção

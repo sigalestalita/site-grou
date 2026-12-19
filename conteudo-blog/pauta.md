@@ -7,7 +7,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 
 ## Banco de ideias
 - Contraproposta: quando fazer, quando não fazer e como o gestor conversa depois do pedido de demissão (sequência do post de 15/12 sobre entrevista de permanência; exige estudo primário aberto) · pilar Liderança ou Recrutamento e seleção
-- Autoavaliação de desempenho: como orientar o colaborador a escrever com fatos (sequência do post de 13/12 à tarde) · pilar Desenvolvimento
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -67,3 +66,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Perguntas abertas na pesquisa de clima: quantas usar, como escrever e onde colocar no questionário (Culture Amp: pergunta aberta direta chega a cerca de 60% de resposta; sequência do post de 18/12 sobre comentários) · pilar Clima e engajamento
 - Devolutiva do perfil comportamental ao candidato não aprovado: o que entregar e como (LGPD art. 18, direito de acesso; sequência do post de 18/12 à tarde) · pilar Análise comportamental ou Recrutamento e seleção
 - Ranking automático de candidatos por perfil ou IA: onde entra a revisão humana (LGPD art. 20) · pilar Recrutamento e seleção
+- Avaliação de aprendizagem no treinamento de líderes para a NR-1: o que mostrar além da lista de presença (Baguete, 27/11/2026; ângulo diferente do post de 01/12) · pilar NR-1 e liderança
+- Autoavaliação e nota do gestor muito diferentes: roteiro da conversa de devolutiva (sequência do post de 19/12 sobre autoavaliação) · pilar Liderança

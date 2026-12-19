@@ -62,9 +62,10 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Contratar com orçamento apertado em 2027 (ManpowerGroup 1º tri de 2027: 52% pretendem contratar, 19% reduzir): como priorizar vagas e preencher por movimentação interna · pilar Recrutamento e seleção ou Desenvolvimento
 - Teste situacional (prova prática ou estudo de caso) x pergunta situacional na entrevista: quando cada um entra no processo · pilar Recrutamento e seleção
 - Encerramento do plano de melhoria sem sucesso: como o RH prepara a conversa de desligamento com respeito (sequência do post de 17/12 à tarde; exige fonte primária brasileira) · pilar Liderança ou Desenvolvimento
-- Clareza de expectativas no time (Gallup, julho de 2026: 49% sabem o que se espera, pico de 61% em 2015): como o gestor escreve e revisa expectativas por função · pilar Liderança ou Clima e engajamento
 - Perguntas abertas na pesquisa de clima: quantas usar, como escrever e onde colocar no questionário (Culture Amp: pergunta aberta direta chega a cerca de 60% de resposta; sequência do post de 18/12 sobre comentários) · pilar Clima e engajamento
 - Devolutiva do perfil comportamental ao candidato não aprovado: o que entregar e como (LGPD art. 18, direito de acesso; sequência do post de 18/12 à tarde) · pilar Análise comportamental ou Recrutamento e seleção
 - Ranking automático de candidatos por perfil ou IA: onde entra a revisão humana (LGPD art. 20) · pilar Recrutamento e seleção
 - Avaliação de aprendizagem no treinamento de líderes para a NR-1: o que mostrar além da lista de presença (Baguete, 27/11/2026; ângulo diferente do post de 01/12) · pilar NR-1 e liderança
 - Autoavaliação e nota do gestor muito diferentes: roteiro da conversa de devolutiva (sequência do post de 19/12 sobre autoavaliação) · pilar Liderança
+- Limites de decisão do colaborador: o que a pessoa decide sozinha, decide e avisa, ou traz antes (sequência do post de 19/12 à tarde sobre alinhamento de expectativas) · pilar Liderança
+- Gestor sem clareza da própria diretoria: como pedir prioridades para cima (Conquer In Company 2026: quase 9 em 10 líderes conduzem mudanças sem clareza) · pilar Liderança ou Desenvolvimento

@@ -51,7 +51,7 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Título do cargo no anúncio: nomes criativos x nomes que o candidato busca · pilar Recrutamento e seleção
 - Passagem de bastão quando alguém troca de função: como transferir responsabilidades sem perder tarefas (sequência do post de 12/12 à tarde sobre matriz RACI) · pilar Times e vendas ou Liderança
 - Treinamento de leitura de perfis para times de projeto: o que a experiência da Harvard Business School (FIELD, 45 de 158 equipes com problema em 2024, uma em 2025) ensina para turmas de líderes · pilar Times e vendas ou Análise comportamental
-- Metas realistas: como o gestor negocia meta e prazo com a diretoria e com áreas clientes (guia do MTE cita "metas realistas" como papel da gerência) · pilar NR-1 e liderança ou Liderança
+- Metas realistas: como o gestor negocia meta e prazo com a diretoria e com áreas clientes (o post de 20/12 sobre pressão por metas já cobre o desdobramento da meta para o time: só use com foco na negociação para cima) · pilar Liderança
 - Apoio à média liderança: o que o RH faz quando o gestor do meio está sem suporte (Korn Ferry Workforce 2026: só 18% dizem receber apoio suficiente dos superiores) · pilar Liderança ou Desenvolvimento
 - Comunicado de andamento do plano de clima ("vocês disseram, nós fizemos"): formato, frequência e o que dizer quando a ação atrasou (sequência do post de 15/12 à tarde) · pilar Clima e engajamento
 - Como preparar a diretoria para receber um resultado ruim de clima: reunião de leitura antes da divulgação · pilar Clima e engajamento ou Liderança
@@ -69,3 +69,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Autoavaliação e nota do gestor muito diferentes: roteiro da conversa de devolutiva (sequência do post de 19/12 sobre autoavaliação) · pilar Liderança
 - Limites de decisão do colaborador: o que a pessoa decide sozinha, decide e avisa, ou traz antes (sequência do post de 19/12 à tarde sobre alinhamento de expectativas) · pilar Liderança
 - Gestor sem clareza da própria diretoria: como pedir prioridades para cima (Conquer In Company 2026: quase 9 em 10 líderes conduzem mudanças sem clareza) · pilar Liderança ou Desenvolvimento
+- Ranking de vendas e gestão à vista: como mostrar resultado sem expor pessoas (Folhapress 29/09/2026: banco proibido de divulgar ranking nominal) · pilar Times e vendas
+- Meta de aprendizagem x meta de resultado: quando usar cada uma no PDI (Ordóñez et al., Goals Gone Wild, 2009) · pilar Desenvolvimento

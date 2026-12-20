@@ -30,7 +30,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
-- Reuniões de equipe: auditoria das reuniões recorrentes e o que passar para comunicação assíncrona · pilar Liderança ou Times e vendas
 - Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
 - Colega de referência (buddy) na integração: como escolher, o que pedir e por quanto tempo (Bauer et al., 2025: peso da aceitação social) · pilar Desenvolvimento ou Times e vendas
 - Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento
@@ -71,3 +70,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Gestor sem clareza da própria diretoria: como pedir prioridades para cima (Conquer In Company 2026: quase 9 em 10 líderes conduzem mudanças sem clareza) · pilar Liderança ou Desenvolvimento
 - Ranking de vendas e gestão à vista: como mostrar resultado sem expor pessoas (Folhapress 29/09/2026: banco proibido de divulgar ranking nominal) · pilar Times e vendas
 - Meta de aprendizagem x meta de resultado: quando usar cada uma no PDI (Ordóñez et al., Goals Gone Wild, 2009) · pilar Desenvolvimento
+- Brainstorming silencioso: como o gestor tira ideias de quem não fala em reunião (Rogelberg, Wharton 2019; sequência do post de 20/12 à tarde sobre reunião de equipe) · pilar Times e vendas ou Análise comportamental
+- Reunião de resultados do time comercial: o que mostrar ao grupo e o que tratar na conversa individual (sequência dos posts de 20/12) · pilar Times e vendas

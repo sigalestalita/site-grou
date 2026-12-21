@@ -30,7 +30,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
-- Avaliação do período de experiência: critérios, registro e como comunicar a decisão de prorrogar, efetivar ou encerrar (exige abrir o texto da CLT na fonte oficial) · pilar Recrutamento e seleção ou Desenvolvimento
 - Colega de referência (buddy) na integração: como escolher, o que pedir e por quanto tempo (Bauer et al., 2025: peso da aceitação social) · pilar Desenvolvimento ou Times e vendas
 - Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento
 - Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança (o post de 14/12 à tarde sobre sobrecarga já cobre quadro de carga e critérios de redistribuição: só use com foco na comunicação ao time durante o afastamento)
@@ -72,3 +71,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Meta de aprendizagem x meta de resultado: quando usar cada uma no PDI (Ordóñez et al., Goals Gone Wild, 2009) · pilar Desenvolvimento
 - Brainstorming silencioso: como o gestor tira ideias de quem não fala em reunião (Rogelberg, Wharton 2019; sequência do post de 20/12 à tarde sobre reunião de equipe) · pilar Times e vendas ou Análise comportamental
 - Reunião de resultados do time comercial: o que mostrar ao grupo e o que tratar na conversa individual (sequência dos posts de 20/12) · pilar Times e vendas
+- Prorrogação do contrato de experiência como ferramenta de desenvolvimento: o que combinar nos dias extras (sequência do post de 21/12 sobre avaliação do período de experiência) · pilar Desenvolvimento
+- Cláusula asseguratória no contrato de experiência: quando o RH usa e o que muda na dispensa (art. 481 da CLT; exige fonte jurídica primária adicional) · pilar Recrutamento e seleção

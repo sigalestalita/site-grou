@@ -73,3 +73,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Reunião de resultados do time comercial: o que mostrar ao grupo e o que tratar na conversa individual (sequência dos posts de 20/12) · pilar Times e vendas
 - Prorrogação do contrato de experiência como ferramenta de desenvolvimento: o que combinar nos dias extras (sequência do post de 21/12 sobre avaliação do período de experiência) · pilar Desenvolvimento
 - Cláusula asseguratória no contrato de experiência: quando o RH usa e o que muda na dispensa (art. 481 da CLT; exige fonte jurídica primária adicional) · pilar Recrutamento e seleção
+- Dados demográficos na pesquisa de clima: quais perguntar sem quebrar o anonimato (faixas de tempo de casa e idade, grupo mínimo para relatório; exige fonte primária aberta; sequência do post de 21/12 à tarde sobre perguntas da pesquisa de clima) · pilar Clima e engajamento
+- Pesquisa de clima em empresa pequena (menos de 50 pessoas): o que muda no questionário, no relatório e no anonimato · pilar Clima e engajamento

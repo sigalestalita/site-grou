@@ -6,7 +6,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana · pilar Liderança (o post de 13/12 sobre "como trabalhar comigo" já trata do manual do gestor como ponto de partida: só use com ângulo novo)
 
 ## Banco de ideias
-- Contraproposta: quando fazer, quando não fazer e como o gestor conversa depois do pedido de demissão (sequência do post de 15/12 sobre entrevista de permanência; exige estudo primário aberto) · pilar Liderança ou Recrutamento e seleção
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
@@ -75,3 +74,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Cláusula asseguratória no contrato de experiência: quando o RH usa e o que muda na dispensa (art. 481 da CLT; exige fonte jurídica primária adicional) · pilar Recrutamento e seleção
 - Dados demográficos na pesquisa de clima: quais perguntar sem quebrar o anonimato (faixas de tempo de casa e idade, grupo mínimo para relatório; exige fonte primária aberta; sequência do post de 21/12 à tarde sobre perguntas da pesquisa de clima) · pilar Clima e engajamento
 - Pesquisa de clima em empresa pequena (menos de 50 pessoas): o que muda no questionário, no relatório e no anonimato · pilar Clima e engajamento
+- Política de contraproposta em uma página: alçada, limite, quem aprova e o que registrar (sequência do post de 22/12 sobre contraproposta) · pilar Liderança
+- Recontratar ex-funcionário: critérios para decidir e conversa de volta (sequência do post de 22/12; exige fonte primária aberta) · pilar Recrutamento e seleção

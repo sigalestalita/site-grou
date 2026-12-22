@@ -39,7 +39,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Programa de reconhecimento entre pares: regras, critérios e como evitar que vire concurso de popularidade (sequência do post de 07/12) · pilar Clima e engajamento
 - Reconhecimento em time remoto e híbrido: o que muda na forma e na frequência · pilar Clima e engajamento ou Times e vendas
 - CBO e descrição de cargo: o que a classificação oficial traz e o que a empresa ainda precisa escrever (exige abrir a página oficial da CBO) · pilar Recrutamento e seleção
-- Carreira em Y: trilha técnica para quem não quer (ou não deve) virar gestor (sequência do post de 08/12 à tarde) · pilar Desenvolvimento
 - Feedback para o candidato interno que não foi promovido: roteiro da conversa e plano (Keller e Dlugos, Cornell 2021) · pilar Liderança ou Desenvolvimento
 - Como perguntar ao liderado de que forma ele quer receber reconhecimento e feedback (Gallup 2024: só 12% foram perguntados) · pilar Clima e engajamento
 - Triagem de currículos alinhada aos requisitos obrigatórios: como evitar que o filtro volte a pedir o que o anúncio tirou (HBS e Burning Glass 2024) · pilar Recrutamento e seleção
@@ -76,3 +75,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Pesquisa de clima em empresa pequena (menos de 50 pessoas): o que muda no questionário, no relatório e no anonimato · pilar Clima e engajamento
 - Política de contraproposta em uma página: alçada, limite, quem aprova e o que registrar (sequência do post de 22/12 sobre contraproposta) · pilar Liderança
 - Recontratar ex-funcionário: critérios para decidir e conversa de volta (sequência do post de 22/12; exige fonte primária aberta) · pilar Recrutamento e seleção
+- Remuneração do especialista: como conferir a distância salarial entre trilha técnica e gestão (Kellogg 2026: 32% na base, 63% no topo; exige dado brasileiro; sequência do post de 22/12 à tarde sobre carreira em Y) · pilar Desenvolvimento ou People analytics
+- Especialista que forma outras pessoas: como montar um programa de mentoria técnica interna (sequência do post de 22/12 à tarde) · pilar Desenvolvimento

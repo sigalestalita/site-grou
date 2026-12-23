@@ -73,9 +73,10 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Dados demográficos na pesquisa de clima: quais perguntar sem quebrar o anonimato (faixas de tempo de casa e idade, grupo mínimo para relatório; exige fonte primária aberta; sequência do post de 21/12 à tarde sobre perguntas da pesquisa de clima) · pilar Clima e engajamento
 - Pesquisa de clima em empresa pequena (menos de 50 pessoas): o que muda no questionário, no relatório e no anonimato · pilar Clima e engajamento
 - Política de contraproposta em uma página: alçada, limite, quem aprova e o que registrar (sequência do post de 22/12 sobre contraproposta) · pilar Liderança
-- Recontratar ex-funcionário: critérios para decidir e conversa de volta (sequência do post de 22/12; exige fonte primária aberta) · pilar Recrutamento e seleção
 - Remuneração do especialista: como conferir a distância salarial entre trilha técnica e gestão (Kellogg 2026: 32% na base, 63% no topo; exige dado brasileiro; sequência do post de 22/12 à tarde sobre carreira em Y) · pilar Desenvolvimento ou People analytics
 - Especialista que forma outras pessoas: como montar um programa de mentoria técnica interna (sequência do post de 22/12 à tarde) · pilar Desenvolvimento
 - Conflito entre áreas (vendas e operação): como dois gestores combinam regras de passagem (sequência do post de 23/12 sobre conflito entre colaboradores) · pilar Times e vendas
 - Conflito de status no time: disputa por posição e o que o gestor esclarece (Yuan, Yin e Sun, 2026: a correlação mais negativa com o desempenho) · pilar Liderança
 - Por que o gestor não delega: só 6% com estilo de delegar e acompanhar (Observatório Active 2026, 9.500 profissionais; sequência do post de 03/12) · pilar Liderança
+- Política de recontratação em uma página: quem pode voltar, quem aprova e como registrar no desligamento se a pessoa é elegível (sequência do post de 23/12 à tarde) · pilar Recrutamento e seleção
+- Rede de ex-funcionários: como manter contato com quem saiu bem, sem virar grupo abandonado (Keller et al.; exige fonte aberta sobre programas de alumni) · pilar Recrutamento e seleção ou Clima e engajamento

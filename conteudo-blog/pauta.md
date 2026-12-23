@@ -11,7 +11,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Como reduzir turnover nos primeiros 90 dias
 - Sucessão de liderança em empresa média
-- Comunicação entre perfis comportamentais: conflitos comuns
 - Resiliência no trabalho: como medir e desenvolver
 - Queda de confiança e de feedback na liderança (Pluxee 2026): o que o RH pode fazer pelo gestor
 - Assessment de liderança: quando vale a pena
@@ -77,3 +76,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Recontratar ex-funcionário: critérios para decidir e conversa de volta (sequência do post de 22/12; exige fonte primária aberta) · pilar Recrutamento e seleção
 - Remuneração do especialista: como conferir a distância salarial entre trilha técnica e gestão (Kellogg 2026: 32% na base, 63% no topo; exige dado brasileiro; sequência do post de 22/12 à tarde sobre carreira em Y) · pilar Desenvolvimento ou People analytics
 - Especialista que forma outras pessoas: como montar um programa de mentoria técnica interna (sequência do post de 22/12 à tarde) · pilar Desenvolvimento
+- Conflito entre áreas (vendas e operação): como dois gestores combinam regras de passagem (sequência do post de 23/12 sobre conflito entre colaboradores) · pilar Times e vendas
+- Conflito de status no time: disputa por posição e o que o gestor esclarece (Yuan, Yin e Sun, 2026: a correlação mais negativa com o desempenho) · pilar Liderança
+- Por que o gestor não delega: só 6% com estilo de delegar e acompanhar (Observatório Active 2026, 9.500 profissionais; sequência do post de 03/12) · pilar Liderança

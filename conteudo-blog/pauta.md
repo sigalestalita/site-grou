@@ -6,7 +6,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Manual do gestor ("como trabalhar comigo" escrito pelo líder): o que o novo gestor publica para o time na primeira semana · pilar Liderança (o post de 13/12 sobre "como trabalhar comigo" já trata do manual do gestor como ponto de partida: só use com ângulo novo)
 
 ## Banco de ideias
-- Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Como reduzir turnover nos primeiros 90 dias
 - Sucessão de liderança em empresa média
@@ -81,3 +80,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Rede de ex-funcionários: como manter contato com quem saiu bem, sem virar grupo abandonado (Keller et al.; exige fonte aberta sobre programas de alumni) · pilar Recrutamento e seleção ou Clima e engajamento
 - Líder que se defende ao ouvir crítica: como o RH trabalha a reação em treinamento (sequência do post de 24/12 sobre pedir feedback) · pilar Desenvolvimento
 - Como o líder conta ao time o resultado do próprio Feedback 360: roteiro da reunião (Walker e Smither, 1999; Coutifaris e Grant, 2022) · pilar Desenvolvimento
+- Escala de avaliação com comportamentos descritos: como escrever o que diferencia as notas 2, 3 e 4 (sequência do post de 24/12 à tarde sobre efeito halo; exige fonte primária sobre escalas ancoradas) · pilar Desenvolvimento
+- Viés de afinidade: quando o gestor avalia melhor quem se parece com ele (exige estudo primário aberto) · pilar Análise comportamental ou Desenvolvimento

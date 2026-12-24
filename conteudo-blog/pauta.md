@@ -7,7 +7,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 
 ## Banco de ideias
 - Efeito halo e efeito horn na avaliação: exemplos e como o RH treina os gestores · pilar Desenvolvimento
-- Como pedir feedback ao próprio time (Conquer 2026: 42,1% dizem que os líderes precisam ouvir melhor) · pilar Liderança
 - Painel de entrevista: como calibrar notas entre entrevistadores (sequência do post sobre avaliar entrevista por competências)
 - Como reduzir turnover nos primeiros 90 dias
 - Sucessão de liderança em empresa média
@@ -80,3 +79,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Por que o gestor não delega: só 6% com estilo de delegar e acompanhar (Observatório Active 2026, 9.500 profissionais; sequência do post de 03/12) · pilar Liderança
 - Política de recontratação em uma página: quem pode voltar, quem aprova e como registrar no desligamento se a pessoa é elegível (sequência do post de 23/12 à tarde) · pilar Recrutamento e seleção
 - Rede de ex-funcionários: como manter contato com quem saiu bem, sem virar grupo abandonado (Keller et al.; exige fonte aberta sobre programas de alumni) · pilar Recrutamento e seleção ou Clima e engajamento
+- Líder que se defende ao ouvir crítica: como o RH trabalha a reação em treinamento (sequência do post de 24/12 sobre pedir feedback) · pilar Desenvolvimento
+- Como o líder conta ao time o resultado do próprio Feedback 360: roteiro da reunião (Walker e Smither, 1999; Coutifaris e Grant, 2022) · pilar Desenvolvimento

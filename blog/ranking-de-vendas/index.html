@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager (o arquivo do GTM carrega depois da página pronta: /assets/js/rastreio.js) -->
+<script>window.dataLayer=window.dataLayer||[];dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});</script>
+<script src="/assets/js/rastreio.js?v=673eb229" defer></script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranking de vendas: como fazer sem expor o time | Grou</title>
+<meta name="description" content="Ranking de vendas motiva ou atrapalha? Veja o que dizem os estudos e a Justiça do Trabalho, qual métrica usar e um modelo de painel para o time comercial.">
+<link rel="canonical" href="https://grougp.com.br/blog/ranking-de-vendas/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Grou">
+<meta property="og:title" content="Ranking de vendas: como fazer sem expor o time | Grou">
+<meta property="og:description" content="Ranking de vendas motiva ou atrapalha? Veja o que dizem os estudos e a Justiça do Trabalho, qual métrica usar e um modelo de painel para o time comercial.">
+<meta property="og:url" content="https://grougp.com.br/blog/ranking-de-vendas/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:title" content="Consulting · Workshops, treinamentos e capacitações | Grou">
+<meta name="twitter:description" content="Dezessete serviços em três frentes: programas e formações, aplicações em grupo e aplicações individuais com o PDA, da devolutiva de 1 hora à formação de 8 meses.">
+<meta name="theme-color" content="#07033a">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icone-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icone-180.png">
+<!-- Fontes Poppins e Montserrat servidas pelo próprio site (antes vinham do Google Fonts e travavam a primeira pintura) -->
+<link rel="preload" href="/assets/fonts/poppins-200-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:200;font-display:swap;src:url(/assets/fonts/poppins-200-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:200;font-display:swap;src:url(/assets/fonts/poppins-200-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<link rel="stylesheet" href="/assets/css/grou.css?v=2ce579a4">
+<style id="hero-capa">
+/* hero no estilo das capas da Apresentação Comercial: foto à direita, degradê claro, chips e cartão de vidro */
+.hero-capa{position:relative;overflow:hidden;background:#fff;min-height:clamp(600px,48vw,760px);display:flex;align-items:center}
+.hero-capa .hero-grade{display:none}
+.hero-capa>.hero-interno{position:relative;z-index:1;width:100%}
+.capa-foto{position:absolute;inset:0;background:var(--foto) 70% center/cover no-repeat}
+.capa-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 30%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.08) 70%,rgba(255,255,255,0) 100%)}
+.hero-capa h1{font-weight:300}
+.hero-capa h1 b{font-weight:600}
+.capa-chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px;max-width:560px}
+.capa-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.92);border:1px solid var(--linha);font-size:13px;line-height:1.3;color:var(--tinta);box-shadow:0 8px 20px -14px rgba(7,3,58,.35)}
+.capa-chip svg{width:15px;height:15px;flex:none;color:var(--ciano-forte,#12a594)}
+.hero-capa .hero-visual{align-self:flex-start;margin-top:clamp(0px,4vw,60px)}
+.capa-card{width:min(300px,100%);margin-left:auto;padding:16px 18px 14px;border-radius:16px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);box-shadow:0 24px 50px -26px rgba(7,3,58,.45)}
+.capa-card small{display:block;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ciano-texto,#0f8778);margin-bottom:10px}
+.capa-linha{display:grid;grid-template-columns:1fr 34px;gap:2px 10px;align-items:center;font-size:12px;color:var(--tinta);padding:5px 0}
+.capa-linha span{grid-column:1/-1;display:flex;justify-content:space-between}
+.capa-linha span b{font-weight:600;font-variant-numeric:tabular-nums}
+.capa-linha i{grid-column:1/-1;display:block;height:5px;border-radius:5px;background:rgba(7,3,58,.08);overflow:hidden}
+.capa-linha i::before{content:"";display:block;height:100%;width:var(--w);border-radius:5px;background:linear-gradient(90deg,#1b3fd6,#6cd8cf)}
+.capa-linha.baixo i::before{background:linear-gradient(90deg,#7c6cf0,#a99df6)}
+.hero-capa .hero-visual.capa-baixo{align-self:flex-end;margin-top:0;margin-bottom:-8px}
+@media (max-width:900px){
+  .hero-capa{display:block;min-height:0;padding-top:0}
+  .capa-foto{bottom:auto;height:330px;background-position:72% 30%}
+  .capa-foto::after{background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,rgba(255,255,255,0) 45%,rgba(255,255,255,.85) 85%,#fff 100%)}
+  .hero-capa>.hero-interno{padding-top:250px}
+  .hero-capa .hero-visual{display:none}
+  .capa-chips{justify-content:center;margin-left:auto;margin-right:auto}
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[]}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js'); /* o arquivo do Pixel carrega depois da página pronta: /assets/js/rastreio.js */
+fbq('init', '570597033128492');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+
+<link rel="stylesheet" href="/blog/blog.css?v=2">
+<link rel="alternate" type="application/rss+xml" title="Blog da Grou" href="https://grougp.com.br/blog/feed.xml">
+<meta property="og:image" content="https://grougp.com.br/blog/ranking-de-vendas/capa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://grougp.com.br/blog/ranking-de-vendas/capa.jpg">
+<meta property="article:published_time" content="2026-12-25"><meta property="article:modified_time" content="2026-12-25"><meta property="article:section" content="Times e vendas">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Ranking de vendas: como fazer sem expor o time","description":"Ranking de vendas motiva ou atrapalha? Veja o que dizem os estudos e a Justiça do Trabalho, qual métrica usar e um modelo de painel para o time comercial.","datePublished":"2026-12-25","dateModified":"2026-12-25","inLanguage":"pt-BR","mainEntityOfPage":"https://grougp.com.br/blog/ranking-de-vendas/","image":"https://grougp.com.br/blog/ranking-de-vendas/capa.jpg","keywords":"ranking de vendas, ranking de vendas, gestão à vista, time comercial, gestão de vendas, indicadores","articleSection":"Times e vendas","wordCount":1891,"author":{"@type":"Organization","name":"Equipe Grou","url":"https://grougp.com.br/"},"publisher":{"@type":"Organization","name":"Grou","logo":{"@type":"ImageObject","url":"https://grougp.com.br/assets/img/icone-180.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://grougp.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://grougp.com.br/blog/"},{"@type":"ListItem","position":3,"name":"Times e vendas","item":"https://grougp.com.br/blog/categoria/times-e-vendas/"},{"@type":"ListItem","position":4,"name":"Ranking de vendas: como mostrar resultado sem expor nem desmotivar o time","item":"https://grougp.com.br/blog/ranking-de-vendas/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ranking de vendas é proibido por lei?","acceptedAnswer":{"@type":"Answer","text":"Não há proibição geral. O Anexo II da NR-17 veda a exposição pública das avaliações de desempenho no teleatendimento, e convenções coletivas podem trazer regra própria, como em decisão envolvendo bancos. Nos demais casos, a Justiça olha a forma de uso."}},{"@type":"Question","name":"Posso mandar o ranking no grupo de WhatsApp do time?","acceptedAnswer":{"@type":"Answer","text":"É melhor não. Há decisão que aceitou a prática por falta de prova de humilhação, mas ela só veio no recurso, depois de uma condenação em primeiro grau. No grupo, envie o resultado coletivo e os destaques."}},{"@type":"Question","name":"Ranking sem nomes resolve o problema?","acceptedAnswer":{"@type":"Answer","text":"Reduz a exposição, mas não resolve tudo. Em time pequeno, todos descobrem quem é quem. Além disso, na pesquisa publicada no Journal of Marketing, o formato sem nomes aumentou o alcance da meta e também a rotatividade."}},{"@type":"Question","name":"Qual é a melhor métrica para um ranking de vendas?","acceptedAnswer":{"@type":"Answer","text":"Depende do que é comparável no seu time. Com carteiras parecidas, faturamento serve. Com carteiras diferentes, use percentual da meta ou crescimento, e acompanhe junto uma medida de qualidade, como desconto médio ou vendas canceladas."}},{"@type":"Question","name":"Campanha de vendas com prêmio pode ter ranking?","acceptedAnswer":{"@type":"Answer","text":"Pode ser desenhada sem ele. Premie todos que atingirem um patamar definido, em vez de só os primeiros colocados. Assim, um vendedor não precisa que o outro perca para ganhar. Valide as regras do prêmio com o jurídico e o financeiro."}}]}</script>
+</head>
+<body>
+<div class="veu" aria-hidden="true"></div>
+<a class="sr" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<div class="progresso" aria-hidden="true"></div>
+<header class="topo">
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="/" aria-label="Grou · página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"><title>Grou</title> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg></a>
+    <ul class="menu">
+      <li class="menu-item"><a class="menu-link" href="/">Início</a></li>
+      <li class="menu-item">
+        <button class="menu-link" type="button" aria-expanded="false" aria-haspopup="true">Consulting <i class="seta" aria-hidden="true"></i></button>
+        <div class="submenu submenu-cons" data-cons>
+          <ul class="sc-cats"><li><button class="sc-cat ativo" type="button" data-cat="0" aria-controls="sc-p0" aria-expanded="true"><span class="sc-rot">Programas e formações</span><i class="sc-chev" aria-hidden="true"></i></button></li><li><button class="sc-cat" type="button" data-cat="1" aria-controls="sc-p1" aria-expanded="false"><span class="sc-rot">Aplicações em grupo</span><i class="sc-chev" aria-hidden="true"></i></button></li><li><button class="sc-cat" type="button" data-cat="2" aria-controls="sc-p2" aria-expanded="false"><span class="sc-rot">Aplicações individuais</span><i class="sc-chev" aria-hidden="true"></i></button></li>
+            <li class="divisor" aria-hidden="true"></li>
+            <li><a class="sc-todos" href="/consulting/">Ver os 17 serviços</a></li>
+          </ul>
+          <div class="sc-paineis"><ul class="sc-painel ativo" id="sc-p0" data-cat="0"><li><a href="/consulting/master-lider/">Master Líder<small>8 meses · 16 módulos</small></a></li><li><a href="/consulting/lider-360/">Líder 360°<small>8 semanas · 5 módulos</small></a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças<small>6h · 3 encontros</small></a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA<small>9h aberta · 12h in company</small></a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes<small>8h</small></a></li><li><a href="/consulting/sensibilizacao-pda/">Sensibilização de Lideranças com Foco no PDA<small>1h45</small></a></li></ul><ul class="sc-painel" id="sc-p1" data-cat="1"><li><a href="/consulting/team-building/">Team Building com o PDA<small>3h a 6h</small></a></li><li><a href="/consulting/entrevista-competencias/">Entrevista por Competências com o PDA<small>3h</small></a></li><li><a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas<small>5h</small></a></li><li><a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA<small>4h</small></a></li><li><a href="/consulting/devolutiva-pda/">Devolutiva em Grupo com o PDA<small>2h</small></a></li><li><a href="/consulting/comunicacao-comportamento/">Comunicação e Comportamento<small>3h</small></a></li></ul><ul class="sc-painel" id="sc-p2" data-cat="2"><li><a href="/consulting/assessment-40/">Assessment 5.0<small>PDA, Dilemas e Resiliência</small></a></li><li><a href="/consulting/mentoria-comportamental/">Mentoria Comportamental<small>Com o gestor</small></a></li><li><a href="/consulting/devolutiva-individual/">Devolutiva Individual<small>1h</small></a></li><li><a href="/consulting/pdi-individual/">PDI para Desenvolvimento Individual<small>4 sessões online</small></a></li><li><a href="/coaching/">Self Guru<small>Coaching</small></a></li></ul></div>
+        </div>
+      </li>
+      <li class="menu-item">
+        <button class="menu-link" type="button" aria-expanded="false" aria-haspopup="true">Tecnologias <i class="seta" aria-hidden="true"></i></button>
+        <ul class="submenu"><li><a href="/tecnologias/pda-assessment/">PDA Assessment<small>Perfil comportamental em 10 minutos</small></a></li><li><a href="/tecnologias/questionario-de-resiliencia/">Questionário de Resiliência<small>Oito componentes da alta performance</small></a></li><li><a href="/tecnologias/dilemas-de-gestao/">Dilemas de Gestão<small>Julgamento e decisão de liderança</small></a></li><li><a href="/tecnologias/pesquisa-de-clima/">Pesquisa de Clima Organizacional<small>Score de clima e eNPS</small></a></li>
+          <li class="divisor" aria-hidden="true"></li>
+          <li><a href="/tecnologias/">Ver todas as tecnologias<small>O hub de análise comportamental</small></a></li>
+        </ul>
+      </li>
+      <li class="menu-item"><a class="menu-link" href="/coaching/">Coaching</a></li>
+      <li class="menu-item"><a class="menu-link" href="/academy/">Academy</a></li>
+      <li class="menu-item"><a class="menu-link" href="/recrutamento-e-selecao/">R&amp;S</a></li><li class="menu-item"><a class="menu-link" href="/blog/" aria-current="page">Conteúdo</a></li>
+    </ul>
+    <div class="nav-acoes">
+      <a class="btn btn-solido" href="/contato/">Falar com a Grou</a>
+      <button class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<div class="gaveta" id="gaveta">
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/">Início</a></div>
+  <div class="gaveta-grupo">
+    <button class="gaveta-titulo" type="button" aria-expanded="false">Consulting <span class="pm" aria-hidden="true">+</span></button>
+    <ul class="gaveta-sub"><li class="gav-fam">Programas e formações</li><li><a href="/consulting/master-lider/">Master Líder</a></li><li><a href="/consulting/lider-360/">Líder 360°</a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças</a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA</a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes</a></li><li><a href="/consulting/sensibilizacao-pda/">Sensibilização de Lideranças com Foco no PDA</a></li><li class="gav-fam">Aplicações em grupo</li><li><a href="/consulting/team-building/">Team Building com o PDA</a></li><li><a href="/consulting/entrevista-competencias/">Entrevista por Competências com o PDA</a></li><li><a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas</a></li><li><a href="/consulting/pdi-com-pda/">Workshop PDI com o PDA</a></li><li><a href="/consulting/devolutiva-pda/">Devolutiva em Grupo com o PDA</a></li><li><a href="/consulting/comunicacao-comportamento/">Comunicação e Comportamento</a></li><li class="gav-fam">Aplicações individuais</li><li><a href="/consulting/assessment-40/">Assessment 5.0</a></li><li><a href="/consulting/mentoria-comportamental/">Mentoria Comportamental</a></li><li><a href="/consulting/devolutiva-individual/">Devolutiva Individual</a></li><li><a href="/consulting/pdi-individual/">PDI para Desenvolvimento Individual</a></li><li><a href="/coaching/">Self Guru</a></li><li><a href="/consulting/">Ver todos</a></li></ul>
+  </div>
+  <div class="gaveta-grupo">
+    <button class="gaveta-titulo" type="button" aria-expanded="false">Tecnologias <span class="pm" aria-hidden="true">+</span></button>
+    <ul class="gaveta-sub"><li><a href="/tecnologias/pda-assessment/">PDA Assessment</a></li><li><a href="/tecnologias/questionario-de-resiliencia/">Questionário de Resiliência</a></li><li><a href="/tecnologias/dilemas-de-gestao/">Dilemas de Gestão</a></li><li><a href="/tecnologias/pesquisa-de-clima/">Pesquisa de Clima Organizacional</a></li><li><a href="/tecnologias/">Ver todas</a></li></ul>
+  </div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/coaching/">Coaching</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/academy/">Grou Academy</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/recrutamento-e-selecao/">Recrutamento e Seleção</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/blog/">Conteúdo</a></div>
+  <div class="gaveta-grupo"><a class="gaveta-titulo" href="/contato/">Contato</a></div>
+  <div class="gaveta-ctas">
+    <a class="btn btn-primario" href="/contato/">Falar com a Grou <svg class="seta-btn" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11"/><path d="M9 3.5 13.5 8 9 12.5"/></svg></a>
+    <a class="btn btn-contorno" href="https://wa.me/5551991892049" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+  <div class="gaveta-contato">
+    <a href="tel:+555130623373">(51) 3062-3373</a><br>
+    <a href="mailto:atendimento@grougp.com.br">atendimento@grougp.com.br</a>
+  </div>
+</div>
+
+<main id="conteudo-principal" class="blog">
+
+<article class="bp">
+  <header class="bp-topo"><div class="bp-wrap">
+    <nav class="bp-migalhas" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/categoria/times-e-vendas/">Times e vendas</a></nav>
+    <a class="bp-cat" href="/blog/categoria/times-e-vendas/">Times e vendas</a>
+    <h1>Ranking de vendas: como mostrar resultado sem expor nem desmotivar o time</h1>
+    <p class="bp-lead">Ranking de vendas motiva ou atrapalha? Veja o que dizem os estudos e a Justiça do Trabalho, qual métrica usar e um modelo de painel para o time comercial.</p>
+    <p class="bp-meta">Por Equipe Grou · <time datetime="2026-12-25">25 de dezembro de 2026</time> · 9 min de leitura</p>
+  </div></header>
+  <div class="bp-wrap"><img class="bp-capa" src="/blog/ranking-de-vendas/capa.jpg" alt="Ranking de vendas: como mostrar resultado sem expor nem desmotivar o time" width="1200" height="630"></div>
+  <div class="bp-wrap bp-grade">
+    <aside class="bp-sumario"><strong>Neste artigo</strong><ol><li><a href="#ranking-de-vendas-motiva-os-estudos-discordam">Ranking de vendas motiva? Os estudos discordam</a></li><li><a href="#o-que-a-justica-do-trabalho-tem-decidido">O que a Justiça do Trabalho tem decidido</a></li><li><a href="#a-metrica-muda-quem-ganha">A métrica muda quem ganha</a></li><li><a href="#modelo-de-painel-o-que-fica-em-publico-e-o-que-fica-reservado">Modelo de painel: o que fica em público e o que fica reservado</a></li><li><a href="#como-implantar-em-quatro-semanas">Como implantar em quatro semanas</a></li><li><a href="#ja-existe-um-ranking-com-nomes-e-agora">Já existe um ranking com nomes. E agora?</a></li><li><a href="#sinais-de-que-o-ranking-esta-atrapalhando">Sinais de que o ranking está atrapalhando</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li></ol></aside>
+    <div class="bp-corpo">
+<p>Um <strong>ranking de vendas</strong> é a lista de vendedores ordenada por resultado. Ele pode ajudar quando reconhece quem foi bem e usa uma métrica justa. Atrapalha quando mostra a todos quem ficou por último. Para a maioria dos times, o desenho mais seguro é este: resultado coletivo no painel, destaques positivos em público e números individuais em conversa reservada.</p>
+<p>Janeiro é quando muita empresa liga a TV do comercial com o placar do ano novo. Antes disso, vale olhar o que a pesquisa encontrou, como a Justiça do Trabalho tem decidido e qual conta usar.</p>
+<h2 id="ranking-de-vendas-motiva-os-estudos-discordam">Ranking de vendas motiva? Os estudos discordam</h2>
+<p>Dois trabalhos grandes, feitos com vendedores reais, chegaram a conclusões diferentes.</p>
+<p><strong>O que desaconselha.</strong> Iwan Barankay, da Wharton, acompanhou <a href="https://bellarmine.lmu.edu/media/bcla/departments/economics/documents/Rank%20Incentives.pdf" target="_blank" rel="noopener">1.754 vendedores de móveis por três anos</a> nos Estados Unidos e no Canadá. Todos já conheciam sua posição. Por sorteio, parte deles deixou de vê-la. Quem parou de receber a posição vendeu 11% mais. O efeito apareceu entre os homens, não entre as mulheres. Um detalhe importante: a posição era informada em particular, e a comissão não dependia dela.</p>
+<p>A explicação do autor tem a ver com expectativa. Quem descobria estar pior do que imaginava <a href="https://knowledge.wharton.upenn.edu/article/why-its-sometimes-better-not-to-tell-employees-where-they-stand/" target="_blank" rel="noopener">perdia o ânimo</a> e, como vendia várias marcas, desviava o esforço para outra.</p>
+<p><strong>O que recomenda.</strong> Em 2024, o <em>Journal of Marketing</em> publicou um artigo com dois estudos e dados de <a href="https://www.ama.org/2024/09/17/do-performance-rankings-actually-motivate-salespeople/" target="_blank" rel="noopener">mais de 27 mil vendedores, em mais de 170 empresas de 83 países</a>. Os autores compararam três formatos:</p>
+<div class="tabela-rolagem"><table><thead><tr><th>Formato do ranking</th><th>Alcance da meta</th><th>Rotatividade</th></tr></thead><tbody><tr><td>Sem nomes</td><td>Aumentou</td><td>Também aumentou</td></tr><tr><td>Com nomes</td><td>Aumentou</td><td>Diminuiu</td></tr><tr><td>Com nomes e a meta de cada um ao lado</td><td>Sem ganho</td><td>Não informada no resumo</td></tr></tbody></table></div>
+<p>Como ler os dois juntos? Nenhum prova que ranking &quot;funciona&quot; ou &quot;não funciona&quot; sempre. O contexto muda: o primeiro estudou uma única empresa, com remuneração só por comissão; o segundo juntou muitas empresas e painéis de tipos diferentes. O que fica para o gestor:</p>
+<ul><li>O formato do ranking pesa, não só a decisão de ter um.</li><li>Mais informação na tela não significa mais resultado.</li><li>O efeito precisa ser medido no seu time, e não presumido.</li></ul>
+<p>E há um ponto que esses estudos não resolvem para quem está no Brasil: o formato com nomes, que foi melhor no segundo, é justamente o que gera processo aqui.</p>
+<h2 id="o-que-a-justica-do-trabalho-tem-decidido">O que a Justiça do Trabalho tem decidido</h2>
+<p>Não existe proibição geral de ranking de vendas. Existem regras para alguns setores e decisões que variam conforme a forma de uso.</p>
+<p><strong>Teleatendimento tem regra expressa.</strong> O <a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-17-anexo-ii-teleatendimento-atualizado-2021.pdf" target="_blank" rel="noopener">Anexo II da NR-17</a>, no item 6.13, veda métodos que causem assédio moral, medo ou constrangimento. Entre os exemplos estão o &quot;estímulo abusivo à competição&quot; e a &quot;exposição pública das avaliações de desempenho dos operadores&quot;. Se o seu time vende por telefone em central de atendimento, comece por aí.</p>
+<p><strong>Bancos podem ter cláusula coletiva.</strong> Em caso <a href="https://www.migalhas.com.br/quentes/447716/banco-que-divulgou-ranking-de-funcionarios-indenizara-por-assedio" target="_blank" rel="noopener">noticiado em janeiro de 2026</a>, a 3ª Vara do Trabalho de Santo André (SP) condenou um banco a pagar R$ 35 mil. Havia e-mails com a produtividade de cada pessoa pelo nome. A decisão citou a cláusula da convenção segundo a qual os bancos &quot;não exporão, publicamente, o ranking individual de seus empregados&quot;.</p>
+<p><strong>Varejo também aparece.</strong> O TRT de Minas manteve <a href="https://sccsa.com.br/expor-ranking-com-resultado-de-vendas-dos-empregados-pode-gerar-indenizacao-por-danos-morais-entenda/" target="_blank" rel="noopener">indenização de R$ 4 mil</a> a um vendedor cujo resultado ficava em planilha à vista de todos, com verde, amarelo e vermelho.</p>
+<p><strong>E há decisão no sentido oposto.</strong> Em 2025, a Segunda Turma do TRT de Goiás <a href="https://www.rotajuridica.com.br/?p=166147" target="_blank" rel="noopener">retirou a condenação de um banco</a> que divulgava o ranking em grupos de WhatsApp. Entendeu que mostrar resultados, por si só, não é assédio quando não há prova de humilhação ou abuso. As políticas de prevenção ao assédio da empresa também contaram.</p>
+<p>O padrão que se repete é a forma: quem vê, com que frequência e o que acontece com quem está embaixo. Antes de publicar qualquer lista com nomes, leia a convenção coletiva da categoria e consulte o jurídico. Sobre o limite entre cobrar e constranger, veja o post sobre <a href="/blog/pressao-por-metas/">pressão por metas</a>.</p>
+<h2 id="a-metrica-muda-quem-ganha">A métrica muda quem ganha</h2>
+<p>Muitos rankings são contestados por um motivo simples: comparam pessoas com condições diferentes. Veja um exemplo fictício, com três vendedores no mesmo mês.</p>
+<div class="tabela-rolagem"><table><thead><tr><th>Vendedor</th><th>Vendeu</th><th>Meta</th><th>% da meta</th><th>Mesmo mês do ano anterior</th><th>Crescimento</th></tr></thead><tbody><tr><td>Ana</td><td>R$ 180 mil</td><td>R$ 200 mil</td><td>90%</td><td>R$ 190 mil</td><td>-5%</td></tr><tr><td>Bruno</td><td>R$ 115 mil</td><td>R$ 100 mil</td><td>115%</td><td>R$ 100 mil</td><td>+15%</td></tr><tr><td>Carla</td><td>R$ 150 mil</td><td>R$ 150 mil</td><td>100%</td><td>R$ 120 mil</td><td>+25%</td></tr></tbody></table></div>
+<p>Por <strong>faturamento</strong>, Ana é a primeira. Por <strong>percentual da meta</strong>, é Bruno. Por <strong>crescimento</strong>, é Carla. São os mesmos dados e três campeões diferentes.</p>
+<p>Ana herdou a maior carteira. Se o painel mostra só faturamento, ela lidera mesmo encolhendo, e os outros dois aprendem que esforço não muda a posição. Antes de escolher a métrica, responda:</p>
+<ol><li><strong>As carteiras são comparáveis?</strong> Se não forem, faturamento bruto mede a carteira, e não o vendedor.</li><li><strong>As metas foram calculadas do mesmo jeito?</strong> Percentual da meta só é justo quando a meta também é.</li><li><strong>As funções são iguais?</strong> Quem abre cliente novo e quem cuida da base não cabem na mesma lista. O post sobre <a href="/blog/hunter-e-farmer/">hunter e farmer</a> ajuda a separar.</li><li><strong>O que a métrica estimula de ruim?</strong> Só volume incentiva desconto. Só cliente novo incentiva venda que não para em pé.</li><li><strong>O mês é longo o bastante?</strong> Com ciclo de venda de 90 dias, ranking semanal de fechamento mostra sorte.</li></ol>
+<h2 id="modelo-de-painel-o-que-fica-em-publico-e-o-que-fica-reservado">Modelo de painel: o que fica em público e o que fica reservado</h2>
+<p>A Agendor sugere, no guia de <a href="https://www.agendor.com.br/blog/gestao-a-vista/" target="_blank" rel="noopener">gestão à vista</a>, mostrar também as ações que levam à venda, como ligações, visitas e propostas, e deixar os indicadores pessoais em visão reservada. Partindo dessa ideia, propomos três camadas:</p>
+<div class="tabela-rolagem"><table><thead><tr><th>Camada</th><th>O que mostra</th><th>Quem vê</th></tr></thead><tbody><tr><td><strong>Time</strong></td><td>Meta coletiva, realizado, funil por etapa, propostas em aberto</td><td>Todos, na TV ou na reunião</td></tr><tr><td><strong>Destaques</strong></td><td>Duas ou três conquistas do período, com o que a pessoa fez</td><td>Todos, com o aceite de quem é citado</td></tr><tr><td><strong>Individual</strong></td><td>Resultado, conversão, atividades e a referência do time</td><td>A própria pessoa e o gestor</td></tr></tbody></table></div>
+<p>Na camada individual, prefira a <strong>referência</strong> à posição. &quot;O grupo que mais converte fecha 3 em cada 10 propostas, e você está em 2&quot; indica um caminho. &quot;Você é o 9º de 12&quot; só indica um lugar. No experimento da Wharton, incluir referências de desempenho ao lado da posição melhorou as vendas em relação a mostrar só a posição, embora sem superar quem não recebia nenhum dos dois.</p>
+<h3 id="regras-para-os-destaques">Regras para os destaques</h3>
+<ul><li>Varie o motivo: maior conversão, cliente recuperado, ajuda decisiva a um colega.</li><li>Conte <strong>como</strong> a pessoa conseguiu, para que os outros possam repetir.</li><li>Nunca complete a lista. Destacar três é reconhecimento; listar doze é mostrar o último.</li></ul>
+<p>O post sobre <a href="/blog/como-reconhecer-colaboradores/">como reconhecer colaboradores</a> traz exemplos de frases específicas.</p>
+<h2 id="como-implantar-em-quatro-semanas">Como implantar em quatro semanas</h2>
+<ol><li><strong>Semana 1: ouça e confira.</strong> Pergunte ao time o que o painel atual ajuda a decidir. Verifique convenção coletiva, carteiras e metas.</li><li><strong>Semana 2: escolha poucas medidas.</strong> Uma de resultado e duas de atividade bastam. Escreva como cada uma é calculada.</li><li><strong>Semana 3: apresente a regra.</strong> Explique o que será público, o que será reservado e a quem reclamar de um dado errado.</li><li><strong>Semana 4: rode e registre o ponto de partida.</strong> Anote conversão, desconto médio, vendas canceladas e saídas de pessoas para comparar depois de três meses.</li></ol>
+<p>Uma fala possível para a semana 3:</p>
+<blockquote><p>&quot;A partir de fevereiro, a tela mostra o resultado do time, não a lista de cada um. Toda segunda vou contar duas ou três coisas que deram certo e como foram feitas. O número de cada pessoa eu trato na nossa conversa individual. Se algum dado estiver errado, me avise no mesmo dia.&quot;</p></blockquote>
+<p>Se você tem equipes parecidas em mais de uma unidade, teste antes de espalhar: mude o painel em uma, mantenha na outra e compare. Foi testando que a empresa do estudo da Wharton decidiu parar de mostrar as posições.</p>
+<h2 id="ja-existe-um-ranking-com-nomes-e-agora">Já existe um ranking com nomes. E agora?</h2>
+<p>Tirar de um dia para o outro, sem explicar, vira boato. Faça em etapas:</p>
+<ul><li><strong>Hoje:</strong> corte cores de reprovação, apelidos, fotos e comentários sobre quem está embaixo. Pare de enviar a lista em grupo de mensagens.</li><li><strong>Nesta quinzena:</strong> converse com quem costuma liderar. São os que mais podem sentir falta. Pergunte que tipo de reconhecimento faria sentido.</li><li><strong>No próximo ciclo:</strong> troque a lista pelo painel em três camadas e leve os números para o <a href="/blog/reuniao-one-on-one/">one on one</a>.</li></ul>
+<p>Pessoas reagem de forma diferente à comparação. Há quem se anime com disputa e quem renda mais com meta própria e retorno constante. O <a href="/tecnologias/pda-assessment/">PDA Assessment</a> ajuda o gestor a enxergar essas diferenças antes de escolher como acompanhar cada um. É também o ponto de partida do programa <a href="/consulting/vendas-comportamental/">Inteligência Comportamental para Vendas</a>, da Grou. Perfil orienta a conversa; não serve para prever quem estará no topo.</p>
+<h2 id="sinais-de-que-o-ranking-esta-atrapalhando">Sinais de que o ranking está atrapalhando</h2>
+<ul><li>Vendedor segura pedido para fechar no mês seguinte.</li><li>Colegas deixam de passar contato ou informação.</li><li>O desconto médio sobe perto do fechamento.</li><li>Os mesmos nomes ocupam o topo há meses e ninguém mais comenta o painel.</li><li>A reunião vira explicação de posição. Nesse caso, retome a pauta de <a href="/blog/reuniao-de-equipe-produtiva/">reunião de equipe produtiva</a>.</li></ul>
+<p>Dois ou mais sinais são motivo para rever a métrica ou o formato, antes de aumentar o prêmio.</p>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="ranking-de-vendas-e-proibido-por-lei">Ranking de vendas é proibido por lei?</h3>
+<p>Não há proibição geral. O Anexo II da NR-17 veda a exposição pública das avaliações de desempenho no teleatendimento, e convenções coletivas podem trazer regra própria, como em decisão envolvendo bancos. Nos demais casos, a Justiça olha a forma de uso.</p>
+<h3 id="posso-mandar-o-ranking-no-grupo-de-whatsapp-do-time">Posso mandar o ranking no grupo de WhatsApp do time?</h3>
+<p>É melhor não. Há decisão que aceitou a prática por falta de prova de humilhação, mas ela só veio no recurso, depois de uma condenação em primeiro grau. No grupo, envie o resultado coletivo e os destaques.</p>
+<h3 id="ranking-sem-nomes-resolve-o-problema">Ranking sem nomes resolve o problema?</h3>
+<p>Reduz a exposição, mas não resolve tudo. Em time pequeno, todos descobrem quem é quem. Além disso, na pesquisa publicada no <em>Journal of Marketing</em>, o formato sem nomes aumentou o alcance da meta e também a rotatividade.</p>
+<h3 id="qual-e-a-melhor-metrica-para-um-ranking-de-vendas">Qual é a melhor métrica para um ranking de vendas?</h3>
+<p>Depende do que é comparável no seu time. Com carteiras parecidas, faturamento serve. Com carteiras diferentes, use percentual da meta ou crescimento, e acompanhe junto uma medida de qualidade, como desconto médio ou vendas canceladas.</p>
+<h3 id="campanha-de-vendas-com-premio-pode-ter-ranking">Campanha de vendas com prêmio pode ter ranking?</h3>
+<p>Pode ser desenhada sem ele. Premie todos que atingirem um patamar definido, em vez de só os primeiros colocados. Assim, um vendedor não precisa que o outro perca para ganhar. Valide as regras do prêmio com o jurídico e o financeiro.</p>
+      <section class="bp-fontes"><h2>Fontes e referências</h2><ol><li><a href="https://bellarmine.lmu.edu/media/bcla/departments/economics/documents/Rank%20Incentives.pdf" target="_blank" rel="noopener">Iwan Barankay (Wharton), Rank Incentives, Evidence from a Randomized Workplace Experiment (07/07/2012)</a></li><li><a href="https://www.ama.org/2024/09/17/do-performance-rankings-actually-motivate-salespeople/" target="_blank" rel="noopener">American Marketing Association, Do performance rankings actually motivate salespeople? (17/09/2024), sobre Ahearne, Pourmasoudi, Atefi e Lam, Journal of Marketing</a></li><li><a href="https://knowledge.wharton.upenn.edu/article/why-its-sometimes-better-not-to-tell-employees-where-they-stand/" target="_blank" rel="noopener">Knowledge at Wharton, Why It's Sometimes Better Not to Tell Employees Where They Stand (04/09/2015)</a></li><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-17-anexo-ii-teleatendimento-atualizado-2021.pdf" target="_blank" rel="noopener">Ministério do Trabalho e Emprego, NR-17, Anexo II (teleatendimento), item 6.13</a></li><li><a href="https://www.migalhas.com.br/quentes/447716/banco-que-divulgou-ranking-de-funcionarios-indenizara-por-assedio" target="_blank" rel="noopener">Migalhas, Banco que divulgou ranking de funcionários indenizará por assédio (12/01/2026)</a></li><li><a href="https://www.rotajuridica.com.br/?p=166147" target="_blank" rel="noopener">Rota Jurídica, Divulgação interna de rankings de produtividade não configura, por si só, assédio moral, decide TRT-GO (01/11/2025)</a></li><li><a href="https://sccsa.com.br/expor-ranking-com-resultado-de-vendas-dos-empregados-pode-gerar-indenizacao-por-danos-morais-entenda/" target="_blank" rel="noopener">SCC, Expor ranking com resultado de vendas dos empregados pode gerar indenização (09/03/2022)</a></li><li><a href="https://www.agendor.com.br/blog/gestao-a-vista/" target="_blank" rel="noopener">Agendor, Gestão à vista</a></li></ol></section>
+      <aside class="bp-cta">
+        <strong>Quer aplicar isso no seu time?</strong>
+        <p>A Grou combina análise comportamental, programas de liderança e diagnóstico de clima para transformar dado em decisão sobre pessoas.</p>
+        <a class="bp-botao" href="/contato/">Falar com um especialista</a>
+      </aside>
+    </div>
+  </div>
+  <section class="bp-wrap bp-relacionados"><h2>Continue lendo</h2><div class="bp-lista"><a class="bp-cartao" href="/blog/hunter-e-farmer/">
+  <img src="/blog/hunter-e-farmer/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Times e vendas</span>
+  <h3>Hunter e farmer: como dividir a carteira e passar o cliente sem perdê-lo</h3>
+  <p>Hunter e farmer: quando separar as funções, como dividir a carteira, checklist de passagem do cliente e o que a pesquisa diz sobre perfil e incentivo.</p>
+  <span class="bp-meta">16 de dezembro de 2026 · 10 min de leitura</span>
+</a><a class="bp-cartao" href="/blog/matriz-raci-para-equipes/">
+  <img src="/blog/matriz-raci-para-equipes/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Times e vendas</span>
+  <h3>Matriz RACI para equipes: como combinar quem faz o quê na rotina</h3>
+  <p>Matriz RACI para equipes: como montar para a rotina do time (não só para projetos), com exemplo pronto, erros comuns e roteiro de reunião de 60 minutos.</p>
+  <span class="bp-meta">12 de dezembro de 2026 · 9 min de leitura</span>
+</a><a class="bp-cartao" href="/blog/perfil-comportamental-em-vendas/">
+  <img src="/blog/perfil-comportamental-em-vendas/capa.jpg" alt="" loading="lazy" width="1200" height="630">
+  <span class="bp-cat">Times e vendas</span>
+  <h3>Perfil comportamental em vendas: o que observar ao montar o time</h3>
+  <p>Perfil comportamental em vendas: o que a pesquisa mostra, que comportamento cada função comercial pede e como cruzar perfil e resultado sem rotular ninguém.</p>
+  <span class="bp-meta">30 de novembro de 2026 · 9 min de leitura</span>
+</a></div></section>
+</article>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-interno">
+    <div class="rodape-cta" data-reveal="up">
+      <h3>Toda grande decisão sobre pessoas <b>começa com o dado certo</b>.</h3>
+      <p class="lead" style="margin:0 auto 26px;color:rgba(255,255,255,.62)">Fale com um especialista da Grou e veja a gestão comportamental aplicada ao seu contexto.</p>
+      <div class="pilha centro">
+        <a class="btn btn-primario" href="/contato/">Solicitar demonstração <svg class="seta-btn" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11"/><path d="M9 3.5 13.5 8 9 12.5"/></svg></a>
+        <a class="btn btn-vidro" href="https://wa.me/5551991892049" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="rodape-topo">
+      <div class="rodape-sobre">
+        <a class="marca" href="/" aria-label="Grou · página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450.21 194.46" role="img"><title>Grou</title> <path fill="currentColor" d="M 285.527344 105.605469 C 264.746094 105.605469 248.460938 89.453125 248.460938 68.808594 C 248.460938 48.167969 265.082031 31.742188 285.527344 31.742188 C 305.96875 31.742188 322.324219 48.367188 322.324219 68.808594 C 322.324219 89.253906 305.8125 105.605469 285.527344 105.605469 M 104.371094 90.996094 C 102.625 93.390625 100.609375 95.585938 98.347656 97.519531 C 96.503906 99.203125 94.328125 100.699219 91.945312 101.988281 C 86.441406 105.078125 80.078125 106.902344 73.296875 107.074219 L 73.097656 107.074219 C 72.816406 107.074219 72.179688 107.082031 72.128906 107.082031 C 72.078125 107.082031 71.363281 107.074219 71.363281 107.074219 C 70.964844 107.074219 70.554688 107.0625 70.15625 107.042969 C 60.503906 106.773438 52.246094 103.023438 45.992188 97.378906 C 38.003906 90.449219 32.980469 80.40625 32.980469 69.238281 C 32.980469 68.398438 33.019531 67.574219 33.066406 66.746094 C 33.386719 57.839844 37.445312 49.042969 44.398438 42.300781 C 51.667969 35.273438 61.308594 31.371094 71.523438 31.371094 L 72.230469 31.371094 C 85.484375 31.371094 97.238281 37.773438 104.351562 47.46875 L 104.351562 90.976562 Z M 445.273438 1.046875 L 420.113281 1.046875 C 417.949219 1.046875 416.203125 2.800781 416.203125 4.957031 L 416.203125 84.097656 C 416.203125 95.316406 407.058594 104.441406 395.820312 104.441406 C 384.582031 104.441406 375.4375 95.316406 375.4375 84.097656 L 375.4375 4.765625 C 375.4375 2.601562 373.683594 0.859375 371.527344 0.859375 L 346.367188 0.859375 C 344.214844 0.859375 342.460938 2.613281 342.460938 4.765625 L 342.460938 33.515625 C 330.511719 13.460938 308.664062 0 283.792969 0 C 269.640625 0 256.476562 4.328125 245.539062 11.6875 L 244.628906 12.40625 C 234.597656 4.558594 222.113281 0.140625 209.089844 0.140625 C 196.066406 0.140625 182.992188 4.875 173.121094 12.773438 C 165.847656 5.046875 155.546875 0.210938 144.128906 0.210938 C 131.214844 0.210938 119.71875 6.390625 112.4375 15.957031 L 108.867188 12.804688 C 98.445312 5.007812 87.15625 0 69.738281 0 L 69.117188 0 C 31.074219 0 0.230469 30.84375 0.230469 68.890625 C 0.230469 106.933594 31.074219 137.777344 69.117188 137.777344 L 70.832031 137.777344 C 82.601562 137.777344 93.808594 134.496094 103.832031 128.304688 C 104.359375 151.160156 90.859375 161.910156 72.21875 161.910156 C 60.882812 161.910156 50.558594 157.683594 42.332031 149.722656 C 41.476562 148.917969 40.347656 148.507812 39.25 148.507812 C 38.253906 148.507812 37.265625 148.816406 36.4375 149.496094 L 17.890625 164.503906 C 16.066406 165.960938 15.796875 168.550781 17.242188 170.335938 C 31.3125 187.730469 54.859375 193.921875 72.230469 193.921875 C 114.292969 193.921875 137.628906 168.152344 137 126.917969 L 137 38.621094 C 137.65625 35.28125 140.609375 32.75 144.140625 32.75 C 148.160156 32.75 151.417969 36.011719 151.417969 40.027344 L 151.417969 132.054688 C 151.417969 134.386719 153.382812 136.28125 155.765625 136.28125 L 179.601562 136.28125 C 182.015625 136.28125 183.96875 134.386719 183.96875 132.054688 L 183.96875 57.640625 C 184.058594 43.859375 195.296875 32.679688 209.097656 32.679688 C 214.105469 32.679688 218.921875 34.183594 223 36.886719 C 217.996094 46.441406 215.152344 57.289062 215.152344 68.800781 C 215.152344 106.59375 245.957031 137.339844 283.8125 137.339844 C 309.839844 137.339844 332.527344 122.6875 344.074219 101.148438 L 344.832031 99.78125 C 351.554688 121.550781 371.867188 137.417969 395.832031 137.417969 C 425.25 137.417969 449.191406 113.496094 449.191406 84.097656 L 449.191406 4.957031 C 449.191406 2.792969 447.4375 1.046875 445.285156 1.046875 Z M 445.273438 1.046875 "/> </svg></a>
+        <p>Um ecossistema de soluções para gestão de pessoas. Representante exclusiva do PDA International no Brasil.</p>
+        <div class="rodape-sociais">
+          <a href="https://www.instagram.com/grou_gp/" target="_blank" rel="noopener" aria-label="Instagram da Grou"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.linkedin.com/company/grou-gp/" target="_blank" rel="noopener" aria-label="LinkedIn da Grou"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9.5 9h3.8v1.7h.05c.53-1 1.83-2.05 3.76-2.05 4.02 0 4.76 2.6 4.76 5.98V21h-4v-5.5c0-1.3-.02-3-1.85-3-1.86 0-2.14 1.44-2.14 2.9V21h-4z"/></svg></a>
+          <a href="https://www.facebook.com/grougp" target="_blank" rel="noopener" aria-label="Facebook da Grou"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.54-1.5h1.65V3.63c-.29-.04-1.27-.13-2.4-.13-2.38 0-4 1.45-4 4.11V9.9H7.5V13h2.79v8z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Consulting</h4>
+        <ul><li><a href="/consulting/master-lider/">Master Líder</a></li><li><a href="/consulting/lider-360/">Líder 360°</a></li><li><a href="/consulting/nr1-liderancas/">NR-1 aplicada às Lideranças</a></li><li><a href="/consulting/capacitacao-pda/">Capacitação Analista Comportamental PDA</a></li><li><a href="/consulting/pda-para-lideres/">PDA para Líderes</a></li><li><a href="/consulting/">Ver os 17 serviços</a></li></ul>
+      </div>
+      <div class="rodape-col">
+        <h4>Ecossistema</h4>
+        <ul><li><a href="/consulting/">Consulting</a></li><li><a href="/tecnologias/">Tecnologias de Assessment</a></li><li><a href="/coaching/">Coaching</a></li><li><a href="/academy/">Grou Academy</a></li><li><a href="/recrutamento-e-selecao/">Recrutamento e Seleção</a></li><li><a href="/blog/">Blog</a></li></ul>
+      </div>
+      <div class="rodape-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="tel:+555130623373">(51) 3062-3373</a></li>
+          <li><a href="https://wa.me/5551991892049" target="_blank" rel="noopener">(51) 99189-2049</a></li>
+          <li><a href="mailto:atendimento@grougp.com.br">atendimento@grougp.com.br</a></li>
+          <li style="color:rgba(255,255,255,.5);font-size:13px;line-height:1.7;margin-top:14px">Av. Sen. Tarso Dutra, 565 &middot; Sala 304<br>Petrópolis &middot; Porto Alegre/RS &middot; 90690-140</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <span>&copy; <span data-ano>2026</span> Grou Gestão de Pessoas. Todos os direitos reservados.</span>
+      <span style="display:flex;gap:22px;flex-wrap:wrap">
+        <a href="https://conteudo.grougp.com.br/politica-de-privacidade-grou" target="_blank" rel="noopener">Política de privacidade</a>
+        <a href="#cookies" data-cookies>Preferências de cookies</a>
+        <a href="/academy/">Grou Academy</a>
+        <a href="https://selfguru.com.br/" target="_blank" rel="noopener">Self Guru</a>
+      </span>
+    </div>
+    <p class="rodape-empresa">Grou Inovação para Gestão de Pessoas Ltda. &middot; CNPJ 06.934.208/0001-64 &middot; Av. Senador Tarso Dutra, 565, Sala 304, Petrópolis, Porto Alegre/RS, <span>CEP 90690-140</span> &middot; <a href="mailto:contato@grougp.com.br">contato@grougp.com.br</a> &middot; <a href="https://wa.me/5551926344839" target="_blank" rel="noopener">WhatsApp (51) 92634-4839</a></p>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5551991892049" target="_blank" rel="noopener" aria-label="Falar com a Grou no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2.4c-5.3 0-9.6 4.3-9.6 9.6 0 1.7.44 3.34 1.29 4.79L2.4 21.6l4.95-1.3a9.56 9.56 0 0 0 4.69 1.2c5.3 0 9.6-4.3 9.6-9.6s-4.3-9.5-9.6-9.5zm0 17.56c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.03.79.81-2.95-.2-.31a7.95 7.95 0 1 1 6.97 3.81z"/></svg>
+</a>
+
+<script src="/assets/js/grou.js?v=ae3e13b3" defer></script>
+<script src="/assets/js/google-eventos.js?v=3"></script>
+<script src="/assets/js/meta-eventos.js?v=2"></script>
+</body>
+</html>

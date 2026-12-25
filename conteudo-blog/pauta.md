@@ -62,7 +62,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Autoavaliação e nota do gestor muito diferentes: roteiro da conversa de devolutiva (sequência do post de 19/12 sobre autoavaliação) · pilar Liderança
 - Limites de decisão do colaborador: o que a pessoa decide sozinha, decide e avisa, ou traz antes (sequência do post de 19/12 à tarde sobre alinhamento de expectativas) · pilar Liderança
 - Gestor sem clareza da própria diretoria: como pedir prioridades para cima (Conquer In Company 2026: quase 9 em 10 líderes conduzem mudanças sem clareza) · pilar Liderança ou Desenvolvimento
-- Ranking de vendas e gestão à vista: como mostrar resultado sem expor pessoas (Folhapress 29/09/2026: banco proibido de divulgar ranking nominal) · pilar Times e vendas
 - Meta de aprendizagem x meta de resultado: quando usar cada uma no PDI (Ordóñez et al., Goals Gone Wild, 2009) · pilar Desenvolvimento
 - Brainstorming silencioso: como o gestor tira ideias de quem não fala em reunião (Rogelberg, Wharton 2019; sequência do post de 20/12 à tarde sobre reunião de equipe) · pilar Times e vendas ou Análise comportamental
 - Reunião de resultados do time comercial: o que mostrar ao grupo e o que tratar na conversa individual (sequência dos posts de 20/12) · pilar Times e vendas
@@ -83,3 +82,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Viés de afinidade: quando o gestor avalia melhor quem se parece com ele (exige estudo primário aberto) · pilar Análise comportamental ou Desenvolvimento
 - Opção "neutro" na escala da pesquisa de clima: manter ou tirar, e o que acontece com a comparação entre anos (Miranda, UFRJ, 2020; exige fonte primária sobre escalas; sequência do post de 25/12) · pilar Clima e engajamento
 - Grupo focal depois da pesquisa de clima: roteiro, quem conduz e o que registrar (sequência do post de 25/12) · pilar Clima e engajamento
+- Campanha de vendas com prêmio por patamar em vez de colocação: regras, prazo e o que validar com o jurídico (sequência do post de 25/12 à tarde sobre ranking de vendas) · pilar Times e vendas
+- Como dividir carteiras de clientes de forma justa entre vendedores: potencial, histórico e regra de revisão (sequência do post de 25/12 à tarde) · pilar Times e vendas

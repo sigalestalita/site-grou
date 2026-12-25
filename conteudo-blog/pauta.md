@@ -69,7 +69,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Prorrogação do contrato de experiência como ferramenta de desenvolvimento: o que combinar nos dias extras (sequência do post de 21/12 sobre avaliação do período de experiência) · pilar Desenvolvimento
 - Cláusula asseguratória no contrato de experiência: quando o RH usa e o que muda na dispensa (art. 481 da CLT; exige fonte jurídica primária adicional) · pilar Recrutamento e seleção
 - Dados demográficos na pesquisa de clima: quais perguntar sem quebrar o anonimato (faixas de tempo de casa e idade, grupo mínimo para relatório; exige fonte primária aberta; sequência do post de 21/12 à tarde sobre perguntas da pesquisa de clima) · pilar Clima e engajamento
-- Pesquisa de clima em empresa pequena (menos de 50 pessoas): o que muda no questionário, no relatório e no anonimato · pilar Clima e engajamento
 - Política de contraproposta em uma página: alçada, limite, quem aprova e o que registrar (sequência do post de 22/12 sobre contraproposta) · pilar Liderança
 - Remuneração do especialista: como conferir a distância salarial entre trilha técnica e gestão (Kellogg 2026: 32% na base, 63% no topo; exige dado brasileiro; sequência do post de 22/12 à tarde sobre carreira em Y) · pilar Desenvolvimento ou People analytics
 - Especialista que forma outras pessoas: como montar um programa de mentoria técnica interna (sequência do post de 22/12 à tarde) · pilar Desenvolvimento
@@ -82,3 +81,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como o líder conta ao time o resultado do próprio Feedback 360: roteiro da reunião (Walker e Smither, 1999; Coutifaris e Grant, 2022) · pilar Desenvolvimento
 - Escala de avaliação com comportamentos descritos: como escrever o que diferencia as notas 2, 3 e 4 (sequência do post de 24/12 à tarde sobre efeito halo; exige fonte primária sobre escalas ancoradas) · pilar Desenvolvimento
 - Viés de afinidade: quando o gestor avalia melhor quem se parece com ele (exige estudo primário aberto) · pilar Análise comportamental ou Desenvolvimento
+- Opção "neutro" na escala da pesquisa de clima: manter ou tirar, e o que acontece com a comparação entre anos (Miranda, UFRJ, 2020; exige fonte primária sobre escalas; sequência do post de 25/12) · pilar Clima e engajamento
+- Grupo focal depois da pesquisa de clima: roteiro, quem conduz e o que registrar (sequência do post de 25/12) · pilar Clima e engajamento

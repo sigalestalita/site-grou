@@ -110,6 +110,7 @@ Artigos práticos para RH e líderes sobre liderança, análise comportamental, 
 
 ### People analytics
 
+- [Custo do turnover: como calcular sem inflar a conta](https://grougp.com.br/blog/custo-do-turnover/): Aprenda a calcular o custo do turnover em quatro blocos, com exemplo em reais, o que não deve entrar na conta e como apresentar o número à diretoria.
 - [RH data-driven: como usar dados comportamentais com critério](https://grougp.com.br/blog/rh-data-driven-dados-comportamentais/): Um RH data-driven cruza dados comportamentais com resultados para decidir melhor. Veja quais dados usar, um modelo de análise, limites éticos e a LGPD.
 - [People analytics no RH: o que é e como começar](https://grougp.com.br/blog/people-analytics-no-rh/): Entenda o que é people analytics no RH, os 4 níveis de análise, um exemplo real e um plano de 90 dias para começar com os dados que sua empresa já tem.
 - [KPIs de people analytics: quais acompanhar e como](https://grougp.com.br/blog/people-analytics-kpis/): Veja os KPIs de people analytics que valem a pena, com fórmula, frequência e decisão ligada a cada um, mais um checklist para montar o painel de RH.

@@ -86,3 +86,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como dividir carteiras de clientes de forma justa entre vendedores: potencial, histórico e regra de revisão (sequência do post de 25/12 à tarde) · pilar Times e vendas
 - Tempo de rampa por cargo: como medir quando a pessoa nova passa a render, com marcos por mês (sequência do post de 26/12 sobre custo do turnover; exige fonte primária) · pilar People analytics
 - Turnover por gestor: como ler o dado sem transformar em caça a culpados, com cuidado para times pequenos (sequência do post de 26/12) · pilar People analytics ou Liderança
+- Mensagem escrita, áudio ou conversa: como o time combina o canal para cada assunto (Kruger et al., 2005; exige estudo recente sobre mensagens de texto; sequência do post de 26/12 à tarde sobre comunicação entre perfis) · pilar Times e vendas
+- Como checar entendimento sem parecer desconfiança: perguntas para o fim de um pedido (sequência do post de 26/12 à tarde) · pilar Liderança

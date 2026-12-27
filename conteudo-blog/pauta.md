@@ -89,3 +89,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como checar entendimento sem parecer desconfiança: perguntas para o fim de um pedido (sequência do post de 26/12 à tarde) · pilar Liderança
 - Gestor que segura talentos: como o RH identifica e o que muda na meta e na avaliação dele (Haegele: 75% dos gestores relatam a prática; sequência do post de 27/12 sobre processo seletivo interno) · pilar Liderança
 - Amostra de trabalho na seleção: como montar um caso curto por cargo e dar nota (sequência do post de 27/12; exige estudo primário aberto) · pilar Recrutamento e seleção
+- Gestor que discorda da decisão da diretoria: como representar a mudança sem mentir para o time (sequência do post de 27/12 à tarde sobre comunicar mudanças) · pilar Liderança
+- Troca de gestor: o que o RH comunica ao time e a passagem de informações entre quem sai e quem entra (sequência do post de 27/12 à tarde) · pilar Liderança
+- Comunicar uma nova ferramenta de IA ao time: o que muda no trabalho de cada um (exige fonte brasileira) · pilar Liderança ou NR-1 e liderança

@@ -81,7 +81,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Opção "neutro" na escala da pesquisa de clima: manter ou tirar, e o que acontece com a comparação entre anos (Miranda, UFRJ, 2020; exige fonte primária sobre escalas; sequência do post de 25/12) · pilar Clima e engajamento
 - Grupo focal depois da pesquisa de clima: roteiro, quem conduz e o que registrar (sequência do post de 25/12) · pilar Clima e engajamento
 - Campanha de vendas com prêmio por patamar em vez de colocação: regras, prazo e o que validar com o jurídico (sequência do post de 25/12 à tarde sobre ranking de vendas) · pilar Times e vendas
-- Como dividir carteiras de clientes de forma justa entre vendedores: potencial, histórico e regra de revisão (sequência do post de 25/12 à tarde) · pilar Times e vendas
 - Tempo de rampa por cargo: como medir quando a pessoa nova passa a render, com marcos por mês (sequência do post de 26/12 sobre custo do turnover; exige fonte primária) · pilar People analytics
 - Turnover por gestor: como ler o dado sem transformar em caça a culpados, com cuidado para times pequenos (sequência do post de 26/12) · pilar People analytics ou Liderança
 - Mensagem escrita, áudio ou conversa: como o time combina o canal para cada assunto (Kruger et al., 2005; exige estudo recente sobre mensagens de texto; sequência do post de 26/12 à tarde sobre comunicação entre perfis) · pilar Times e vendas
@@ -93,3 +92,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Comunicar uma nova ferramenta de IA ao time: o que muda no trabalho de cada um (exige fonte brasileira) · pilar Liderança ou NR-1 e liderança
 - Programa de mentoria interna: como formar pares, por quanto tempo e o que medir (exige fonte primária; sequência do post de 28/12) · pilar Desenvolvimento
 - Quantos avaliadores são necessários para decidir uma promoção (Salgado e Moscoso, 2019: três ou mais supervisores; sequência do post de 28/12 sobre escala de avaliação) · pilar Desenvolvimento ou People analytics
+- Contratar mais um vendedor ou redistribuir a carteira: como decidir pela conta de horas (sequência do post de 28/12 à tarde sobre dividir carteira; exige fonte primária sobre dimensionamento) · pilar Times e vendas
+- Vendedor saiu: plano das duas primeiras semanas para proteger os clientes dele (Journal of Marketing, 2017 e 2019; sequência do post de 28/12 à tarde) · pilar Times e vendas

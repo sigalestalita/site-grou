@@ -77,7 +77,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Rede de ex-funcionários: como manter contato com quem saiu bem, sem virar grupo abandonado (Keller et al.; exige fonte aberta sobre programas de alumni) · pilar Recrutamento e seleção ou Clima e engajamento
 - Líder que se defende ao ouvir crítica: como o RH trabalha a reação em treinamento (sequência do post de 24/12 sobre pedir feedback) · pilar Desenvolvimento
 - Como o líder conta ao time o resultado do próprio Feedback 360: roteiro da reunião (Walker e Smither, 1999; Coutifaris e Grant, 2022) · pilar Desenvolvimento
-- Escala de avaliação com comportamentos descritos: como escrever o que diferencia as notas 2, 3 e 4 (sequência do post de 24/12 à tarde sobre efeito halo; exige fonte primária sobre escalas ancoradas) · pilar Desenvolvimento
 - Viés de afinidade: quando o gestor avalia melhor quem se parece com ele (exige estudo primário aberto) · pilar Análise comportamental ou Desenvolvimento
 - Opção "neutro" na escala da pesquisa de clima: manter ou tirar, e o que acontece com a comparação entre anos (Miranda, UFRJ, 2020; exige fonte primária sobre escalas; sequência do post de 25/12) · pilar Clima e engajamento
 - Grupo focal depois da pesquisa de clima: roteiro, quem conduz e o que registrar (sequência do post de 25/12) · pilar Clima e engajamento
@@ -92,3 +91,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Gestor que discorda da decisão da diretoria: como representar a mudança sem mentir para o time (sequência do post de 27/12 à tarde sobre comunicar mudanças) · pilar Liderança
 - Troca de gestor: o que o RH comunica ao time e a passagem de informações entre quem sai e quem entra (sequência do post de 27/12 à tarde) · pilar Liderança
 - Comunicar uma nova ferramenta de IA ao time: o que muda no trabalho de cada um (exige fonte brasileira) · pilar Liderança ou NR-1 e liderança
+- Programa de mentoria interna: como formar pares, por quanto tempo e o que medir (exige fonte primária; sequência do post de 28/12) · pilar Desenvolvimento
+- Quantos avaliadores são necessários para decidir uma promoção (Salgado e Moscoso, 2019: três ou mais supervisores; sequência do post de 28/12 sobre escala de avaliação) · pilar Desenvolvimento ou People analytics

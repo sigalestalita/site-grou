@@ -78,7 +78,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como o líder conta ao time o resultado do próprio Feedback 360: roteiro da reunião (Walker e Smither, 1999; Coutifaris e Grant, 2022) · pilar Desenvolvimento
 - Viés de afinidade: quando o gestor avalia melhor quem se parece com ele (exige estudo primário aberto) · pilar Análise comportamental ou Desenvolvimento
 - Opção "neutro" na escala da pesquisa de clima: manter ou tirar, e o que acontece com a comparação entre anos (Miranda, UFRJ, 2020; exige fonte primária sobre escalas; sequência do post de 25/12) · pilar Clima e engajamento
-- Grupo focal depois da pesquisa de clima: roteiro, quem conduz e o que registrar (sequência do post de 25/12) · pilar Clima e engajamento
 - Campanha de vendas com prêmio por patamar em vez de colocação: regras, prazo e o que validar com o jurídico (sequência do post de 25/12 à tarde sobre ranking de vendas) · pilar Times e vendas
 - Tempo de rampa por cargo: como medir quando a pessoa nova passa a render, com marcos por mês (sequência do post de 26/12 sobre custo do turnover; exige fonte primária) · pilar People analytics
 - Turnover por gestor: como ler o dado sem transformar em caça a culpados, com cuidado para times pequenos (sequência do post de 26/12) · pilar People analytics ou Liderança
@@ -95,3 +94,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Vendedor saiu: plano das duas primeiras semanas para proteger os clientes dele (Journal of Marketing, 2017 e 2019; sequência do post de 28/12 à tarde) · pilar Times e vendas
 - Alçadas de aprovação: como revisar, por risco, o que precisa passar pelo gestor (sequência do post de 29/12 sobre gestor microgerenciador) · pilar Liderança ou Times e vendas
 - Por que o treinamento de líderes se perde na rotina e o que o RH faz nas semanas seguintes (Yong, Roche e Sutton; Tafvelin et al., 2019; sequência do post de 29/12) · pilar Desenvolvimento
+- Comitê de clima: quem participa, o que decide e com que frequência se reúne (CAPES 2011 recomendou um; sequência do post de 29/12 à tarde sobre grupo focal; exige fonte adicional) · pilar Clima e engajamento
+- Baixa adesão a convites de escuta: o que a ausência diz e como refazer o convite (CAPES 2011: 37 de 60 participaram; sequência do post de 29/12 à tarde) · pilar Clima e engajamento

@@ -18,7 +18,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Segurança psicológica na equipe: o que o líder faz na prática (sem invadir saúde emocional, que é do Lumi) · pilar Liderança
 - Onboarding de novos gestores: programa do RH para os primeiros 90 dias (Conquer In Company 2026: 78% assumiram sem formação suficiente) · pilar Desenvolvimento
 - Valores da empresa em comportamentos observáveis: oficina com gestores para escrever o que se espera · pilar Clima e engajamento ou Recrutamento e seleção
-- Como delegar sem microgerenciar: sinais de microgestão e como o RH aborda o gestor (sequência do post de 03/12) · pilar Liderança
 - Gestor sobrecarregado de operação: como o RH ajuda a redesenhar a agenda da média liderança (Crescimentum 2026: 76% com desvio de função) · pilar Liderança ou Desenvolvimento
 - IA e liderança: o que o gestor deixa de ensinar quando faz tudo sozinho com a ferramenta (Afferolab e Tera 2026) · pilar Liderança
 - Engajamento da base x engajamento da liderança (Engaja S/A 2026: 28% entre colaboradores, 67% entre executivos): o que o gestor do meio faz com essa distância · pilar Liderança ou Clima e engajamento
@@ -94,3 +93,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Quantos avaliadores são necessários para decidir uma promoção (Salgado e Moscoso, 2019: três ou mais supervisores; sequência do post de 28/12 sobre escala de avaliação) · pilar Desenvolvimento ou People analytics
 - Contratar mais um vendedor ou redistribuir a carteira: como decidir pela conta de horas (sequência do post de 28/12 à tarde sobre dividir carteira; exige fonte primária sobre dimensionamento) · pilar Times e vendas
 - Vendedor saiu: plano das duas primeiras semanas para proteger os clientes dele (Journal of Marketing, 2017 e 2019; sequência do post de 28/12 à tarde) · pilar Times e vendas
+- Alçadas de aprovação: como revisar, por risco, o que precisa passar pelo gestor (sequência do post de 29/12 sobre gestor microgerenciador) · pilar Liderança ou Times e vendas
+- Por que o treinamento de líderes se perde na rotina e o que o RH faz nas semanas seguintes (Yong, Roche e Sutton; Tafvelin et al., 2019; sequência do post de 29/12) · pilar Desenvolvimento

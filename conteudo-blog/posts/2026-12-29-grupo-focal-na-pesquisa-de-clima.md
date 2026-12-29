@@ -101,7 +101,7 @@ O artigo da USP sugere de três a cinco tópicos no roteiro. Para 90 minutos, pr
 6. **Fechamento (10 min).** O relator lê os temas anotados e o grupo corrige.
    "Ficou algo de fora? O que entendemos errado?"
 
-O passo 3 parece detalhe, mas protege o resultado. Em experimentos sobre geração de ideias, [Diehl e Stroebe](https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/wintersemester2011-12/seminarthemenfelderdersozialpsychologie/08_diehl_stoebe_productivityloss-brainstorming_jpsp1987.pdf) concluíram que esperar a vez de falar explica a maior parte da perda de produtividade dos grupos. Escrever antes diminui essa espera e evita que a primeira opinião puxe as outras.
+A escrita individual parece detalhe, mas protege o resultado. Em experimentos sobre geração de ideias, [Diehl e Stroebe](https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/wintersemester2011-12/seminarthemenfelderdersozialpsychologie/08_diehl_stoebe_productivityloss-brainstorming_jpsp1987.pdf) concluíram que esperar a vez de falar explica a maior parte da perda de produtividade dos grupos. Escrever antes diminui essa espera e evita que a primeira opinião puxe as outras.
 
 ### Perguntas para trocar
 - Em vez de "vocês confiam na liderança?", use "quando surge um problema, para quem vocês levam primeiro, e por quê?".

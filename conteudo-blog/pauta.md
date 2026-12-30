@@ -84,7 +84,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Mensagem escrita, áudio ou conversa: como o time combina o canal para cada assunto (Kruger et al., 2005; exige estudo recente sobre mensagens de texto; sequência do post de 26/12 à tarde sobre comunicação entre perfis) · pilar Times e vendas
 - Como checar entendimento sem parecer desconfiança: perguntas para o fim de um pedido (sequência do post de 26/12 à tarde) · pilar Liderança
 - Gestor que segura talentos: como o RH identifica e o que muda na meta e na avaliação dele (Haegele: 75% dos gestores relatam a prática; sequência do post de 27/12 sobre processo seletivo interno) · pilar Liderança
-- Amostra de trabalho na seleção: como montar um caso curto por cargo e dar nota (sequência do post de 27/12; exige estudo primário aberto) · pilar Recrutamento e seleção
 - Gestor que discorda da decisão da diretoria: como representar a mudança sem mentir para o time (sequência do post de 27/12 à tarde sobre comunicar mudanças) · pilar Liderança
 - Troca de gestor: o que o RH comunica ao time e a passagem de informações entre quem sai e quem entra (sequência do post de 27/12 à tarde) · pilar Liderança
 - Comunicar uma nova ferramenta de IA ao time: o que muda no trabalho de cada um (exige fonte brasileira) · pilar Liderança ou NR-1 e liderança
@@ -96,3 +95,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Por que o treinamento de líderes se perde na rotina e o que o RH faz nas semanas seguintes (Yong, Roche e Sutton; Tafvelin et al., 2019; sequência do post de 29/12) · pilar Desenvolvimento
 - Comitê de clima: quem participa, o que decide e com que frequência se reúne (CAPES 2011 recomendou um; sequência do post de 29/12 à tarde sobre grupo focal; exige fonte adicional) · pilar Clima e engajamento
 - Baixa adesão a convites de escuta: o que a ausência diz e como refazer o convite (CAPES 2011: 37 de 60 participaram; sequência do post de 29/12 à tarde) · pilar Clima e engajamento
+- Conversa de defesa do teste prático: como perguntar sobre as escolhas do candidato quando ele usou IA (sequência do post de 30/12; exige estudo primário aberto) · pilar Recrutamento e seleção
+- Retorno ao candidato não aprovado: modelos de mensagem por etapa e o que não escrever (sequência do post de 30/12; exige fonte primária) · pilar Recrutamento e seleção
+- Como definir pesos entre teste, entrevista e perfil na decisão final de contratação (Sackett et al., 2022 e 2023; sequência do post de 30/12) · pilar Recrutamento e seleção ou People analytics

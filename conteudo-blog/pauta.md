@@ -87,7 +87,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Gestor que discorda da decisão da diretoria: como representar a mudança sem mentir para o time (sequência do post de 27/12 à tarde sobre comunicar mudanças) · pilar Liderança
 - Troca de gestor: o que o RH comunica ao time e a passagem de informações entre quem sai e quem entra (sequência do post de 27/12 à tarde) · pilar Liderança
 - Comunicar uma nova ferramenta de IA ao time: o que muda no trabalho de cada um (exige fonte brasileira) · pilar Liderança ou NR-1 e liderança
-- Programa de mentoria interna: como formar pares, por quanto tempo e o que medir (exige fonte primária; sequência do post de 28/12) · pilar Desenvolvimento
 - Quantos avaliadores são necessários para decidir uma promoção (Salgado e Moscoso, 2019: três ou mais supervisores; sequência do post de 28/12 sobre escala de avaliação) · pilar Desenvolvimento ou People analytics
 - Contratar mais um vendedor ou redistribuir a carteira: como decidir pela conta de horas (sequência do post de 28/12 à tarde sobre dividir carteira; exige fonte primária sobre dimensionamento) · pilar Times e vendas
 - Vendedor saiu: plano das duas primeiras semanas para proteger os clientes dele (Journal of Marketing, 2017 e 2019; sequência do post de 28/12 à tarde) · pilar Times e vendas
@@ -98,3 +97,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Conversa de defesa do teste prático: como perguntar sobre as escolhas do candidato quando ele usou IA (sequência do post de 30/12; exige estudo primário aberto) · pilar Recrutamento e seleção
 - Retorno ao candidato não aprovado: modelos de mensagem por etapa e o que não escrever (sequência do post de 30/12; exige fonte primária) · pilar Recrutamento e seleção
 - Como definir pesos entre teste, entrevista e perfil na decisão final de contratação (Sackett et al., 2022 e 2023; sequência do post de 30/12) · pilar Recrutamento e seleção ou People analytics
+- Mentoria reversa: quando faz sentido, como formar as duplas e o que combinar com a liderança (sequência do post de 30/12 à tarde sobre mentoria interna; exige fonte primária) · pilar Desenvolvimento
+- Como preparar mentores internos: oficina de duas horas com simulação de conversa (Enap 2022, slides do workshop; Allen, Eby e Lentz, 2006; sequência do post de 30/12 à tarde) · pilar Desenvolvimento
+- Quem não se inscreve em treinamento: como o RH alcança quem mais precisa (Sandvik et al., 2025; sequência do post de 30/12 à tarde) · pilar Desenvolvimento ou People analytics

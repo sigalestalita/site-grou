@@ -25,7 +25,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Tendência central e leniência: os erros de avaliação mais comuns do gestor e como o RH treina para evitá-los (sequência do post de 04/12) · pilar Desenvolvimento
 - Como comunicar uma nota de desempenho abaixo do esperado: roteiro da conversa · pilar Liderança
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
-- Colega de referência (buddy) na integração: como escolher, o que pedir e por quanto tempo (Bauer et al., 2025: peso da aceitação social) · pilar Desenvolvimento ou Times e vendas
 - Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento
 - Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança (o post de 14/12 à tarde sobre sobrecarga já cobre quadro de carga e critérios de redistribuição: só use com foco na comunicação ao time durante o afastamento)
 - Retorno de licença-maternidade e de licenças longas: conversa de volta e plano das primeiras semanas (sequência do post de 06/12; exige abrir as regras de estabilidade na fonte oficial) · pilar Liderança
@@ -101,3 +100,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Quem não se inscreve em treinamento: como o RH alcança quem mais precisa (Sandvik et al., 2025; sequência do post de 30/12 à tarde) · pilar Desenvolvimento ou People analytics
 - Como distribuir projetos de visibilidade no time: critérios, rodízio e registro (sequência do post de 31/12 sobre viés de afinidade; exige fonte primária) · pilar Liderança
 - Comitê de promoção: quem participa, que evidência chega e como decidir (sequência do post de 31/12) · pilar Desenvolvimento
+- Integração de vendedor novo: acompanhamento de visitas nas primeiras semanas, com inversão de papéis (sequência do post de 31/12 à tarde sobre programa buddy; exige fonte primária) · pilar Times e vendas
+- Integração no trabalho remoto: como apresentar o novo colaborador às pessoas certas (HCL Review 2026, só resumo lido; sequência do post de 31/12 à tarde) · pilar Clima e engajamento

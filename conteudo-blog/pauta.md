@@ -76,7 +76,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Rede de ex-funcionários: como manter contato com quem saiu bem, sem virar grupo abandonado (Keller et al.; exige fonte aberta sobre programas de alumni) · pilar Recrutamento e seleção ou Clima e engajamento
 - Líder que se defende ao ouvir crítica: como o RH trabalha a reação em treinamento (sequência do post de 24/12 sobre pedir feedback) · pilar Desenvolvimento
 - Como o líder conta ao time o resultado do próprio Feedback 360: roteiro da reunião (Walker e Smither, 1999; Coutifaris e Grant, 2022) · pilar Desenvolvimento
-- Viés de afinidade: quando o gestor avalia melhor quem se parece com ele (exige estudo primário aberto) · pilar Análise comportamental ou Desenvolvimento
 - Opção "neutro" na escala da pesquisa de clima: manter ou tirar, e o que acontece com a comparação entre anos (Miranda, UFRJ, 2020; exige fonte primária sobre escalas; sequência do post de 25/12) · pilar Clima e engajamento
 - Campanha de vendas com prêmio por patamar em vez de colocação: regras, prazo e o que validar com o jurídico (sequência do post de 25/12 à tarde sobre ranking de vendas) · pilar Times e vendas
 - Tempo de rampa por cargo: como medir quando a pessoa nova passa a render, com marcos por mês (sequência do post de 26/12 sobre custo do turnover; exige fonte primária) · pilar People analytics
@@ -100,3 +99,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Mentoria reversa: quando faz sentido, como formar as duplas e o que combinar com a liderança (sequência do post de 30/12 à tarde sobre mentoria interna; exige fonte primária) · pilar Desenvolvimento
 - Como preparar mentores internos: oficina de duas horas com simulação de conversa (Enap 2022, slides do workshop; Allen, Eby e Lentz, 2006; sequência do post de 30/12 à tarde) · pilar Desenvolvimento
 - Quem não se inscreve em treinamento: como o RH alcança quem mais precisa (Sandvik et al., 2025; sequência do post de 30/12 à tarde) · pilar Desenvolvimento ou People analytics
+- Como distribuir projetos de visibilidade no time: critérios, rodízio e registro (sequência do post de 31/12 sobre viés de afinidade; exige fonte primária) · pilar Liderança
+- Comitê de promoção: quem participa, que evidência chega e como decidir (sequência do post de 31/12) · pilar Desenvolvimento

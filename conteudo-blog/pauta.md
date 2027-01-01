@@ -104,3 +104,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Como avisar o candidato que a vaga atrasou ou foi congelada: mensagens e prazos (Gilliland e colegas, 2001; sequência do post de 01/01 sobre feedback para candidato não aprovado) · pilar Recrutamento e seleção
 - Experiência do candidato em números: percentual com retorno, dias até a resposta e desistência por etapa (Convenia e Opinion Box 2026; exige fonte primária adicional; sequência do post de 01/01) · pilar People analytics
 - Candidato interno não escolhido: o plano dos 60 dias seguintes para não perder a pessoa (sequência dos posts de 27/12 e 01/01; exige fonte primária) · pilar Liderança ou Desenvolvimento
+- Plano anual de treinamento: do LNT ao calendário e à verba, com 19 horas por pessoa (ABTD 2026/2027; sequência do post de 01/01 à tarde sobre levantamento de necessidades) · pilar Desenvolvimento
+- Como medir se o treinamento foi aplicado no trabalho 60 dias depois (ABTD 2026/2027: só 14% dos treinamentos avaliam aplicabilidade; sequência do post de 01/01 à tarde) · pilar People analytics

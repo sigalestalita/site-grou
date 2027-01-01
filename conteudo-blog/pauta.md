@@ -93,7 +93,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Comitê de clima: quem participa, o que decide e com que frequência se reúne (CAPES 2011 recomendou um; sequência do post de 29/12 à tarde sobre grupo focal; exige fonte adicional) · pilar Clima e engajamento
 - Baixa adesão a convites de escuta: o que a ausência diz e como refazer o convite (CAPES 2011: 37 de 60 participaram; sequência do post de 29/12 à tarde) · pilar Clima e engajamento
 - Conversa de defesa do teste prático: como perguntar sobre as escolhas do candidato quando ele usou IA (sequência do post de 30/12; exige estudo primário aberto) · pilar Recrutamento e seleção
-- Retorno ao candidato não aprovado: modelos de mensagem por etapa e o que não escrever (sequência do post de 30/12; exige fonte primária) · pilar Recrutamento e seleção
 - Como definir pesos entre teste, entrevista e perfil na decisão final de contratação (Sackett et al., 2022 e 2023; sequência do post de 30/12) · pilar Recrutamento e seleção ou People analytics
 - Mentoria reversa: quando faz sentido, como formar as duplas e o que combinar com a liderança (sequência do post de 30/12 à tarde sobre mentoria interna; exige fonte primária) · pilar Desenvolvimento
 - Como preparar mentores internos: oficina de duas horas com simulação de conversa (Enap 2022, slides do workshop; Allen, Eby e Lentz, 2006; sequência do post de 30/12 à tarde) · pilar Desenvolvimento
@@ -102,3 +101,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Comitê de promoção: quem participa, que evidência chega e como decidir (sequência do post de 31/12) · pilar Desenvolvimento
 - Integração de vendedor novo: acompanhamento de visitas nas primeiras semanas, com inversão de papéis (sequência do post de 31/12 à tarde sobre programa buddy; exige fonte primária) · pilar Times e vendas
 - Integração no trabalho remoto: como apresentar o novo colaborador às pessoas certas (HCL Review 2026, só resumo lido; sequência do post de 31/12 à tarde) · pilar Clima e engajamento
+- Como avisar o candidato que a vaga atrasou ou foi congelada: mensagens e prazos (Gilliland e colegas, 2001; sequência do post de 01/01 sobre feedback para candidato não aprovado) · pilar Recrutamento e seleção
+- Experiência do candidato em números: percentual com retorno, dias até a resposta e desistência por etapa (Convenia e Opinion Box 2026; exige fonte primária adicional; sequência do post de 01/01) · pilar People analytics
+- Candidato interno não escolhido: o plano dos 60 dias seguintes para não perder a pessoa (sequência dos posts de 27/12 e 01/01; exige fonte primária) · pilar Liderança ou Desenvolvimento

@@ -27,7 +27,6 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Quem decide o quê no time: como combinar direitos de decisão entre gestor e equipe (Google re:Work: consenso não pesou na eficácia) · pilar Liderança
 - Plano de 30, 60 e 90 dias para o novo colaborador (não gestor): o que escrever em cada marco · pilar Desenvolvimento
 - Como redistribuir o trabalho quando alguém se afasta, sem sobrecarregar quem fica: critérios, prazo e o que o gestor comunica ao time · pilar NR-1 e liderança ou Liderança (o post de 14/12 à tarde sobre sobrecarga já cobre quadro de carga e critérios de redistribuição: só use com foco na comunicação ao time durante o afastamento)
-- Retorno de licença-maternidade e de licenças longas: conversa de volta e plano das primeiras semanas (sequência do post de 06/12; exige abrir as regras de estabilidade na fonte oficial) · pilar Liderança
 - Roteiro de ensaio de conversas difíceis para turmas de líderes: como montar casos, duplas e devolutiva do facilitador · pilar Desenvolvimento ou NR-1 e liderança
 - Subaproveitamento: como o gestor identifica e trata quem está com pouco desafio (sequência do post de 06/12 sobre natural e adaptado; exige fonte independente) · pilar Liderança ou Desenvolvimento
 - Pausas e recuperação na agenda do time: como o gestor organiza blocos de trabalho (Cambridge 2015; Leikas 2020; sem invadir saúde emocional, que é do Lumi) · pilar Liderança
@@ -106,3 +105,5 @@ Ideias para os próximos posts. O agente diário escolhe daqui ou da pesquisa do
 - Candidato interno não escolhido: o plano dos 60 dias seguintes para não perder a pessoa (sequência dos posts de 27/12 e 01/01; exige fonte primária) · pilar Liderança ou Desenvolvimento
 - Plano anual de treinamento: do LNT ao calendário e à verba, com 19 horas por pessoa (ABTD 2026/2027; sequência do post de 01/01 à tarde sobre levantamento de necessidades) · pilar Desenvolvimento
 - Como medir se o treinamento foi aplicado no trabalho 60 dias depois (ABTD 2026/2027: só 14% dos treinamentos avaliam aplicabilidade; sequência do post de 01/01 à tarde) · pilar People analytics
+- Cobertura da licença-paternidade de 10 dias: como o time se organiza, com passagem e data de volta (Lei 15.371/2026; sequência do post de 02/01 sobre retorno da licença-maternidade) · pilar Times e vendas
+- Meta e avaliação de quem ficou parte do ano afastado: como calcular e explicar a nota (sequência do post de 02/01; exige fonte primária) · pilar Desenvolvimento
